@@ -1,0 +1,133 @@
+[Suding-00:00:02:406] Try to open port: /dev/rf_serial.
+
+rmmod: can't unload module 'cdc_ncm': No such file or directory
+rmmod: can't unload module 'usbnet': No such file or directory
+Start fake cp!
+#modify bt name: dongle-1234 type:0
+link type:0
+init:73
+PLATFORM_AK3918 usb switch host!
+/bin/sh: can't create /sys/kernel/config/usb_gadget/anyka/UDC: nonexistent directory
+rmmod: can't unload module 'ak_udc': No such file or directory
+get input 7d13420115311234567890123456 
+ash: write error: No such device
+init:287 btmac_str:d2:8c:71:89:5e:58
+persist.sys.cp.iap_carplay_session is 1
+[Suding-00:00:02:667] iap2 init finished
+[Suding-00:00:02:667] iap2_wifi_init:609 
+
+[Suding-00:00:02:667] iap2_wifi_init:623 
+
+[Suding-00:00:02:673] HAVE_MEDIABUTTON enable
+addBtNotifyListener:932  mNotifyCb:0x2021718
+addBtNotifyListener:412  mNotifyCb:0x2021718
+[Suding-00:00:02:675] carplay_reverse_server_init:937
+
+[Suding-00:00:02:781] carplay_reverse_server_init:950
+
+[Suding-00:00:02:781] carplay_reverse_server_init:956
+
+[Suding-00:00:02:782] carplay_reverse_server_init:964
+
+[Suding-00:00:02:782] carplay_reverse_server_init:969
+
+SessionNotifyStatus:937 status:11
+usb switch dev!
+PLATFORM_AK3918 usb switch dev!
+[Suding-00:00:02:880] carplay_reverse_server_init:990
+
+init:347
+[Suding-00:00:02:880] send_command AT#QI
+
+[Suding-00:00:02:881] [s_client_id=6]
+
+[Suding-00:00:02:881] send_command AT#QN
+
+[Suding-00:00:02:881] [s_client_id=6]
+
+[Suding-00:00:04:680] send_command AT#QI
+
+[Suding-00:00:04:680] [s_client_id=6]
+
+[Suding-00:00:06:688] send_command AT#QI
+
+[Suding-00:00:06:688] [s_client_id=6]
+
+[Suding-00:00:08:689] send_command AT#QI
+
+[Suding-00:00:08:689] [s_client_id=6]
+
+[Suding-00:00:10:697] send_command AT#QI
+
+[Suding-00:00:10:697] [s_client_id=6]
+
+[Suding-00:00:12:707] send_command AT#QI
+
+[Suding-00:00:12:707] [s_client_id=6]
+
+[Suding-00:00:14:716] send_command AT#QI
+
+[Suding-00:00:14:716] [s_client_id=6]
+
+[Suding-00:00:16:724] send_command AT#QI
+
+[Suding-00:00:16:724] [s_client_id=6]
+
+[Suding-00:00:18:732] send_command AT#QI
+
+[Suding-00:00:18:732] [s_client_id=6]
+
+[Suding-00:00:20:740] send_command AT#QI
+
+[Suding-00:00:20:740] [s_client_id=6]
+
+[Suding-00:00:22:750] send_command AT#QI
+
+[Suding-00:00:22:750] [s_client_id=6]
+
+[Suding-00:00:24:758] send_command AT#QI
+
+[Suding-00:00:24:759] [s_client_id=6]
+
+[Suding-00:00:26:768] send_command AT#QI
+
+[Suding-00:00:26:768] [s_client_id=6]
+
+[Suding-00:00:28:769] send_command AT#QI
+
+[Suding-00:00:28:769] [s_client_id=6]
+
+[Suding-00:00:30:777] send_command AT#QI
+
+[Suding-00:00:30:777] [s_client_id=6]
+
+[Suding-00:00:32:787] send_command AT#QI
+
+[Suding-00:00:32:787] [s_client_id=6]
+
+[Suding-00:00:34:797] send_command AT#QI
+
+[Suding-00:00:34:797] [s_client_id=6]
+
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF

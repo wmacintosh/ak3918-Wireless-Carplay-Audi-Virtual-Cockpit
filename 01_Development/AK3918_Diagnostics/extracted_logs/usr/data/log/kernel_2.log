@@ -1,0 +1,391 @@
+<6>[    0.000000] Booting Linux on physical CPU 0x0
+<5>[    0.000000] Linux version 4.4.302-cip94 (tongw@hello-PowerEdge-T440) (gcc version 5.5.0 (Buildroot 2018.02.7_V1.0.05-g4b04ad0) ) #1 Sat Apr 11 10:50:15 CST 2026
+<6>[    0.000000] CPU: ARM926EJ-S [41069265] revision 5 (ARMv5TEJ), cr=0005317f
+<6>[    0.000000] CPU: VIVT data cache, VIVT instruction cache
+<6>[    0.000000] Machine model: EVB_CBDM_AK3918av130_V1.0.0 board
+<6>[    0.000000] Memory policy: Data cache writeback
+<6>[    0.000000] ANYKA CPU AK3918AV130_B (ID 0x56573502)
+<7>[    0.000000] On node 0 totalpages: 16384
+<7>[    0.000000] free_area_init_node: node 0, pgdat c04f5924, node_mem_map c3f76000
+<7>[    0.000000]   Normal zone: 128 pages used for memmap
+<7>[    0.000000]   Normal zone: 0 pages reserved
+<7>[    0.000000]   Normal zone: 16384 pages, LIFO batch:3
+<7>[    0.000000] pcpu-alloc: s0 r0 d32768 u32768 alloc=1*32768
+<7>[    0.000000] pcpu-alloc: [0] 0 
+<6>[    0.000000] Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 16256
+<6>[    0.000000] Kernel command line: console=ttySAK0,115200n8 root=/dev/mtdblock5 rootfstype=squashfs init=/sbin/init mtdparts=spi-nor:224K@0x0(UBOOT),4K@0x38000(ENV),4K@0x39000(ENVBK),64K@0x3a000(DTB),3072K@0x4a000(KERNEL),8704K@0x34a000(ROOTFS),4312K@0xbca000(DATA) mem=64M memsize=64M loglevel=0
+<6>[    0.000000] PID hash table entries: 256 (order: -2, 1024 bytes)
+<6>[    0.000000] Dentry cache hash table entries: 8192 (order: 3, 32768 bytes)
+<6>[    0.000000] Inode-cache hash table entries: 4096 (order: 2, 16384 bytes)
+<6>[    0.000000] Memory: 59372K/65536K available (3666K kernel code, 170K rwdata, 1084K rodata, 152K init, 193K bss, 6164K reserved, 0K cma-reserved)
+<5>[    0.000000] Virtual kernel memory layout:
+<5>[    0.000000]     vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+<5>[    0.000000]     fixmap  : 0xffc00000 - 0xfff00000   (3072 kB)
+<5>[    0.000000]     vmalloc : 0xc4800000 - 0xff800000   ( 944 MB)
+<5>[    0.000000]     lowmem  : 0xc0000000 - 0xc4000000   (  64 MB)
+<5>[    0.000000]     modules : 0xbf000000 - 0xc0000000   (  16 MB)
+<5>[    0.000000]       .text : 0xc0008000 - 0xc04abf14   (4752 kB)
+<5>[    0.000000]       .init : 0xc04ac000 - 0xc04d2000   ( 152 kB)
+<5>[    0.000000]       .data : 0xc04d2000 - 0xc04fcbe8   ( 171 kB)
+<5>[    0.000000]        .bss : 0xc04fcbe8 - 0xc052d3d0   ( 194 kB)
+<6>[    0.000000] SLUB: HWalign=32, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+<6>[    0.000000] NR_IRQS:320
+<6>[    0.000000] ak3918av100_fixed_clk: PLL1: 960(Mhz) 
+<6>[    0.000000] ak3918av100_fixed_clk: CPU(JCLK): 960(Mhz) 
+<6>[    0.000000] ak3918av100_fixed_clk: DDR2: 480(Mhz) 
+<6>[    0.000000] ak3918av100_fixed_clk: PLL2_GCLK: 200(Mhz) 
+<3>[    0.000000] ak3918av100_factor_clk: ak_factor_pll1_clk_recalc_rate: unknow ID: 4
+<6>[    0.000000] clocksource: ak_cs_timer: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 159271703898 ns
+<6>[    0.000008] sched_clock: 32 bits at 12MHz, resolution 83ns, wraps every 178956970966ns
+<6>[    0.000541] Calibrating delay loop... 479.23 BogoMIPS (lpj=2396160)
+<6>[    0.060001] pid_max: default: 32768 minimum: 301
+<6>[    0.060100] Mount-cache hash table entries: 1024 (order: 0, 4096 bytes)
+<6>[    0.060112] Mountpoint-cache hash table entries: 1024 (order: 0, 4096 bytes)
+<6>[    0.060638] CPU: Testing write buffer coherency: ok
+<6>[    0.061055] Setting up static identity map for 0x80008400 - 0x8000843c
+<6>[    0.064040] devtmpfs: initialized
+<6>[    0.089139] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+<6>[    0.089173] futex hash table entries: 256 (order: -1, 3072 bytes)
+<6>[    0.089592] pinctrl core: initialized pinctrl subsystem
+<6>[    0.090277] NET: Registered protocol family 16
+<6>[    0.090545] DMA: preallocated 16 KiB pool for atomic coherent allocations
+<6>[    0.095385] On-chip L2 memory initialized
+<6>[    0.109893] ak-pinctrl 20170000.gpio: ak_pinctrl_probe 2638
+<6>[    0.109942] ak-pinctrl 20170000.gpio: gpio_base 0xf0170000 gpio_base_pa 0x20170000
+<6>[    0.110096] ak_pinctrl_probe irq: 16
+<7>[    0.110619] gpiochip_add_data: registered GPIOs 0 to 104 on device: ak-pinctrl
+<6>[    0.111301] usbcore: registered new interface driver usbfs
+<6>[    0.111388] usbcore: registered new interface driver hub
+<6>[    0.111453] usbcore: registered new device driver usb
+<7>[    0.111700] of_get_named_gpiod_flags: parsed 'gpios' property of node '/i2c0@0[0]' - status (0)
+<7>[    0.111734] of_get_named_gpiod_flags: parsed 'gpios' property of node '/i2c0@0[1]' - status (0)
+<6>[    0.111897] i2c-gpio i2c0@0: using pins 6 (SDA) and 7 (SCL)
+<7>[    0.111981] of_get_named_gpiod_flags: parsed 'gpios' property of node '/i2c2@1[0]' - status (0)
+<7>[    0.112010] of_get_named_gpiod_flags: parsed 'gpios' property of node '/i2c2@1[1]' - status (0)
+<6>[    0.112143] i2c-gpio i2c2@1: using pins 5 (SDA) and 4 (SCL)
+<6>[    0.112479] Advanced Linux Sound Architecture Driver Initialized.
+<6>[    0.115471] clocksource: Switched to clocksource ak_cs_timer
+<6>[    0.117646] NET: Registered protocol family 2
+<6>[    0.117830] IP idents hash table entries: 2048 (order: 2, 16384 bytes)
+<6>[    0.118372] TCP established hash table entries: 1024 (order: 0, 4096 bytes)
+<6>[    0.118402] TCP bind hash table entries: 1024 (order: 0, 4096 bytes)
+<6>[    0.118425] TCP: Hash tables configured (established 1024 bind 1024)
+<6>[    0.118496] UDP hash table entries: 256 (order: 0, 4096 bytes)
+<6>[    0.118519] UDP-Lite hash table entries: 256 (order: 0, 4096 bytes)
+<6>[    0.118702] NET: Registered protocol family 1
+<4>[    0.118923] AK Power Management, (c) 2021 ANYKA
+<6>[    0.133903] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+<6>[    0.134245] jffs2: version 2.2. @ 2001-2006 Red Hat, Inc.
+<6>[    0.140327] io scheduler noop registered (default)
+<6>[    0.146061] fb0: Virtual frame buffer device, using 4710K of video memory
+<6>[    0.146242] soc soc0: Anyka Unknown None detected
+<4>[    0.146919] AKxx uart driver init, (c) 2023 ANYKA
+<6>[    0.147367] 20130000.uart0: ttySAK0 at MMIO 0x20130000 (irq = 11, base_baud = 12500000) is a AK
+<6>[    0.147852] console [ttySAK0] enabled
+<6>[    0.148645] 20138000.uart1: ttySAK1 at MMIO 0x20138000 (irq = 12, base_baud = 12500000) is a AK
+<6>[    0.151230] sfc_nor_read_id: jedec 0x5e4018
+<6>[    0.151501] sfc_nor_scan: sfc frequency is 100000000
+<6>[    0.151594] zb25vq128 (16384 Kbytes)
+<5>[    0.151644] 7 cmdlinepart partitions found on MTD device spi-nor
+<5>[    0.151653] Creating 7 MTD partitions on "spi-nor":
+<5>[    0.151669] 0x000000000000-0x000000038000 : "UBOOT"
+<5>[    0.153113] 0x000000038000-0x000000039000 : "ENV"
+<5>[    0.154575] 0x000000039000-0x00000003a000 : "ENVBK"
+<5>[    0.156301] 0x00000003a000-0x00000004a000 : "DTB"
+<5>[    0.157811] 0x00000004a000-0x00000034a000 : "KERNEL"
+<5>[    0.159560] 0x00000034a000-0x000000bca000 : "ROOTFS"
+<5>[    0.161211] 0x000000bca000-0x000001000000 : "DATA"
+<6>[    0.162901] Anyka SFCv2 driver register success
+<3>[    0.163904] android_usb android0: Failed to get USB transceiver
+<6>[    0.165042] i2c /dev entries driver
+<6>[    0.165736] ak_wdt_init: watchdog register...
+<6>[    0.166353] hidraw: raw HID events driver (C) Jiri Kosina
+<6>[    0.166539] usbcore: registered new interface driver usbhid
+<6>[    0.166547] usbhid: USB HID core driver
+<6>[    0.167308] ashmem: initialized
+<6>[    0.177501] NET: Registered protocol family 10
+<6>[    0.179515] sit: IPv6 over IPv4 tunneling driver
+<6>[    0.180457] NET: Registered protocol family 17
+<6>[    0.180551] sctp: Hash tables configured (established 512 bind 1024)
+<6>[    0.185644] ALSA device list:
+<6>[    0.185663]   #0: Dummy 1
+<6>[    0.185670]   #1: Dummy 2
+<6>[    0.185676]   #2: Dummy 3
+<6>[    0.185683]   #3: Dummy 4
+<6>[    0.185689]   #4: Dummy 5
+<6>[    0.185695]   #5: Dummy 6
+<6>[    0.199353] VFS: Mounted root (squashfs filesystem) readonly on device 31:5.
+<6>[    0.200681] devtmpfs: mounted
+<6>[    0.201013] Freeing unused kernel memory: 152K
+<5>[    0.205276] random: nonblocking pool is initialized
+<4>[    0.441290] ak_efuse: loading out-of-tree module taints kernel.
+<4>[    0.441765] load_module->ak_efuse
+<6>[    0.442293] eFuse library version: 1.00.09
+<4>[    0.619529] load_module->cfg80211
+<4>[    0.652086] load_module->ak_mci
+<4>[    0.652485] AK MCI Driver  Module_init
+<7>[    0.653458] of_get_named_gpiod_flags: parsed 'power-pins' property of node '/soc/mmc2@201B0000[0]' - status (0)
+<7>[    0.653493] of_get_named_gpiod_flags: parsed 'rst-pins' property of node '/soc/mmc2@201B0000[0]' - status (0)
+<6>[    0.653513] akmci 201b0000.mmc2: akmci_probe : SDIO
+<6>[    0.654637] card_status@probe =1.(1=CARD_PLUGED, 0=CARD_UNPLUGED)
+<6>[    0.654767] [default setting] enable sdio_card circuit using gpio26                 with gpio_val 1
+<7>[    0.765924] akmci 201b0000.mmc2: GPIO lookup for consumer wp
+<7>[    0.765951] akmci 201b0000.mmc2: using device tree for GPIO lookup
+<7>[    0.765970] of_get_named_gpiod_flags: can't parse 'wp-gpios' property of node '/soc/mmc2@201B0000[0]'
+<7>[    0.765984] of_get_named_gpiod_flags: can't parse 'wp-gpio' property of node '/soc/mmc2@201B0000[0]'
+<7>[    0.765996] akmci 201b0000.mmc2: using lookup tables for GPIO lookup
+<7>[    0.766009] akmci 201b0000.mmc2: lookup for GPIO wp failed
+<6>[    0.786008] akmci 201b0000.mmc2: gclk = 200000000 Hz. div_l=249, div_h=249
+<6>[    0.786031] akmci 201b0000.mmc2: ios->clock = 400000 Hz. host->bus_clock = 400000 Hz
+<6>[    0.826323] akmci 201b0000.mmc2: Mci2 Interface.using l2dma.sdio irq detect mode:plugin alway.
+<6>[    0.827776] disable sdio_card circuit using gpio26 with gpio_val 0.
+<6>[    0.833881] akmci_hw_reset done
+<6>[    0.888751] enable sdio_card circuit using gpio26 with gpio_val 1.
+<3>[    0.936403] switched sdio card to high-speed mode!
+<4>[    0.974200] load_module->aic8800_bsp
+<4>[    0.974771] aicbsp_init
+<4>[    0.974790] RELEASE_DATE:2024_1119_06da8476
+<4>[    0.974797] aicbsp_resv_mem_init 
+<6>[    0.981030] akmci 201b0000.mmc2: gclk = 200000000 Hz. div_l=1, div_h=1
+<6>[    0.981053] akmci 201b0000.mmc2: ios->clock = 50000000 Hz. host->bus_clock = 50000000 Hz
+<6>[    0.982301] mmc0: new high speed SDIO card at address 390b
+<4>[    1.069140] load_module->aic8800_fdrv
+<4>[    1.070600] aicbsp: aicbsp_set_subsys, subsys: AIC_WIFI, state to: 1
+<4>[    1.070619] aicbsp: aicbsp_set_subsys, power state change to 1 dure to AIC_WIFI
+<4>[    1.070626] aicbsp: aicbsp_platform_power_on
+<4>[    1.086051] aicbsp: aicbsp_sdio_probe:1 vid:0xC8A1  did:0x0082
+<4>[    1.086122] aicbsp: aicbsp_sdio_probe:2 vid:0xC8A1  did:0x0182
+<4>[    1.086132] aicbsp: aicbsp_sdio_probe after replace:1
+<4>[    1.086143] aicbsp: aicbsp_get_feature, set FEATURE_SDIO_CLOCK 50 MHz
+<4>[    1.086150] aicbsp: aicwf_sdio_reg_init
+<3>[    1.089848] Failed to access file: /usr/data/lib/fw_patch_table_8800d80_u02.bin
+<4>[    1.089873] rwnx_load_firmware :firmware path = /lib/firmware/fw_patch_table_8800d80_u02.bin  
+<4>[    1.095305] file md5:1794b05892683d8d1b2a717f9bd6b157
+<4>[    1.095976] rwnx_plat_bin_fw_upload_android
+<3>[    1.096040] Failed to access file: /usr/data/lib/fw_adid_8800d80_u02.bin
+<4>[    1.096054] rwnx_load_firmware :firmware path = /lib/firmware/fw_adid_8800d80_u02.bin  
+<4>[    1.096280] file md5:f546881a81b960d89a672578eb45a809
+<4>[    1.098172] rwnx_plat_bin_fw_upload_android
+<3>[    1.098237] Failed to access file: /usr/data/lib/fw_patch_8800d80_u02.bin
+<4>[    1.098251] rwnx_load_firmware :firmware path = /lib/firmware/fw_patch_8800d80_u02.bin  
+<4>[    1.099460] file md5:08ca17690d56f75f496c24bc84e1922b
+<4>[    1.126519] rwnx_plat_bin_fw_upload_android
+<3>[    1.126581] Failed to access file: /usr/data/lib/fw_patch_8800d80_u02_ext0.bin
+<4>[    1.126596] rwnx_load_firmware :firmware path = /lib/firmware/fw_patch_8800d80_u02_ext0.bin  
+<4>[    1.127120] file md5:7cdd8dad06845c84e6ec2cac85d5ab28
+<4>[    1.137918] rt_gpio=9 value =0
+<4>[    1.225099] aicbt_patch_table_load bt btmode[3]:2 
+<4>[    1.225119] aicbt_patch_table_load bt uart_baud[3]:115200 
+<4>[    1.225128] aicbt_patch_table_load bt uart_flowctrl[3]:0 
+<4>[    1.225136] aicbt_patch_table_load bt lpm_enable[3]:0 
+<4>[    1.225144] aicbt_patch_table_load bt tx_pwr[3]:28463 
+<4>[    1.247851] aicbsp: bt patch version: - Jan 22 2025 17:40:50 - git 7673810
+<4>[    1.248219] rwnx_plat_bin_fw_upload_android
+<3>[    1.284811] Failed to access file: /usr/data/lib/fmacfw_8800d80_h_u02.bin
+<4>[    1.284836] rwnx_load_firmware :firmware path = /lib/firmware/fmacfw_8800d80_h_u02.bin  
+<4>[    1.550500] file md5:7695c99879e6fe6a3853571509c32b69
+<4>[    1.789108] rd_version_val=06090101
+<4>[    1.818975] aicbsp: aicbsp_get_feature, set FEATURE_SDIO_CLOCK 50 MHz
+<4>[    1.818993] aicsdio: aicwf_sdio_reg_init
+<4>[    1.824080] aicwf_prealloc_init enter
+<4>[    1.824831] pre alloc rxbuff list len: 30
+<4>[    1.824905] aicbsp: aicbsp_resv_mem_alloc_skb, alloc resv_mem_txdata succuss, id: 0, size: 98304
+<4>[    1.826031] aicbsp: aicbsp_get_feature, set FEATURE_SDIO_CLOCK 50 MHz
+<4>[    1.826743] tcp_ack_init 
+<3>[    1.830835] Failed to access file: /usr/data/lib/aic_userconfig_8800d80.txt
+<4>[    1.836716] AICWFDBG(LOGERROR)	invalid cmd: loss_enable
+<4>[    1.836738] AICWFDBG(LOGERROR)	invalid cmd: loss_value
+<4>[    2.209633] AICWFDBG(LOGERROR)	get macaddr from chip: cc:c4:b2:92:b8:19
+<6>[    2.211205] ieee80211 phy0: HT supp 1, VHT supp 1, HE supp 0
+<3>[    2.212647] ieee80211 phy0: 
+<3>[    2.212647] *******************************************************
+<3>[    2.212647] ** CAUTION: USING PERMISSIVE CUSTOM REGULATORY RULES **
+<3>[    2.212647] *******************************************************
+<4>[    2.584242] load_module->ak_hcd
+<6>[    2.585024] ak-hshcd 20200000.usb: Anyka usb host controller
+<6>[    2.585076] ak-hshcd 20200000.usb: new USB bus registered, assigned bus number 1
+<6>[    2.585122] ak-hshcd 20200000.usb: irq 19, io mem 0x20200000
+<4>[    2.585649] set phy para: current_gain 3
+<4>[    2.585750] shrek modify usb_get_langid:777
+<6>[    2.585885] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002
+<6>[    2.585900] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+<4>[    2.585908] sd => func: announce_device
+<6>[    2.585922] usb usb1: Product: Anyka usb host controller
+<6>[    2.585934] usb usb1: Manufacturer: Linux 4.4.302-cip94 ak-hshcd
+<6>[    2.585945] usb usb1: SerialNumber: Anyka usb host controller
+<3>[    2.586805] sd => func: hub_probe
+<3>[    2.586819] sd => init usbinfo
+<3>[    2.586853] ping can't sysfs_create_group
+<6>[    2.586867] hub 1-0:1.0: USB hub found
+<6>[    2.586924] hub 1-0:1.0: 1 port detected
+<6>[    2.587248] ak-hshcd 20200000.usb: Usb otg-hs controller driver initialized
+<3>[    2.588383] usb usb1-port1: status 0100 change 0000
+<4>[    2.644571] zyw apple_mux_sd_alloc_inst line = 377
+<4>[    2.678304] alloc usb netlink sock
+<4>[    2.724419] zyw apple_mux_sd_alloc line = 394
+<4>[    2.747327] zyw apple_mux_sd_alloc line = 394
+<6>[    2.886016] ak-hshcd 20200000.usb: remove, state 1
+<6>[    2.886064] usb usb1: USB disconnect, device number 1
+<6>[    2.886695] ak-hshcd 20200000.usb: USB bus 1 deregistered
+<4>[    2.906496] load_module->ak_udc
+<6>[    2.906851] udc driver initialize, (c) 2013 Anyka
+<4>[    2.914047] f_audio_bind:764
+<6>[    2.915233] akudc start() 'configfs-gadget'
+<6>[    2.915267] binding gadget driver 'configfs-gadget'
+<4>[    3.147485] get_txpwr_max:txpwr_max:18 
+<4>[    3.147677] get_txpwr_max:txpwr_max:18 
+<4>[    3.149135] get_txpwr_max:txpwr_max:18 
+<4>[    3.149305] change_if: 2 to 3, 8, 2rwnx_send_msg1 (9)MM_REMOVE_IF_CFM reqcfm:1 in_irq:0 in_softirq:0 in_atomic:0
+<4>[    3.151679] change_if from 0 
+<4>[    3.152698] change_if to 1 
+<6>[    3.229628] acc_ctrlrequest 80.06 v0100 i0000 l8
+<6>[    3.229716] android_work: sent uevent USB_STATE=CONNECTED
+<6>[    3.229747] android_work: sent uevent USB_EVENT=NONE
+<6>[    3.251203] acc_ctrlrequest 80.06 v0100 i0000 l18
+<6>[    3.251641] acc_ctrlrequest 80.06 v0200 i0000 l9
+<6>[    3.252182] acc_ctrlrequest 80.06 v0200 i0000 l39
+<6>[    3.252931] acc_ctrlrequest 80.06 v0201 i0000 l9
+<6>[    3.253481] acc_ctrlrequest 80.06 v0201 i0000 l149
+<6>[    3.253934] acc_ctrlrequest 80.06 v0202 i0000 l9
+<6>[    3.254698] acc_ctrlrequest 80.06 v0202 i0000 l62
+<6>[    3.255143] acc_ctrlrequest 80.06 v0203 i0000 l9
+<6>[    3.255561] acc_ctrlrequest 80.06 v0203 i0000 l117
+<6>[    3.257680] acc_ctrlrequest 80.06 v0300 i0000 l246
+<4>[    3.271761] get_txpwr_max:txpwr_max:18 
+<6>[    3.275117] acc_ctrlrequest 80.06 v0301 i0409 l4
+<6>[    3.275829] acc_ctrlrequest 80.06 v0301 i0409 l22
+<6>[    3.276475] acc_ctrlrequest 80.06 v0303 i0409 l4
+<6>[    3.277177] acc_ctrlrequest 80.06 v0302 i0409 l4
+<6>[    3.277701] acc_ctrlrequest 80.06 v0303 i0409 l58
+<6>[    3.278326] acc_ctrlrequest 80.06 v0302 i0409 l14
+<4>[    3.282791] rwnx_cfg80211_del_station_compat:   (null)
+<6>[    3.291127] acc_ctrlrequest 40.40 v03e8 i03e8 l0
+<4>[    3.291142] default process 0x40 0x40 cmd
+<4>[    3.475900] get_txpwr_max:txpwr_max:18 
+<6>[    3.477642] aicwf_sdio mmc0:390b:1 wlan0: AP started: ch=0, bcmc_idx=33 channel=5180 bw=1
+<4>[    9.922179] rwnx_cfg80211_del_station_compat: 96:08:5f:c3:de:eb
+<6>[    9.923974] aicwf_sdio mmc0:390b:1 wlan0: Add sta 0 (96:08:5f:c3:de:eb) flags=[WME]
+<4>[    9.925070] done=1 retry_required=0 sw_retry_required=0 acknowledged=1
+<6>[   10.569646] acc_ctrlrequest 40.51 v0001 i0000 l0
+<4>[   10.569671] apple_ptp_sim_setup-->bRequestType=40 bRequest=51
+<4>[   10.569680] apple_ptp_sim_setup 51-->receive switch ctrl
+<4>[   10.576215] usbcontroller_enable 0 (not suspend)
+<3>[   10.576256] configfs-gadget gadget: unbind function 'ptp'/c2d3b700
+<4>[   10.576266] apple_ptp_sim_unbind:253
+<3>[   10.576276] configfs-gadget gadget: unbind function 'hid'/c2d3b880
+<4>[   10.576284] hidg_unbind:1386
+<6>[   10.576369] android_work: sent uevent USB_STATE=DISCONNECTED
+<6>[   10.576393] android_work: sent uevent USB_EVENT=NONE
+<3>[   10.576543] configfs-gadget gadget: unbind function 'audio'/c2553400
+<3>[   10.577051] configfs-gadget gadget: unbind function 'multiplexor'/c240b200
+<3>[   10.577067] configfs-gadget gadget: unbind function 'ptp'/c2d3ba00
+<4>[   10.577075] apple_ptp_sim_unbind:253
+<3>[   10.577085] configfs-gadget gadget: unbind function 'vsc'/c240b380
+<3>[   10.577095] configfs-gadget gadget: unbind function 'multiplexor'/c240b880
+<3>[   10.577105] configfs-gadget gadget: unbind function 'ptp'/c2d3bb00
+<4>[   10.577112] apple_ptp_sim_unbind:253
+<6>[   10.577133] akudc_stop() 'configfs-gadget'
+<4>[   10.600725] load_module->ak_hcd
+<6>[   10.601492] ak-hshcd 20200000.usb: Anyka usb host controller
+<6>[   10.601545] ak-hshcd 20200000.usb: new USB bus registered, assigned bus number 1
+<6>[   10.601592] ak-hshcd 20200000.usb: irq 19, io mem 0x20200000
+<4>[   10.603033] set phy para: current_gain 3
+<4>[   10.603130] shrek modify usb_get_langid:777
+<6>[   10.603269] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002
+<6>[   10.603284] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+<4>[   10.603292] sd => func: announce_device
+<6>[   10.603307] usb usb1: Product: Anyka usb host controller
+<6>[   10.603318] usb usb1: Manufacturer: Linux 4.4.302-cip94 ak-hshcd
+<6>[   10.603330] usb usb1: SerialNumber: Anyka usb host controller
+<3>[   10.604046] sd => func: hub_probe
+<6>[   10.604067] hub 1-0:1.0: USB hub found
+<6>[   10.604116] hub 1-0:1.0: 1 port detected
+<6>[   10.604443] ak-hshcd 20200000.usb: Usb otg-hs controller driver initialized
+<3>[   10.605618] usb usb1-port1: status 0100 change 0000
+<6>[   10.774941] ####connent happen @ 4294938372
+<3>[   10.776145] usb usb1-port1: hub_port_connect:4990 portchange=1 portstatus=257
+<6>[   10.857822] usb 1-1: new high-speed USB device number 2 using ak-hshcd
+<3>[   10.857847] usb 1-1: hub_port_init:4716 oldspeed=3
+<6>[   10.878627] usb 1-1: New USB device found, idVendor=0424, idProduct=2514
+<6>[   10.878650] usb 1-1: New USB device strings: Mfr=0, Product=0, SerialNumber=0
+<4>[   10.878659] sd => func: announce_device
+<3>[   10.880495] sd => func: hub_probe
+<6>[   10.880521] hub 1-1:1.0: USB hub found
+<6>[   10.880785] hub 1-1:1.0: 2 ports detected
+<4>[   11.089668] hub_activate hub_time=100
+<3>[   11.089767] usb 1-1-port1: status 257 change 1 retry 0
+<3>[   11.089827] usb 1-1-port1: status 0101 change 0001
+<3>[   11.089918] usb 1-1-port2: status 0100 change 0000
+<4>[   11.089926] need_debounce_delay delay=20.......
+<3>[   11.109917] hub 1-1:1.0: activate --> -28
+<3>[   11.110022] usb 1-1-port1: hub_port_connect:4990 portchange=0 portstatus=257
+<6>[   11.130152] usb 1-1.1: new high-speed USB device number 3 using ak-hshcd
+<3>[   11.130177] usb 1-1.1: hub_port_init:4716 oldspeed=3
+<4>[   11.151789] shrek modify usb_get_langid:777
+<6>[   11.167875] usb 1-1.1: New USB device found, idVendor=1a96, idProduct=2018
+<6>[   11.167899] usb 1-1.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+<4>[   11.167907] sd => func: announce_device
+<6>[   11.167921] usb 1-1.1: Product: iAP2 NCM Accessory
+<6>[   11.167932] usb 1-1.1: Manufacturer: AUDI AG
+<6>[   11.167943] usb 1-1.1: SerialNumber: ABC-0123456789
+<6>[   11.273724] start 0x40 epnum 1 direction 0 size 512 epfifo 1
+<6>[   12.637787] start 0x240 epnum 2 direction 1 size 512 epfifo 2
+<4>[   12.733338] load_module->usbnet
+<4>[   12.750999] load_module->cdc_ncm
+<4>[   12.751644] shrek modify cdc_ncm_bind_common:831
+<6>[   12.755724] cdc_ncm 1-1.1:1.1: MAC-Address: 00:00:22:44:66:88
+<6>[   12.755751] cdc_ncm 1-1.1:1.1: MAC-Address: 3a:e6:22:44:66:89
+<6>[   12.783486] cdc_ncm 1-1.1:1.1: setting rx_max = 12288
+<6>[   12.785084] cdc_ncm 1-1.1:1.1: setting tx_max = 12288
+<4>[   12.799233] shrek 111 modify cdc_ncm_bind_common:944
+<6>[   12.800316] cdc_ncm 1-1.1:1.1 usb0: register 'cdc_ncm' at usb-Anyka usb host controller-1.1, CDC NCM, 3a:e6:22:44:66:89
+<6>[   12.800470] usbcore: registered new interface driver cdc_ncm
+<6>[   12.819620] start 0x440 epnum 3 direction 0 size 64 epfifo 3
+<3>[   12.819673] cdc_ncm 1-1.1:1.1 usb0: kevent 12 may have been dropped
+<6>[   12.819806] cdc_ncm 1-1.1:1.1 usb0: network connection: connected
+<3>[   12.819839] cdc_ncm 1-1.1:1.1 usb0: kevent 11 may have been dropped
+<3>[   12.819878] cdc_ncm 1-1.1:1.1 usb0: kevent 12 may have been dropped
+<6>[   12.819908] cdc_ncm 1-1.1:1.1 usb0: 425 mbit/s downlink 425 mbit/s uplink
+<6>[   12.819930] IPv6: ADDRCONF(NETDEV_UP): usb0: link is not ready
+<6>[   12.821239] start 0x480 epnum 4 direction 0 size 512 epfifo 4
+<6>[   12.821713] IPv6: ADDRCONF(NETDEV_CHANGE): usb0: link becomes ready
+<6>[   12.822099] start 0x680 epnum 5 direction 1 size 512 epfifo 5
+<4>[   14.123713] rwnx_cfg80211_del_station_compat: 96:08:5f:c3:de:eb
+<6>[   14.123751] aicwf_sdio mmc0:390b:1 wlan0: Del sta 0 (96:08:5f:c3:de:eb)
+<4>[   14.123787] deinit:macaddr:96,8,5f,c3,de,eb
+<6>[   14.125765] aicwf_sdio mmc0:390b:1 wlan0: Add sta 1 (96:08:5f:c3:de:eb) flags=[WME]
+<3>[   14.125831] aicwf_sdio mmc0:390b:1: Error while (un)registering debug entry for sta 1
+<4>[   14.126739] done=1 retry_required=0 sw_retry_required=0 acknowledged=1
+<4>[   14.660993] vfb_open
+<4>[   14.660993] 
+<4>[   14.661132] vfb_mmap line=459
+<4>[   14.897357] vfb_open
+<4>[   14.897357] 
+<4>[   14.897532] vfb_mmap line=459
+<4>[   15.313118] vfb_open
+<4>[   15.313118] 
+<4>[   15.373098] vfb_close
+<4>[   15.373098] 
+<4>[   15.373494] vfb_close
+<4>[   15.373494] 
+<6>[   15.392291] sh (954): drop_caches: 3
+<4>[   15.834141] vfb_close
+<4>[   15.834141] 
+<4>[   15.836134] vfb_open
+<4>[   15.836134] 
+<4>[   15.836159] vfb_open videomemory
+<4>[   15.836159] 
+<4>[   15.862540] vfb_close
+<4>[   15.862540] 
+<6>[   23.895295] usbcore: deregistering interface driver cdc_ncm
+<6>[   23.897512] cdc_ncm 1-1.1:1.1 usb0: unregister 'cdc_ncm' usb-Anyka usb host controller-1.1, CDC NCM
+<6>[   24.100570] ak-hshcd 20200000.usb: remove, state 1
+<6>[   24.100620] usb usb1: USB disconnect, device number 1
+<6>[   24.100633] usb 1-1: USB disconnect, device number 2
+<6>[   24.100645] usb 1-1.1: USB disconnect, device number 3
+<6>[   24.102317] ak-hshcd 20200000.usb: USB bus 1 deregistered
+<4>[   24.119466] load_module->ak_udc
+<6>[   24.119819] udc driver initialize, (c) 2013 Anyka
+<4>[   24.127039] f_audio_bind:764
+<6>[   24.128423] akudc start() 'configfs-gadget'
+<6>[   24.128459] binding gadget driver 'configfs-gadget'
