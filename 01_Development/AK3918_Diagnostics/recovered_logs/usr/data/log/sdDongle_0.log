@@ -1,0 +1,176 @@
+[Suding-00:00:02:280] Try to open port: /dev/rf_serial.
+
+rmmod: can't unload module 'cdc_ncm': No such file or directory
+rmmod: can't unload module 'usbnet': No such file or directory
+Start fake cp!
+#modify bt name: dongle-1234 type:0
+link type:0
+init:73
+PLATFORM_AK3918 usb switch host!
+/bin/sh: can't create /sys/kernel/config/usb_gadget/anyka/UDC: nonexistent directory
+rmmod: can't unload module 'ak_udc': No such file or directory
+[Suding-00:00:02:384] Try to open port: /dev/rf_serial.
+
+get input 7d13420115311234567890123456 
+[Suding-00:00:02:496] Try to open port: /dev/rf_serial.
+
+ash: write error: No such device
+init:287 btmac_str:d2:8c:71:89:5e:58
+persist.sys.cp.iap_carplay_session is 1
+[Suding-00:00:02:566] iap2 init finished
+[Suding-00:00:02:566] iap2_wifi_init:609 
+
+[Suding-00:00:02:567] iap2_wifi_init:623 
+
+[Suding-00:00:02:571] HAVE_MEDIABUTTON enable
+addBtNotifyListener:932  mNotifyCb:0x16e9718
+addBtNotifyListener:412  mNotifyCb:0x16e9718
+[Suding-00:00:02:572] carplay_reverse_server_init:937
+
+[Suding-00:00:02:603] Try to open port: /dev/rf_serial.
+
+[Suding-00:00:02:688] carplay_reverse_server_init:950
+
+[Suding-00:00:02:688] carplay_reverse_server_init:956
+
+[Suding-00:00:02:689] carplay_reverse_server_init:964
+
+[Suding-00:00:02:689] carplay_reverse_server_init:969
+
+SessionNotifyStatus:937 status:11
+usb switch dev!
+PLATFORM_AK3918 usb switch dev!
+[Suding-00:00:02:712] Try to open port: /dev/rf_serial.
+
+[Suding-00:00:02:734] carplay_reverse_server_init:990
+
+init:347
+[Suding-00:00:02:735] send_command AT#QI
+
+[Suding-00:00:02:735] [s_client_id=10]
+
+[Suding-00:00:02:736] send_command AT#QN
+
+[Suding-00:00:02:736] [s_client_id=10]
+
+[Suding-00:00:03:159] switch host mode...
+
+SessionNotifyStatus:937 status:10
+usb switch host!
+PLATFORM_AK3918 usb switch host!
+[Suding-00:00:03:197] ##usb_dev_monitor:1159 start_timer watch_switch_timer 7s 
+
+[Suding-00:00:03:308] usb event vid:1d6b, pid:0002 bDeviceClass:09 bDeviceSubClass:00
+
+[Suding-00:00:03:308] found a usb hub dev
+
+[Suding-00:00:04:576] send_command AT#QI
+
+[Suding-00:00:04:576] [s_client_id=10]
+
+[Suding-00:00:04:577] send_command AT#QN
+
+[Suding-00:00:04:577] [s_client_id=10]
+
+[Suding-00:00:06:577] send_command AT#QI
+
+[Suding-00:00:06:578] [s_client_id=10]
+
+[Suding-00:00:08:580] send_command AT#QI
+
+[Suding-00:00:08:580] [s_client_id=10]
+
+[Suding-00:00:10:588] send_command AT#QI
+
+[Suding-00:00:10:588] [s_client_id=10]
+
+[Suding-00:00:12:598] send_command AT#QI
+
+[Suding-00:00:12:598] [s_client_id=10]
+
+[Suding-00:00:13:201] swtich timer proc retry count:0
+
+SessionNotifyStatus:937 status:10
+usb switch host!
+PLATFORM_AK3918 usb switch host!
+sh: write error: No such device
+rmmod: can't unload module 'ak_udc': No such file or directory
+insmod: can't insert '/usr/modules/ak_hcd.ko': File exists
+SessionNotifyStatus:937 status:11
+usb switch dev!
+PLATFORM_AK3918 usb switch dev!
+[Suding-00:00:13:296] usb event vid:1d6b, pid:0002 bDeviceClass:09 bDeviceSubClass:00
+
+[Suding-00:00:13:296] found a usb hub dev
+
+[Suding-00:00:14:604] send_command AT#QI
+
+[Suding-00:00:14:604] [s_client_id=10]
+
+[Suding-00:00:16:612] send_command AT#QI
+
+[Suding-00:00:16:612] [s_client_id=10]
+
+[Suding-00:00:18:612] send_command AT#QI
+
+[Suding-00:00:18:613] [s_client_id=10]
+
+[Suding-00:00:20:621] send_command AT#QI
+
+[Suding-00:00:20:621] [s_client_id=10]
+
+[Suding-00:00:22:624] send_command AT#QI
+
+[Suding-00:00:22:624] [s_client_id=10]
+
+[Suding-00:00:24:632] send_command AT#QI
+
+[Suding-00:00:24:632] [s_client_id=10]
+
+[Suding-00:00:26:640] send_command AT#QI
+
+[Suding-00:00:26:640] [s_client_id=10]
+
+[Suding-00:00:28:650] send_command AT#QI
+
+[Suding-00:00:28:650] [s_client_id=10]
+
+[Suding-00:00:30:658] send_command AT#QI
+
+[Suding-00:00:30:658] [s_client_id=10]
+
+[Suding-00:00:32:668] send_command AT#QI
+
+[Suding-00:00:32:668] [s_client_id=10]
+
+[Suding-00:00:34:678] send_command AT#QI
+
+[Suding-00:00:34:678] [s_client_id=10]
+
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+support wl cp, bt addr:98:E8:59:EB:B6:DF

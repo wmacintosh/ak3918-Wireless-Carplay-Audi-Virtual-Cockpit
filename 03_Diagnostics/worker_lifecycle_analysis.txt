@@ -1,0 +1,1050 @@
+=== pthread_create at instruction ===
+   180c4:	e5bcfff8 	ldr	pc, [ip, #4088]!	@ 0xff8
+
+000180c8 <getIpAddress@plt>:
+   180c8:	e28fc601 	add	ip, pc, #1048576	@ 0x100000
+   180cc:	e28cca1d 	add	ip, ip, #118784	@ 0x1d000
+   180d0:	e5bcfff0 	ldr	pc, [ip, #4080]!	@ 0xff0
+
+000180d4 <pthread_mutex_init@plt>:
+   180d4:	e28fc601 	add	ip, pc, #1048576	@ 0x100000
+   180d8:	e28cca1d 	add	ip, ip, #118784	@ 0x1d000
+   180dc:	e5bcffe8 	ldr	pc, [ip, #4072]!	@ 0xfe8
+
+000180e0 <get_sps_pps_size@plt>:
+   180e0:	e28fc601 	add	ip, pc, #1048576	@ 0x100000
+   180e4:	e28cca1d 	add	ip, ip, #118784	@ 0x1d000
+   180e8:	e5bcffe0 	ldr	pc, [ip, #4064]!	@ 0xfe0
+
+000180ec <_ZNKSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6substrEjj@plt>:
+   180ec:	e28fc601 	add	ip, pc, #1048576	@ 0x100000
+   180f0:	e28cca1d 	add	ip, ip, #118784	@ 0x1d000
+   180f4:	e5bcffd8 	ldr	pc, [ip, #4056]!	@ 0xfd8
+
+000180f8 <pthread_create@plt>:
+
+=== pthread_create at instruction ===
+   1f9c0:	e08f0000 	add	r0, pc, r0
+   1f9c4:	ebffe5ac 	bl	1907c <system@plt>
+   1f9c8:	e1a00005 	mov	r0, r5
+   1f9cc:	e3a01020 	mov	r1, #32
+   1f9d0:	ebffe4ad 	bl	18c8c <timestamp_ext@plt>
+   1f9d4:	e59f13e8 	ldr	r1, [pc, #1000]	@ 1fdc4 <iap2_sim_link_status@@Base+0x6b0>
+   1f9d8:	e1a02005 	mov	r2, r5
+   1f9dc:	e08f1001 	add	r1, pc, r1
+   1f9e0:	e5940000 	ldr	r0, [r4]
+   1f9e4:	ebffe1c9 	bl	18110 <fprintf@plt>
+   1f9e8:	e5940000 	ldr	r0, [r4]
+   1f9ec:	ebffe320 	bl	18674 <fflush@plt>
+   1f9f0:	e1a00005 	mov	r0, r5
+   1f9f4:	ebffe2fa 	bl	185e4 <pthread_attr_init@plt>
+   1f9f8:	e3a01001 	mov	r1, #1
+   1f9fc:	e1a00005 	mov	r0, r5
+   1fa00:	ebffe36f 	bl	187c4 <pthread_attr_setdetachstate@plt>
+   1fa04:	e59f23bc 	ldr	r2, [pc, #956]	@ 1fdc8 <iap2_sim_link_status@@Base+0x6b4>
+   1fa08:	e3a03000 	mov	r3, #0
+   1fa0c:	e08f2002 	add	r2, pc, r2
+   1fa10:	e1a01005 	mov	r1, r5
+   1fa14:	e28d0020 	add	r0, sp, #32
+   1fa18:	ebffe1b6 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   20f04:	e08f0000 	add	r0, pc, r0
+   20f08:	ebffe05b 	bl	1907c <system@plt>
+   20f0c:	e3a01020 	mov	r1, #32
+   20f10:	e1a00005 	mov	r0, r5
+   20f14:	ebffdf5c 	bl	18c8c <timestamp_ext@plt>
+   20f18:	e59f13f8 	ldr	r1, [pc, #1016]	@ 21318 <iap2_sim_link_status@@Base+0x1c04>
+   20f1c:	e1a02005 	mov	r2, r5
+   20f20:	e08f1001 	add	r1, pc, r1
+   20f24:	e5940000 	ldr	r0, [r4]
+   20f28:	ebffdc78 	bl	18110 <fprintf@plt>
+   20f2c:	e5940000 	ldr	r0, [r4]
+   20f30:	ebffddcf 	bl	18674 <fflush@plt>
+   20f34:	e1a00006 	mov	r0, r6
+   20f38:	ebffdda9 	bl	185e4 <pthread_attr_init@plt>
+   20f3c:	e3a01001 	mov	r1, #1
+   20f40:	e1a00006 	mov	r0, r6
+   20f44:	ebffde1e 	bl	187c4 <pthread_attr_setdetachstate@plt>
+   20f48:	e59f23cc 	ldr	r2, [pc, #972]	@ 2131c <iap2_sim_link_status@@Base+0x1c08>
+   20f4c:	e1a01006 	mov	r1, r6
+   20f50:	e3a03000 	mov	r3, #0
+   20f54:	e08f2002 	add	r2, pc, r2
+   20f58:	e1a0000d 	mov	r0, sp
+   20f5c:	ebffdc65 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   21a78:	e58d3000 	str	r3, [sp]
+   21a7c:	e1a01008 	mov	r1, r8
+   21a80:	e1a03009 	mov	r3, r9
+   21a84:	e5940000 	ldr	r0, [r4]
+   21a88:	ebffd9a0 	bl	18110 <fprintf@plt>
+   21a8c:	e5940000 	ldr	r0, [r4]
+   21a90:	ebffdaf7 	bl	18674 <fflush@plt>
+   21a94:	e59f0400 	ldr	r0, [pc, #1024]	@ 21e9c <iap2_sim_msg_identify@@Base+0x604>
+   21a98:	e3a01000 	mov	r1, #0
+   21a9c:	e08f0000 	add	r0, pc, r0
+   21aa0:	ebffdc97 	bl	18d04 <ark_set_info_int@plt>
+   21aa4:	e1a00007 	mov	r0, r7
+   21aa8:	ebffdacd 	bl	185e4 <pthread_attr_init@plt>
+   21aac:	e3a01001 	mov	r1, #1
+   21ab0:	e1a00007 	mov	r0, r7
+   21ab4:	ebffdb42 	bl	187c4 <pthread_attr_setdetachstate@plt>
+   21ab8:	e59f23e0 	ldr	r2, [pc, #992]	@ 21ea0 <iap2_sim_msg_identify@@Base+0x608>
+   21abc:	e28d5028 	add	r5, sp, #40	@ 0x28
+   21ac0:	e3a03000 	mov	r3, #0
+   21ac4:	e08f2002 	add	r2, pc, r2
+   21ac8:	e1a01007 	mov	r1, r7
+   21acc:	e1a00005 	mov	r0, r5
+   21ad0:	ebffd988 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   26a5c:	e3a02000 	mov	r2, #0
+   26a60:	e08f3003 	add	r3, pc, r3
+   26a64:	e2833c05 	add	r3, r3, #1280	@ 0x500
+   26a68:	e2833008 	add	r3, r3, #8
+   26a6c:	e58d3004 	str	r3, [sp, #4]
+   26a70:	e3a03fdf 	mov	r3, #892	@ 0x37c
+   26a74:	e58d3000 	str	r3, [sp]
+   26a78:	e59f30b8 	ldr	r3, [pc, #184]	@ 26b38 <iap2_sim_msg_identify@@Base+0x52a0>
+   26a7c:	e58d2008 	str	r2, [sp, #8]
+   26a80:	e08f3003 	add	r3, pc, r3
+   26a84:	e1a01004 	mov	r1, r4
+   26a88:	e1a00002 	mov	r0, r2
+   26a8c:	eb01e078 	bl	9ec74 <_IPCAgent_ReadHandler@@Base+0x112c>
+   26a90:	ea000017 	b	26af4 <iap2_sim_msg_identify@@Base+0x525c>
+   26a94:	e59f50a0 	ldr	r5, [pc, #160]	@ 26b3c <iap2_sim_msg_identify@@Base+0x52a4>
+   26a98:	e59f20a0 	ldr	r2, [pc, #160]	@ 26b40 <iap2_sim_msg_identify@@Base+0x52a8>
+   26a9c:	e08f5005 	add	r5, pc, r5
+   26aa0:	e2856038 	add	r6, r5, #56	@ 0x38
+   26aa4:	e1a01004 	mov	r1, r4
+   26aa8:	e5973008 	ldr	r3, [r7, #8]
+   26aac:	e08f2002 	add	r2, pc, r2
+   26ab0:	e1a00006 	mov	r0, r6
+   26ab4:	ebffc58f 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   26c4c:	0a00000e 	beq	26c8c <iap2_sim_msg_identify@@Base+0x53f4>
+   26c50:	e59f3130 	ldr	r3, [pc, #304]	@ 26d88 <iap2_sim_msg_identify@@Base+0x54f0>
+   26c54:	e3a02000 	mov	r2, #0
+   26c58:	e08f3003 	add	r3, pc, r3
+   26c5c:	e2833e51 	add	r3, r3, #1296	@ 0x510
+   26c60:	e2833009 	add	r3, r3, #9
+   26c64:	e58d3004 	str	r3, [sp, #4]
+   26c68:	e59f311c 	ldr	r3, [pc, #284]	@ 26d8c <iap2_sim_msg_identify@@Base+0x54f4>
+   26c6c:	e1a01005 	mov	r1, r5
+   26c70:	e58d3000 	str	r3, [sp]
+   26c74:	e59f3114 	ldr	r3, [pc, #276]	@ 26d90 <iap2_sim_msg_identify@@Base+0x54f8>
+   26c78:	e58d2008 	str	r2, [sp, #8]
+   26c7c:	e08f3003 	add	r3, pc, r3
+   26c80:	e1a00002 	mov	r0, r2
+   26c84:	eb01dffa 	bl	9ec74 <_IPCAgent_ReadHandler@@Base+0x112c>
+   26c88:	ea00001f 	b	26d0c <iap2_sim_msg_identify@@Base+0x5474>
+   26c8c:	e59f2100 	ldr	r2, [pc, #256]	@ 26d94 <iap2_sim_msg_identify@@Base+0x54fc>
+   26c90:	e2849030 	add	r9, r4, #48	@ 0x30
+   26c94:	e1a01005 	mov	r1, r5
+   26c98:	e1a03005 	mov	r3, r5
+   26c9c:	e08f2002 	add	r2, pc, r2
+   26ca0:	e1a00009 	mov	r0, r9
+   26ca4:	ebffc513 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   2a080:	ebffb7bc 	bl	17f78 <exit@plt>
+   2a084:	0010c004 	andseq	ip, r0, r4
+   2a088:	000008b0 			@ <UNDEFINED> instruction: 0x000008b0
+   2a08c:	00110754 	andseq	r0, r1, r4, asr r7
+   2a090:	000cb495 	muleq	ip, r5, r4
+   2a094:	000007a4 	andeq	r0, r0, r4, lsr #15
+   2a098:	00000938 	andeq	r0, r0, r8, lsr r9
+   2a09c:	000007c8 	andeq	r0, r0, r8, asr #15
+   2a0a0:	001106e0 	andseq	r0, r1, r0, ror #13
+   2a0a4:	e92d4010 	push	{r4, lr}
+   2a0a8:	e24dd028 	sub	sp, sp, #40	@ 0x28
+   2a0ac:	e28d4004 	add	r4, sp, #4
+   2a0b0:	e1a00004 	mov	r0, r4
+   2a0b4:	ebffb94a 	bl	185e4 <pthread_attr_init@plt>
+   2a0b8:	e3a01001 	mov	r1, #1
+   2a0bc:	e1a00004 	mov	r0, r4
+   2a0c0:	ebffb9bf 	bl	187c4 <pthread_attr_setdetachstate@plt>
+   2a0c4:	e59f2020 	ldr	r2, [pc, #32]	@ 2a0ec <iap2_sim_msg_identify@@Base+0x8854>
+   2a0c8:	e3a03000 	mov	r3, #0
+   2a0cc:	e08f2002 	add	r2, pc, r2
+   2a0d0:	e1a01004 	mov	r1, r4
+   2a0d4:	e1a0000d 	mov	r0, sp
+   2a0d8:	ebffb806 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   2eeb4:	000c75c2 	andeq	r7, ip, r2, asr #11
+   2eeb8:	000c759a 	muleq	ip, sl, r5
+   2eebc:	000008b0 			@ <UNDEFINED> instruction: 0x000008b0
+   2eec0:	000c7856 	andeq	r7, ip, r6, asr r8
+   2eec4:	000002b5 			@ <UNDEFINED> instruction: 0x000002b5
+   2eec8:	000c770f 	andeq	r7, ip, pc, lsl #14
+   2eecc:	e92d4070 	push	{r4, r5, r6, lr}
+   2eed0:	e59f4058 	ldr	r4, [pc, #88]	@ 2ef30 <video_fake_video_conifig_notify_impl@@Base+0x62c>
+   2eed4:	e08f4004 	add	r4, pc, r4
+   2eed8:	e284000c 	add	r0, r4, #12
+   2eedc:	ebffa61d 	bl	18758 <pthread_mutex_lock@plt>
+   2eee0:	e5943024 	ldr	r3, [r4, #36]	@ 0x24
+   2eee4:	e3530000 	cmp	r3, #0
+   2eee8:	13e05000 	mvnne	r5, #0
+   2eeec:	1a000009 	bne	2ef18 <video_fake_video_conifig_notify_impl@@Base+0x614>
+   2eef0:	e3a02001 	mov	r2, #1
+   2eef4:	e5842024 	str	r2, [r4, #36]	@ 0x24
+   2eef8:	e59f2034 	ldr	r2, [pc, #52]	@ 2ef34 <video_fake_video_conifig_notify_impl@@Base+0x630>
+   2eefc:	e2846028 	add	r6, r4, #40	@ 0x28
+   2ef00:	e08f2002 	add	r2, pc, r2
+   2ef04:	e1a01003 	mov	r1, r3
+   2ef08:	e1a00006 	mov	r0, r6
+   2ef0c:	ebffa479 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   33498:	e59f33ac 	ldr	r3, [pc, #940]	@ 3384c <video_fake_video_conifig_notify_impl@@Base+0x4f48>
+   3349c:	e3a02000 	mov	r2, #0
+   334a0:	e08f3003 	add	r3, pc, r3
+   334a4:	e2833e12 	add	r3, r3, #288	@ 0x120
+   334a8:	e5901000 	ldr	r1, [r0]
+   334ac:	e58d3004 	str	r3, [sp, #4]
+   334b0:	e59f3398 	ldr	r3, [pc, #920]	@ 33850 <video_fake_video_conifig_notify_impl@@Base+0x4f4c>
+   334b4:	e59f0398 	ldr	r0, [pc, #920]	@ 33854 <video_fake_video_conifig_notify_impl@@Base+0x4f50>
+   334b8:	e58d3000 	str	r3, [sp]
+   334bc:	e59f3394 	ldr	r3, [pc, #916]	@ 33858 <video_fake_video_conifig_notify_impl@@Base+0x4f54>
+   334c0:	e1510002 	cmp	r1, r2
+   334c4:	01a01000 	moveq	r1, r0
+   334c8:	e58d2008 	str	r2, [sp, #8]
+   334cc:	e08f3003 	add	r3, pc, r3
+   334d0:	e1a00002 	mov	r0, r2
+   334d4:	eb01ade6 	bl	9ec74 <_IPCAgent_ReadHandler@@Base+0x112c>
+   334d8:	e59f237c 	ldr	r2, [pc, #892]	@ 3385c <video_fake_video_conifig_notify_impl@@Base+0x4f58>
+   334dc:	e2848f95 	add	r8, r4, #596	@ 0x254
+   334e0:	e1a03004 	mov	r3, r4
+   334e4:	e08f2002 	add	r2, pc, r2
+   334e8:	e3a01000 	mov	r1, #0
+   334ec:	e1a00008 	mov	r0, r8
+   334f0:	ebff9300 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   33690:	e1a01005 	mov	r1, r5
+   33694:	e58d3000 	str	r3, [sp]
+   33698:	e59f31f0 	ldr	r3, [pc, #496]	@ 33890 <video_fake_video_conifig_notify_impl@@Base+0x4f8c>
+   3369c:	e58d2008 	str	r2, [sp, #8]
+   336a0:	e08f3003 	add	r3, pc, r3
+   336a4:	e1a00002 	mov	r0, r2
+   336a8:	eb01ad71 	bl	9ec74 <_IPCAgent_ReadHandler@@Base+0x112c>
+   336ac:	e1a00004 	mov	r0, r4
+   336b0:	ebff925d 	bl	1802c <free@plt>
+   336b4:	e3a04000 	mov	r4, #0
+   336b8:	ea00002b 	b	3376c <video_fake_video_conifig_notify_impl@@Base+0x4e68>
+   336bc:	e59f31d0 	ldr	r3, [pc, #464]	@ 33894 <video_fake_video_conifig_notify_impl@@Base+0x4f90>
+   336c0:	e59f21d0 	ldr	r2, [pc, #464]	@ 33898 <video_fake_video_conifig_notify_impl@@Base+0x4f94>
+   336c4:	e08f3003 	add	r3, pc, r3
+   336c8:	e5843244 	str	r3, [r4, #580]	@ 0x244
+   336cc:	e2846f49 	add	r6, r4, #292	@ 0x124
+   336d0:	e3a03001 	mov	r3, #1
+   336d4:	e5c43121 	strb	r3, [r4, #289]	@ 0x121
+   336d8:	e1a01005 	mov	r1, r5
+   336dc:	e1a03004 	mov	r3, r4
+   336e0:	e08f2002 	add	r2, pc, r2
+   336e4:	e1a00006 	mov	r0, r6
+   336e8:	ebff9282 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   38898:	e2504000 	subs	r4, r0, #0
+   3889c:	0a00000b 	beq	388d0 <wifi_iap2_data_send@@Base+0x7cc>
+   388a0:	e59f31e4 	ldr	r3, [pc, #484]	@ 38a8c <wifi_iap2_data_send@@Base+0x988>
+   388a4:	e3a02000 	mov	r2, #0
+   388a8:	e08f3003 	add	r3, pc, r3
+   388ac:	e2833e1d 	add	r3, r3, #464	@ 0x1d0
+   388b0:	e2833003 	add	r3, r3, #3
+   388b4:	e58d3004 	str	r3, [sp, #4]
+   388b8:	e3a03f55 	mov	r3, #340	@ 0x154
+   388bc:	e58d3000 	str	r3, [sp]
+   388c0:	e59f31c8 	ldr	r3, [pc, #456]	@ 38a90 <wifi_iap2_data_send@@Base+0x98c>
+   388c4:	e58d2008 	str	r2, [sp, #8]
+   388c8:	e08f3003 	add	r3, pc, r3
+   388cc:	ea000015 	b	38928 <wifi_iap2_data_send@@Base+0x824>
+   388d0:	e59f51bc 	ldr	r5, [pc, #444]	@ 38a94 <wifi_iap2_data_send@@Base+0x990>
+   388d4:	e59f21bc 	ldr	r2, [pc, #444]	@ 38a98 <wifi_iap2_data_send@@Base+0x994>
+   388d8:	e08f5005 	add	r5, pc, r5
+   388dc:	e2857038 	add	r7, r5, #56	@ 0x38
+   388e0:	e1a03004 	mov	r3, r4
+   388e4:	e1a01004 	mov	r1, r4
+   388e8:	e08f2002 	add	r2, pc, r2
+   388ec:	e1a00007 	mov	r0, r7
+   388f0:	ebff7e00 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   38954:	e08f3003 	add	r3, pc, r3
+   38958:	e2833e1d 	add	r3, r3, #464	@ 0x1d0
+   3895c:	e2833003 	add	r3, r3, #3
+   38960:	e58d3004 	str	r3, [sp, #4]
+   38964:	e59f3144 	ldr	r3, [pc, #324]	@ 38ab0 <wifi_iap2_data_send@@Base+0x9ac>
+   38968:	e58d4008 	str	r4, [sp, #8]
+   3896c:	e58d3000 	str	r3, [sp]
+   38970:	e59f313c 	ldr	r3, [pc, #316]	@ 38ab4 <wifi_iap2_data_send@@Base+0x9b0>
+   38974:	e1a01004 	mov	r1, r4
+   38978:	e08f3003 	add	r3, pc, r3
+   3897c:	e08f2002 	add	r2, pc, r2
+   38980:	eb0198bb 	bl	9ec74 <_IPCAgent_ReadHandler@@Base+0x112c>
+   38984:	e59f412c 	ldr	r4, [pc, #300]	@ 38ab8 <wifi_iap2_data_send@@Base+0x9b4>
+   38988:	ea00002f 	b	38a4c <wifi_iap2_data_send@@Base+0x948>
+   3898c:	e59f2128 	ldr	r2, [pc, #296]	@ 38abc <wifi_iap2_data_send@@Base+0x9b8>
+   38990:	e3a03001 	mov	r3, #1
+   38994:	e2857044 	add	r7, r5, #68	@ 0x44
+   38998:	e5853040 	str	r3, [r5, #64]	@ 0x40
+   3899c:	e1a01004 	mov	r1, r4
+   389a0:	e1a03004 	mov	r3, r4
+   389a4:	e08f2002 	add	r2, pc, r2
+   389a8:	e1a00007 	mov	r0, r7
+   389ac:	ebff7dd1 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   3e318:	e491000c 	ldr	r0, [r1], #12
+   3e31c:	e3a0206e 	mov	r2, #110	@ 0x6e
+   3e320:	ebff6a74 	bl	18cf8 <bind@plt>
+   3e324:	e3700001 	cmn	r0, #1
+   3e328:	0a000014 	beq	3e380 <cpSessionCommandCompletionFunc@@Base+0x1814>
+   3e32c:	e59f1094 	ldr	r1, [pc, #148]	@ 3e3c8 <cpSessionCommandCompletionFunc@@Base+0x185c>
+   3e330:	e1c467ba 	strh	r6, [r4, #122]	@ 0x7a
+   3e334:	e08f1001 	add	r1, pc, r1
+   3e338:	e284007c 	add	r0, r4, #124	@ 0x7c
+   3e33c:	ebff68de 	bl	186bc <strcpy@plt>
+   3e340:	e1a01004 	mov	r1, r4
+   3e344:	e491007a 	ldr	r0, [r1], #122	@ 0x7a
+   3e348:	e3a0206e 	mov	r2, #110	@ 0x6e
+   3e34c:	ebff6700 	bl	17f54 <connect@plt>
+   3e350:	e3700001 	cmn	r0, #1
+   3e354:	0a000009 	beq	3e380 <cpSessionCommandCompletionFunc@@Base+0x1814>
+   3e358:	e59f206c 	ldr	r2, [pc, #108]	@ 3e3cc <cpSessionCommandCompletionFunc@@Base+0x1860>
+   3e35c:	e28460e8 	add	r6, r4, #232	@ 0xe8
+   3e360:	e1a03004 	mov	r3, r4
+   3e364:	e08f2002 	add	r2, pc, r2
+   3e368:	e3a01000 	mov	r1, #0
+   3e36c:	e1a00006 	mov	r0, r6
+   3e370:	ebff6760 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   3fbbc:	ebff64aa 	bl	18e6c <close@plt>
+   3fbc0:	ea000000 	b	3fbc8 <cpSessionCommandCompletionFunc@@Base+0x305c>
+   3fbc4:	e1a04008 	mov	r4, r8
+   3fbc8:	e59f80d8 	ldr	r8, [pc, #216]	@ 3fca8 <cpSessionCommandCompletionFunc@@Base+0x313c>
+   3fbcc:	e3740001 	cmn	r4, #1
+   3fbd0:	e08f8008 	add	r8, pc, r8
+   3fbd4:	e588401c 	str	r4, [r8, #28]
+   3fbd8:	1a000007 	bne	3fbfc <cpSessionCommandCompletionFunc@@Base+0x3090>
+   3fbdc:	ebff62bf 	bl	186e0 <__errno_location@plt>
+   3fbe0:	e5900000 	ldr	r0, [r0]
+   3fbe4:	ebff64fd 	bl	18fe0 <strerror@plt>
+   3fbe8:	e1a01000 	mov	r1, r0
+   3fbec:	e59f00b8 	ldr	r0, [pc, #184]	@ 3fcac <cpSessionCommandCompletionFunc@@Base+0x3140>
+   3fbf0:	e08f0000 	add	r0, pc, r0
+   3fbf4:	ebff60eb 	bl	17fa8 <printf@plt>
+   3fbf8:	ea00000e 	b	3fc38 <cpSessionCommandCompletionFunc@@Base+0x30cc>
+   3fbfc:	e59f20ac 	ldr	r2, [pc, #172]	@ 3fcb0 <cpSessionCommandCompletionFunc@@Base+0x3144>
+   3fc00:	e288403c 	add	r4, r8, #60	@ 0x3c
+   3fc04:	e2883018 	add	r3, r8, #24
+   3fc08:	e08f2002 	add	r2, pc, r2
+   3fc0c:	e1a01005 	mov	r1, r5
+   3fc10:	e1a00004 	mov	r0, r4
+   3fc14:	ebff6137 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   3fcec:	eaff61fd 	b	184e8 <pthread_mutex_unlock@plt>
+   3fcf0:	000fb5c4 	andeq	fp, pc, r4, asr #11
+   3fcf4:	e92d4070 	push	{r4, r5, r6, lr}
+   3fcf8:	e59f4078 	ldr	r4, [pc, #120]	@ 3fd78 <cpSessionCommandCompletionFunc@@Base+0x320c>
+   3fcfc:	e08f4004 	add	r4, pc, r4
+   3fd00:	e1a00004 	mov	r0, r4
+   3fd04:	ebff6293 	bl	18758 <pthread_mutex_lock@plt>
+   3fd08:	e5d43024 	ldrb	r3, [r4, #36]	@ 0x24
+   3fd0c:	e3530001 	cmp	r3, #1
+   3fd10:	03e05000 	mvneq	r5, #0
+   3fd14:	0a000012 	beq	3fd64 <cpSessionCommandCompletionFunc@@Base+0x31f8>
+   3fd18:	e59f205c 	ldr	r2, [pc, #92]	@ 3fd7c <cpSessionCommandCompletionFunc@@Base+0x3210>
+   3fd1c:	e3a03001 	mov	r3, #1
+   3fd20:	e5c43024 	strb	r3, [r4, #36]	@ 0x24
+   3fd24:	e2846034 	add	r6, r4, #52	@ 0x34
+   3fd28:	e3a03003 	mov	r3, #3
+   3fd2c:	e3a01000 	mov	r1, #0
+   3fd30:	e584302c 	str	r3, [r4, #44]	@ 0x2c
+   3fd34:	e08f2002 	add	r2, pc, r2
+   3fd38:	e2843018 	add	r3, r4, #24
+   3fd3c:	e1a00006 	mov	r0, r6
+   3fd40:	e5841028 	str	r1, [r4, #40]	@ 0x28
+   3fd44:	ebff60eb 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   3ff78:	000b9416 	andeq	r9, fp, r6, lsl r4
+   3ff7c:	000b985c 	andeq	r9, fp, ip, asr r8
+   3ff80:	000003df 	ldrdeq	r0, [r0], -pc	@ <UNPREDICTABLE>
+   3ff84:	000003e1 	andeq	r0, r0, r1, ror #7
+   3ff88:	000b93b6 			@ <UNDEFINED> instruction: 0x000b93b6
+   3ff8c:	000b97f8 	strdeq	r9, [fp], -r8
+   3ff90:	000003e3 	andeq	r0, r0, r3, ror #7
+   3ff94:	e92d4010 	push	{r4, lr}
+   3ff98:	e24dd028 	sub	sp, sp, #40	@ 0x28
+   3ff9c:	e28d4004 	add	r4, sp, #4
+   3ffa0:	e1a00004 	mov	r0, r4
+   3ffa4:	ebff618e 	bl	185e4 <pthread_attr_init@plt>
+   3ffa8:	e3a01001 	mov	r1, #1
+   3ffac:	e1a00004 	mov	r0, r4
+   3ffb0:	ebff6203 	bl	187c4 <pthread_attr_setdetachstate@plt>
+   3ffb4:	e59f3028 	ldr	r3, [pc, #40]	@ 3ffe4 <cpSessionCommandCompletionFunc@@Base+0x3478>
+   3ffb8:	e59f2028 	ldr	r2, [pc, #40]	@ 3ffe8 <cpSessionCommandCompletionFunc@@Base+0x347c>
+   3ffbc:	e08f3003 	add	r3, pc, r3
+   3ffc0:	e2833018 	add	r3, r3, #24
+   3ffc4:	e08f2002 	add	r2, pc, r2
+   3ffc8:	e1a01004 	mov	r1, r4
+   3ffcc:	e1a0000d 	mov	r0, sp
+   3ffd0:	ebff6048 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   40740:	eb0021e5 	bl	48edc <cpSessionCommandCompletionFunc@@Base+0xc370>
+   40744:	e3a04001 	mov	r4, #1
+   40748:	e59f307c 	ldr	r3, [pc, #124]	@ 407cc <cpSessionCommandCompletionFunc@@Base+0x3c60>
+   4074c:	e1550003 	cmp	r5, r3
+   40750:	1a000013 	bne	407a4 <cpSessionCommandCompletionFunc@@Base+0x3c38>
+   40754:	e28d500c 	add	r5, sp, #12
+   40758:	e3a06001 	mov	r6, #1
+   4075c:	e5c76005 	strb	r6, [r7, #5]
+   40760:	e1a00005 	mov	r0, r5
+   40764:	ebff5f9e 	bl	185e4 <pthread_attr_init@plt>
+   40768:	e1a01006 	mov	r1, r6
+   4076c:	e1a00005 	mov	r0, r5
+   40770:	ebff6013 	bl	187c4 <pthread_attr_setdetachstate@plt>
+   40774:	e59f0054 	ldr	r0, [pc, #84]	@ 407d0 <cpSessionCommandCompletionFunc@@Base+0x3c64>
+   40778:	e1a01006 	mov	r1, r6
+   4077c:	e08f0000 	add	r0, pc, r0
+   40780:	ebff615f 	bl	18d04 <ark_set_info_int@plt>
+   40784:	e59f2048 	ldr	r2, [pc, #72]	@ 407d4 <cpSessionCommandCompletionFunc@@Base+0x3c68>
+   40788:	e1a03007 	mov	r3, r7
+   4078c:	e08f2002 	add	r2, pc, r2
+   40790:	e1a01005 	mov	r1, r5
+   40794:	e28d0008 	add	r0, sp, #8
+   40798:	ebff5e56 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   40dbc:	0a000003 	beq	40dd0 <cpSessionCommandCompletionFunc@@Base+0x4264>
+   40dc0:	e59f008c 	ldr	r0, [pc, #140]	@ 40e54 <cpSessionCommandCompletionFunc@@Base+0x42e8>
+   40dc4:	e08f0000 	add	r0, pc, r0
+   40dc8:	ebff5d09 	bl	181f4 <puts@plt>
+   40dcc:	ea000017 	b	40e30 <cpSessionCommandCompletionFunc@@Base+0x42c4>
+   40dd0:	e3a03001 	mov	r3, #1
+   40dd4:	e5c4301c 	strb	r3, [r4, #28]
+   40dd8:	e5943078 	ldr	r3, [r4, #120]	@ 0x78
+   40ddc:	e5846070 	str	r6, [r4, #112]	@ 0x70
+   40de0:	e3530000 	cmp	r3, #0
+   40de4:	1a000002 	bne	40df4 <cpSessionCommandCompletionFunc@@Base+0x4288>
+   40de8:	e59f0068 	ldr	r0, [pc, #104]	@ 40e58 <cpSessionCommandCompletionFunc@@Base+0x42ec>
+   40dec:	eb000350 	bl	41b34 <cpSessionCommandCompletionFunc@@Base+0x4fc8>
+   40df0:	e5840078 	str	r0, [r4, #120]	@ 0x78
+   40df4:	e59f4060 	ldr	r4, [pc, #96]	@ 40e5c <cpSessionCommandCompletionFunc@@Base+0x42f0>
+   40df8:	e59f2060 	ldr	r2, [pc, #96]	@ 40e60 <cpSessionCommandCompletionFunc@@Base+0x42f4>
+   40dfc:	e08f4004 	add	r4, pc, r4
+   40e00:	e2846058 	add	r6, r4, #88	@ 0x58
+   40e04:	e2843018 	add	r3, r4, #24
+   40e08:	e08f2002 	add	r2, pc, r2
+   40e0c:	e3a01000 	mov	r1, #0
+   40e10:	e1a00006 	mov	r0, r6
+   40e14:	ebff5cb7 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   4664c:	e59f017c 	ldr	r0, [pc, #380]	@ 467d0 <cpSessionCommandCompletionFunc@@Base+0x9c64>
+   46650:	e08f0000 	add	r0, pc, r0
+   46654:	ebff46e6 	bl	181f4 <puts@plt>
+   46658:	e3a01000 	mov	r1, #0
+   4665c:	e5940080 	ldr	r0, [r4, #128]	@ 0x80
+   46660:	ebff4a3a 	bl	18f50 <pthread_join@plt>
+   46664:	e59f0168 	ldr	r0, [pc, #360]	@ 467d4 <cpSessionCommandCompletionFunc@@Base+0x9c68>
+   46668:	e08f0000 	add	r0, pc, r0
+   4666c:	ebff46e0 	bl	181f4 <puts@plt>
+   46670:	e3a03000 	mov	r3, #0
+   46674:	e5843084 	str	r3, [r4, #132]	@ 0x84
+   46678:	e59f0158 	ldr	r0, [pc, #344]	@ 467d8 <cpSessionCommandCompletionFunc@@Base+0x9c6c>
+   4667c:	e59f2158 	ldr	r2, [pc, #344]	@ 467dc <cpSessionCommandCompletionFunc@@Base+0x9c70>
+   46680:	e59d1030 	ldr	r1, [sp, #48]	@ 0x30
+   46684:	e08f0000 	add	r0, pc, r0
+   46688:	ebff4646 	bl	17fa8 <printf@plt>
+   4668c:	e59f214c 	ldr	r2, [pc, #332]	@ 467e0 <cpSessionCommandCompletionFunc@@Base+0x9c74>
+   46690:	e2845080 	add	r5, r4, #128	@ 0x80
+   46694:	e1a03004 	mov	r3, r4
+   46698:	e08f2002 	add	r2, pc, r2
+   4669c:	e3a01000 	mov	r1, #0
+   466a0:	e1a00005 	mov	r0, r5
+   466a4:	ebff4693 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   4668c:	e59f214c 	ldr	r2, [pc, #332]	@ 467e0 <cpSessionCommandCompletionFunc@@Base+0x9c74>
+   46690:	e2845080 	add	r5, r4, #128	@ 0x80
+   46694:	e1a03004 	mov	r3, r4
+   46698:	e08f2002 	add	r2, pc, r2
+   4669c:	e3a01000 	mov	r1, #0
+   466a0:	e1a00005 	mov	r0, r5
+   466a4:	ebff4693 	bl	180f8 <pthread_create@plt>
+   466a8:	e3500000 	cmp	r0, #0
+   466ac:	05845084 	streq	r5, [r4, #132]	@ 0x84
+   466b0:	e1d431bc 	ldrh	r3, [r4, #28]
+   466b4:	e5940018 	ldr	r0, [r4, #24]
+   466b8:	e1c432b0 	strh	r3, [r4, #32]
+   466bc:	e1d431be 	ldrh	r3, [r4, #30]
+   466c0:	e2845068 	add	r5, r4, #104	@ 0x68
+   466c4:	e1c432b2 	strh	r3, [r4, #34]	@ 0x22
+   466c8:	eb002351 	bl	4f414 <iAP2LinkRunLoopRunOnce@@Base+0x468>
+   466cc:	e59f2110 	ldr	r2, [pc, #272]	@ 467e4 <cpSessionCommandCompletionFunc@@Base+0x9c78>
+   466d0:	e3a01000 	mov	r1, #0
+   466d4:	e5c410f4 	strb	r1, [r4, #244]	@ 0xf4
+   466d8:	e1a03004 	mov	r3, r4
+   466dc:	e08f2002 	add	r2, pc, r2
+   466e0:	e1a00005 	mov	r0, r5
+   466e4:	ebff4683 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   46d98:	e1a00006 	mov	r0, r6
+   46d9c:	ebff4610 	bl	185e4 <pthread_attr_init@plt>
+   46da0:	e3500000 	cmp	r0, #0
+   46da4:	11a0a009 	movne	sl, r9
+   46da8:	1a000003 	bne	46dbc <cpSessionCommandCompletionFunc@@Base+0xa250>
+   46dac:	e3a01802 	mov	r1, #131072	@ 0x20000
+   46db0:	e1a00006 	mov	r0, r6
+   46db4:	ebff4676 	bl	18794 <pthread_attr_setstacksize@plt>
+   46db8:	e1a0a006 	mov	sl, r6
+   46dbc:	e59f7210 	ldr	r7, [pc, #528]	@ 46fd4 <cpSessionCommandCompletionFunc@@Base+0xa468>
+   46dc0:	e59f2210 	ldr	r2, [pc, #528]	@ 46fd8 <cpSessionCommandCompletionFunc@@Base+0xa46c>
+   46dc4:	e08f7007 	add	r7, pc, r7
+   46dc8:	e3e03000 	mvn	r3, #0
+   46dcc:	e5c7305d 	strb	r3, [r7, #93]	@ 0x5d
+   46dd0:	e5c7305e 	strb	r3, [r7, #94]	@ 0x5e
+   46dd4:	e287b070 	add	fp, r7, #112	@ 0x70
+   46dd8:	e3a03001 	mov	r3, #1
+   46ddc:	e5c73008 	strb	r3, [r7, #8]
+   46de0:	e08f2002 	add	r2, pc, r2
+   46de4:	e1a03007 	mov	r3, r7
+   46de8:	e1a0100a 	mov	r1, sl
+   46dec:	e1a0000b 	mov	r0, fp
+   46df0:	ebff44c0 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   46de0:	e08f2002 	add	r2, pc, r2
+   46de4:	e1a03007 	mov	r3, r7
+   46de8:	e1a0100a 	mov	r1, sl
+   46dec:	e1a0000b 	mov	r0, fp
+   46df0:	ebff44c0 	bl	180f8 <pthread_create@plt>
+   46df4:	e2509000 	subs	r9, r0, #0
+   46df8:	0a000007 	beq	46e1c <cpSessionCommandCompletionFunc@@Base+0xa2b0>
+   46dfc:	e28d704c 	add	r7, sp, #76	@ 0x4c
+   46e00:	e3a01020 	mov	r1, #32
+   46e04:	e1a00007 	mov	r0, r7
+   46e08:	ebff479f 	bl	18c8c <timestamp_ext@plt>
+   46e0c:	e59f11c8 	ldr	r1, [pc, #456]	@ 46fdc <cpSessionCommandCompletionFunc@@Base+0xa470>
+   46e10:	e1a02007 	mov	r2, r7
+   46e14:	e08f1001 	add	r1, pc, r1
+   46e18:	ea00002f 	b	46edc <cpSessionCommandCompletionFunc@@Base+0xa370>
+   46e1c:	e59f21bc 	ldr	r2, [pc, #444]	@ 46fe0 <cpSessionCommandCompletionFunc@@Base+0xa474>
+   46e20:	e587b074 	str	fp, [r7, #116]	@ 0x74
+   46e24:	e287b078 	add	fp, r7, #120	@ 0x78
+   46e28:	e1a03007 	mov	r3, r7
+   46e2c:	e08f2002 	add	r2, pc, r2
+   46e30:	e1a0100a 	mov	r1, sl
+   46e34:	e1a0000b 	mov	r0, fp
+   46e38:	ebff44ae 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   48d3c:	e3760001 	cmn	r6, #1
+   48d40:	e08f5005 	add	r5, pc, r5
+   48d44:	e5856000 	str	r6, [r5]
+   48d48:	059f011c 	ldreq	r0, [pc, #284]	@ 48e6c <cpSessionCommandCompletionFunc@@Base+0xc300>
+   48d4c:	008f0000 	addeq	r0, pc, r0
+   48d50:	0a000005 	beq	48d6c <cpSessionCommandCompletionFunc@@Base+0xc200>
+   48d54:	ebff3e2e 	bl	18614 <open_local_socket@plt>
+   48d58:	e3700001 	cmn	r0, #1
+   48d5c:	e5850004 	str	r0, [r5, #4]
+   48d60:	1a000003 	bne	48d74 <cpSessionCommandCompletionFunc@@Base+0xc208>
+   48d64:	e59f0104 	ldr	r0, [pc, #260]	@ 48e70 <cpSessionCommandCompletionFunc@@Base+0xc304>
+   48d68:	e08f0000 	add	r0, pc, r0
+   48d6c:	ebff3d20 	bl	181f4 <puts@plt>
+   48d70:	ea000020 	b	48df8 <cpSessionCommandCompletionFunc@@Base+0xc28c>
+   48d74:	e59f20f8 	ldr	r2, [pc, #248]	@ 48e74 <cpSessionCommandCompletionFunc@@Base+0xc308>
+   48d78:	e3a03001 	mov	r3, #1
+   48d7c:	e2856060 	add	r6, r5, #96	@ 0x60
+   48d80:	e5c53008 	strb	r3, [r5, #8]
+   48d84:	e08f2002 	add	r2, pc, r2
+   48d88:	e1a03005 	mov	r3, r5
+   48d8c:	e3a01000 	mov	r1, #0
+   48d90:	e1a00006 	mov	r0, r6
+   48d94:	ebff3cd7 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   4a1d0:	e1a04000 	mov	r4, r0
+   4a1d4:	e585003c 	str	r0, [r5, #60]	@ 0x3c
+   4a1d8:	1a000003 	bne	4a1ec <cpSessionCommandCompletionFunc@@Base+0xd680>
+   4a1dc:	e59f0098 	ldr	r0, [pc, #152]	@ 4a27c <cpSessionCommandCompletionFunc@@Base+0xd710>
+   4a1e0:	e08f0000 	add	r0, pc, r0
+   4a1e4:	ebff3802 	bl	181f4 <puts@plt>
+   4a1e8:	ea000011 	b	4a234 <cpSessionCommandCompletionFunc@@Base+0xd6c8>
+   4a1ec:	e2850094 	add	r0, r5, #148	@ 0x94
+   4a1f0:	e5c57040 	strb	r7, [r5, #64]	@ 0x40
+   4a1f4:	e5856098 	str	r6, [r5, #152]	@ 0x98
+   4a1f8:	ebff37a9 	bl	180a4 <create_timer@plt>
+   4a1fc:	e59f107c 	ldr	r1, [pc, #124]	@ 4a280 <cpSessionCommandCompletionFunc@@Base+0xd714>
+   4a200:	e1a02008 	mov	r2, r8
+   4a204:	e08f1001 	add	r1, pc, r1
+   4a208:	e5950094 	ldr	r0, [r5, #148]	@ 0x94
+   4a20c:	ebff37e9 	bl	181b8 <set_timer_timeout_callback@plt>
+   4a210:	e59f206c 	ldr	r2, [pc, #108]	@ 4a284 <cpSessionCommandCompletionFunc@@Base+0xd718>
+   4a214:	e2857050 	add	r7, r5, #80	@ 0x50
+   4a218:	e1a03008 	mov	r3, r8
+   4a21c:	e08f2002 	add	r2, pc, r2
+   4a220:	e1a01006 	mov	r1, r6
+   4a224:	e1a00007 	mov	r0, r7
+   4a228:	ebff37b2 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   4f5b4:	e28d6004 	add	r6, sp, #4
+   4f5b8:	e5843058 	str	r3, [r4, #88]	@ 0x58
+   4f5bc:	e1a03004 	mov	r3, r4
+   4f5c0:	e5a3505c 	str	r5, [r3, #92]!	@ 0x5c
+   4f5c4:	e1a00006 	mov	r0, r6
+   4f5c8:	e5843060 	str	r3, [r4, #96]	@ 0x60
+   4f5cc:	ebff2404 	bl	185e4 <pthread_attr_init@plt>
+   4f5d0:	e3500000 	cmp	r0, #0
+   4f5d4:	11a06005 	movne	r6, r5
+   4f5d8:	1a000002 	bne	4f5e8 <iAP2LinkRunLoopRunOnce@@Base+0x63c>
+   4f5dc:	e3a01702 	mov	r1, #524288	@ 0x80000
+   4f5e0:	e1a00006 	mov	r0, r6
+   4f5e4:	ebff246a 	bl	18794 <pthread_attr_setstacksize@plt>
+   4f5e8:	e59f20b4 	ldr	r2, [pc, #180]	@ 4f6a4 <iAP2LinkRunLoopRunOnce@@Base+0x6f8>
+   4f5ec:	e3a03001 	mov	r3, #1
+   4f5f0:	e284804c 	add	r8, r4, #76	@ 0x4c
+   4f5f4:	e5c43064 	strb	r3, [r4, #100]	@ 0x64
+   4f5f8:	e5874010 	str	r4, [r7, #16]
+   4f5fc:	e1a03007 	mov	r3, r7
+   4f600:	e08f2002 	add	r2, pc, r2
+   4f604:	e1a01006 	mov	r1, r6
+   4f608:	e1a00008 	mov	r0, r8
+   4f60c:	ebff22b9 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   536d0:	e08f7007 	add	r7, pc, r7
+   536d4:	e3a0206e 	mov	r2, #110	@ 0x6e
+   536d8:	e1a01004 	mov	r1, r4
+   536dc:	e5950000 	ldr	r0, [r5]
+   536e0:	ebff121b 	bl	17f54 <connect@plt>
+   536e4:	e3700001 	cmn	r0, #1
+   536e8:	1a000006 	bne	53708 <iAP2LinkRunLoopRunOnce@@Base+0x475c>
+   536ec:	e1a00007 	mov	r0, r7
+   536f0:	ebff13dc 	bl	18668 <perror@plt>
+   536f4:	e2566001 	subs	r6, r6, #1
+   536f8:	0affffc8 	beq	53620 <iAP2LinkRunLoopRunOnce@@Base+0x4674>
+   536fc:	e3a00001 	mov	r0, #1
+   53700:	ebff131e 	bl	18380 <sleep@plt>
+   53704:	eafffff2 	b	536d4 <iAP2LinkRunLoopRunOnce@@Base+0x4728>
+   53708:	e59f2078 	ldr	r2, [pc, #120]	@ 53788 <iAP2LinkRunLoopRunOnce@@Base+0x47dc>
+   5370c:	e3a03001 	mov	r3, #1
+   53710:	e285600c 	add	r6, r5, #12
+   53714:	e5c53008 	strb	r3, [r5, #8]
+   53718:	e08f2002 	add	r2, pc, r2
+   5371c:	e1a03005 	mov	r3, r5
+   53720:	e3a01000 	mov	r1, #0
+   53724:	e1a00006 	mov	r0, r6
+   53728:	ebff1272 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   53984:	e1530005 	cmp	r3, r5
+   53988:	e08f0000 	add	r0, pc, r0
+   5398c:	15c45009 	strbne	r5, [r4, #9]
+   53990:	e2800024 	add	r0, r0, #36	@ 0x24
+   53994:	e8bd4070 	pop	{r4, r5, r6, lr}
+   53998:	eaff12d2 	b	184e8 <pthread_mutex_unlock@plt>
+   5399c:	000e7cc8 	andeq	r7, lr, r8, asr #25
+   539a0:	000e7cb0 			@ <UNDEFINED> instruction: 0x000e7cb0
+   539a4:	e92d4010 	push	{r4, lr}
+   539a8:	e24dd028 	sub	sp, sp, #40	@ 0x28
+   539ac:	e28d4004 	add	r4, sp, #4
+   539b0:	e1a00004 	mov	r0, r4
+   539b4:	ebff130a 	bl	185e4 <pthread_attr_init@plt>
+   539b8:	e3a01001 	mov	r1, #1
+   539bc:	e1a00004 	mov	r0, r4
+   539c0:	ebff137f 	bl	187c4 <pthread_attr_setdetachstate@plt>
+   539c4:	e59f3024 	ldr	r3, [pc, #36]	@ 539f0 <iAP2LinkRunLoopRunOnce@@Base+0x4a44>
+   539c8:	e59f2024 	ldr	r2, [pc, #36]	@ 539f4 <iAP2LinkRunLoopRunOnce@@Base+0x4a48>
+   539cc:	e08f3003 	add	r3, pc, r3
+   539d0:	e08f2002 	add	r2, pc, r2
+   539d4:	e1a01004 	mov	r1, r4
+   539d8:	e1a0000d 	mov	r0, sp
+   539dc:	ebff11c5 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   53a64:	e1a02001 	mov	r2, r1
+   53a68:	e3a01001 	mov	r1, #1
+   53a6c:	ebffc208 	bl	44294 <cpSessionCommandCompletionFunc@@Base+0x7728>
+   53a70:	e59f80e0 	ldr	r8, [pc, #224]	@ 53b58 <iAP2LinkRunLoopRunOnce@@Base+0x4bac>
+   53a74:	e08f8008 	add	r8, pc, r8
+   53a78:	e2509000 	subs	r9, r0, #0
+   53a7c:	1a000000 	bne	53a84 <iAP2LinkRunLoopRunOnce@@Base+0x4ad8>
+   53a80:	ebffffc7 	bl	539a4 <iAP2LinkRunLoopRunOnce@@Base+0x49f8>
+   53a84:	e59f30d0 	ldr	r3, [pc, #208]	@ 53b5c <iAP2LinkRunLoopRunOnce@@Base+0x4bb0>
+   53a88:	e1540003 	cmp	r4, r3
+   53a8c:	1a00000e 	bne	53acc <iAP2LinkRunLoopRunOnce@@Base+0x4b20>
+   53a90:	e28d400c 	add	r4, sp, #12
+   53a94:	e1a00004 	mov	r0, r4
+   53a98:	ebff12d1 	bl	185e4 <pthread_attr_init@plt>
+   53a9c:	e3a01001 	mov	r1, #1
+   53aa0:	e1a00004 	mov	r0, r4
+   53aa4:	ebff1346 	bl	187c4 <pthread_attr_setdetachstate@plt>
+   53aa8:	e59f20b0 	ldr	r2, [pc, #176]	@ 53b60 <iAP2LinkRunLoopRunOnce@@Base+0x4bb4>
+   53aac:	e1a03006 	mov	r3, r6
+   53ab0:	e08f2002 	add	r2, pc, r2
+   53ab4:	e1a01004 	mov	r1, r4
+   53ab8:	e28d0008 	add	r0, sp, #8
+   53abc:	ebff118d 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   61f7c:	00000fad 	andeq	r0, r0, sp, lsr #31
+   61f80:	0009eb02 	andeq	lr, r9, r2, lsl #22
+   61f84:	0009db5e 	andeq	sp, r9, lr, asr fp
+   61f88:	0009ec33 	andeq	lr, r9, r3, lsr ip
+   61f8c:	0009db26 	andeq	sp, r9, r6, lsr #22
+   61f90:	0009ec3e 	andeq	lr, r9, lr, lsr ip
+   61f94:	0009daf6 	strdeq	sp, [r9], -r6
+   61f98:	0009ec37 	andeq	lr, r9, r7, lsr ip
+   61f9c:	e92d41ff 	push	{r0, r1, r2, r3, r4, r5, r6, r7, r8, lr}
+   61fa0:	e59f60e4 	ldr	r6, [pc, #228]	@ 6208c <AirPlayReceiverServerControl@@Base+0x55a4>
+   61fa4:	e2808a01 	add	r8, r0, #4096	@ 0x1000
+   61fa8:	e59848b0 	ldr	r4, [r8, #2224]	@ 0x8b0
+   61fac:	e08f6006 	add	r6, pc, r6
+   61fb0:	e3540000 	cmp	r4, #0
+   61fb4:	1a000025 	bne	62050 <AirPlayReceiverServerControl@@Base+0x5568>
+   61fb8:	e59f20d0 	ldr	r2, [pc, #208]	@ 62090 <AirPlayReceiverServerControl@@Base+0x55a8>
+   61fbc:	e2807d62 	add	r7, r0, #6272	@ 0x1880
+   61fc0:	e287702c 	add	r7, r7, #44	@ 0x2c
+   61fc4:	e1a03000 	mov	r3, r0
+   61fc8:	e08f2002 	add	r2, pc, r2
+   61fcc:	e1a01004 	mov	r1, r4
+   61fd0:	e1a00007 	mov	r0, r7
+   61fd4:	ebfed847 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   63628:	e280003c 	add	r0, r0, #60	@ 0x3c
+   6362c:	eb013e8d 	bl	b3068 <_HTTPServerControl@@Base+0xaf00>
+   63630:	e2505000 	subs	r5, r0, #0
+   63634:	0a00000b 	beq	63668 <AirPlayReceiverServerControl@@Base+0x6b80>
+   63638:	e59f3930 	ldr	r3, [pc, #2352]	@ 63f70 <AirPlayReceiverServerControl@@Base+0x7488>
+   6363c:	e3a02000 	mov	r2, #0
+   63640:	e08f3003 	add	r3, pc, r3
+   63644:	e2833f7e 	add	r3, r3, #504	@ 0x1f8
+   63648:	e2833003 	add	r3, r3, #3
+   6364c:	e58d3004 	str	r3, [sp, #4]
+   63650:	e3a03eef 	mov	r3, #3824	@ 0xef0
+   63654:	e58d3000 	str	r3, [sp]
+   63658:	e59f3914 	ldr	r3, [pc, #2324]	@ 63f74 <AirPlayReceiverServerControl@@Base+0x748c>
+   6365c:	e58d2008 	str	r2, [sp, #8]
+   63660:	e08f3003 	add	r3, pc, r3
+   63664:	ea000014 	b	636bc <AirPlayReceiverServerControl@@Base+0x6bd4>
+   63668:	e59f2908 	ldr	r2, [pc, #2312]	@ 63f78 <AirPlayReceiverServerControl@@Base+0x7490>
+   6366c:	e2868d5f 	add	r8, r6, #6080	@ 0x17c0
+   63670:	e1a01005 	mov	r1, r5
+   63674:	e1a03006 	mov	r3, r6
+   63678:	e08f2002 	add	r2, pc, r2
+   6367c:	e1a00008 	mov	r0, r8
+   63680:	ebfed29c 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   63aa8:	e1530002 	cmp	r3, r2
+   63aac:	e5c62330 	strb	r2, [r6, #816]	@ 0x330
+   63ab0:	0a000009 	beq	63adc <AirPlayReceiverServerControl@@Base+0x6ff4>
+   63ab4:	e0863183 	add	r3, r6, r3, lsl #3
+   63ab8:	e2831e29 	add	r1, r3, #656	@ 0x290
+   63abc:	e1c100d0 	ldrd	r0, [r1]
+   63ac0:	e2833e2d 	add	r3, r3, #720	@ 0x2d0
+   63ac4:	e286ce29 	add	ip, r6, #656	@ 0x290
+   63ac8:	e1cc00f0 	strd	r0, [ip]
+   63acc:	e1c300d0 	ldrd	r0, [r3]
+   63ad0:	e2863e2d 	add	r3, r6, #720	@ 0x2d0
+   63ad4:	e1c300f0 	strd	r0, [r3]
+   63ad8:	e5862314 	str	r2, [r6, #788]	@ 0x314
+   63adc:	e59f24fc 	ldr	r2, [pc, #1276]	@ 63fe0 <AirPlayReceiverServerControl@@Base+0x74f8>
+   63ae0:	e2867d5e 	add	r7, r6, #6016	@ 0x1780
+   63ae4:	e3a03001 	mov	r3, #1
+   63ae8:	e287702c 	add	r7, r7, #44	@ 0x2c
+   63aec:	e5863310 	str	r3, [r6, #784]	@ 0x310
+   63af0:	e08f2002 	add	r2, pc, r2
+   63af4:	e1a03006 	mov	r3, r6
+   63af8:	e3a01000 	mov	r1, #0
+   63afc:	e1a00007 	mov	r0, r7
+   63b00:	ebfed17c 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   67c08:	e08f3003 	add	r3, pc, r3
+   67c0c:	e2833e4e 	add	r3, r3, #1248	@ 0x4e0
+   67c10:	e2833004 	add	r3, r3, #4
+   67c14:	e58d3004 	str	r3, [sp, #4]
+   67c18:	e59f35ec 	ldr	r3, [pc, #1516]	@ 6820c <AirPlayReceiverServerControl@@Base+0xb724>
+   67c1c:	e58d2008 	str	r2, [sp, #8]
+   67c20:	e58d3000 	str	r3, [sp]
+   67c24:	e59f35e4 	ldr	r3, [pc, #1508]	@ 68210 <AirPlayReceiverServerControl@@Base+0xb728>
+   67c28:	e08f3003 	add	r3, pc, r3
+   67c2c:	ea00001a 	b	67c9c <AirPlayReceiverServerControl@@Base+0xb1b4>
+   67c30:	e59433f4 	ldr	r3, [r4, #1012]	@ 0x3f4
+   67c34:	e3530066 	cmp	r3, #102	@ 0x66
+   67c38:	1a00001b 	bne	67cac <AirPlayReceiverServerControl@@Base+0xb1c4>
+   67c3c:	e5946414 	ldr	r6, [r4, #1044]	@ 0x414
+   67c40:	e3560000 	cmp	r6, #0
+   67c44:	1a000018 	bne	67cac <AirPlayReceiverServerControl@@Base+0xb1c4>
+   67c48:	e59f25c4 	ldr	r2, [pc, #1476]	@ 68214 <AirPlayReceiverServerControl@@Base+0xb72c>
+   67c4c:	e2847e41 	add	r7, r4, #1040	@ 0x410
+   67c50:	e1a03004 	mov	r3, r4
+   67c54:	e08f2002 	add	r2, pc, r2
+   67c58:	e1a01006 	mov	r1, r6
+   67c5c:	e1a00007 	mov	r0, r7
+   67c60:	ebfec124 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   67c84:	e58d3004 	str	r3, [sp, #4]
+   67c88:	e59f358c 	ldr	r3, [pc, #1420]	@ 6821c <AirPlayReceiverServerControl@@Base+0xb734>
+   67c8c:	e58d3000 	str	r3, [sp]
+   67c90:	e59f3588 	ldr	r3, [pc, #1416]	@ 68220 <AirPlayReceiverServerControl@@Base+0xb738>
+   67c94:	e08f3003 	add	r3, pc, r3
+   67c98:	e1a02006 	mov	r2, r6
+   67c9c:	e1a01005 	mov	r1, r5
+   67ca0:	e1a00002 	mov	r0, r2
+   67ca4:	eb00dbf2 	bl	9ec74 <_IPCAgent_ReadHandler@@Base+0x112c>
+   67ca8:	ea00008d 	b	67ee4 <AirPlayReceiverServerControl@@Base+0xb3fc>
+   67cac:	e59433f4 	ldr	r3, [r4, #1012]	@ 0x3f4
+   67cb0:	e3530064 	cmp	r3, #100	@ 0x64
+   67cb4:	1a000017 	bne	67d18 <AirPlayReceiverServerControl@@Base+0xb230>
+   67cb8:	e5946414 	ldr	r6, [r4, #1044]	@ 0x414
+   67cbc:	e3560000 	cmp	r6, #0
+   67cc0:	1a000014 	bne	67d18 <AirPlayReceiverServerControl@@Base+0xb230>
+   67cc4:	e59f2558 	ldr	r2, [pc, #1368]	@ 68224 <AirPlayReceiverServerControl@@Base+0xb73c>
+   67cc8:	e2847e41 	add	r7, r4, #1040	@ 0x410
+   67ccc:	e2843e3f 	add	r3, r4, #1008	@ 0x3f0
+   67cd0:	e08f2002 	add	r2, pc, r2
+   67cd4:	e1a01006 	mov	r1, r6
+   67cd8:	e1a00007 	mov	r0, r7
+   67cdc:	ebfec105 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   67cf0:	e58d6008 	str	r6, [sp, #8]
+   67cf4:	e08f3003 	add	r3, pc, r3
+   67cf8:	e2833e4e 	add	r3, r3, #1248	@ 0x4e0
+   67cfc:	e2833004 	add	r3, r3, #4
+   67d00:	e58d3004 	str	r3, [sp, #4]
+   67d04:	e59f3520 	ldr	r3, [pc, #1312]	@ 6822c <AirPlayReceiverServerControl@@Base+0xb744>
+   67d08:	e58d3000 	str	r3, [sp]
+   67d0c:	e59f351c 	ldr	r3, [pc, #1308]	@ 68230 <AirPlayReceiverServerControl@@Base+0xb748>
+   67d10:	e08f3003 	add	r3, pc, r3
+   67d14:	eaffffdf 	b	67c98 <AirPlayReceiverServerControl@@Base+0xb1b0>
+   67d18:	e5943b94 	ldr	r3, [r4, #2964]	@ 0xb94
+   67d1c:	e3530065 	cmp	r3, #101	@ 0x65
+   67d20:	1a000017 	bne	67d84 <AirPlayReceiverServerControl@@Base+0xb29c>
+   67d24:	e5946bb4 	ldr	r6, [r4, #2996]	@ 0xbb4
+   67d28:	e3560000 	cmp	r6, #0
+   67d2c:	1a000014 	bne	67d84 <AirPlayReceiverServerControl@@Base+0xb29c>
+   67d30:	e59f24fc 	ldr	r2, [pc, #1276]	@ 68234 <AirPlayReceiverServerControl@@Base+0xb74c>
+   67d34:	e2847ebb 	add	r7, r4, #2992	@ 0xbb0
+   67d38:	e2843eb9 	add	r3, r4, #2960	@ 0xb90
+   67d3c:	e08f2002 	add	r2, pc, r2
+   67d40:	e1a01006 	mov	r1, r6
+   67d44:	e1a00007 	mov	r0, r7
+   67d48:	ebfec0ea 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   6c298:	e51f1448 	ldr	r1, [pc, #-1096]	@ 6be58 <AirPlayReceiverServerControl@@Base+0xf370>
+   6c29c:	e51f3448 	ldr	r3, [pc, #-1096]	@ 6be5c <AirPlayReceiverServerControl@@Base+0xf374>
+   6c2a0:	e08f1001 	add	r1, pc, r1
+   6c2a4:	e2811c07 	add	r1, r1, #1792	@ 0x700
+   6c2a8:	e58d2008 	str	r2, [sp, #8]
+   6c2ac:	e08f3003 	add	r3, pc, r3
+   6c2b0:	e3a0201e 	mov	r2, #30
+   6c2b4:	e2811002 	add	r1, r1, #2
+   6c2b8:	e1a00005 	mov	r0, r5
+   6c2bc:	eb010c3d 	bl	af3b8 <_HTTPServerControl@@Base+0x7250>
+   6c2c0:	e5d433ce 	ldrb	r3, [r4, #974]	@ 0x3ce
+   6c2c4:	e3530000 	cmp	r3, #0
+   6c2c8:	0a00001b 	beq	6c33c <AirPlayReceiverServerControl@@Base+0xf854>
+   6c2cc:	e5945414 	ldr	r5, [r4, #1044]	@ 0x414
+   6c2d0:	e3550000 	cmp	r5, #0
+   6c2d4:	1a000018 	bne	6c33c <AirPlayReceiverServerControl@@Base+0xf854>
+   6c2d8:	e51f2480 	ldr	r2, [pc, #-1152]	@ 6be60 <AirPlayReceiverServerControl@@Base+0xf378>
+   6c2dc:	e2846e41 	add	r6, r4, #1040	@ 0x410
+   6c2e0:	e1a01005 	mov	r1, r5
+   6c2e4:	e1a03004 	mov	r3, r4
+   6c2e8:	e08f2002 	add	r2, pc, r2
+   6c2ec:	e1a00006 	mov	r0, r6
+   6c2f0:	ebfeaf80 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   6cd04:	e1a00008 	mov	r0, r8
+   6cd08:	ebfeae68 	bl	186b0 <pthread_cond_init@plt>
+   6cd0c:	e3500000 	cmp	r0, #0
+   6cd10:	e1a06000 	mov	r6, r0
+   6cd14:	e58d00f0 	str	r0, [sp, #240]	@ 0xf0
+   6cd18:	0a000009 	beq	6cd44 <AirPlayReceiverServerControl@@Base+0x1025c>
+   6cd1c:	e51f3dc0 	ldr	r3, [pc, #-3520]	@ 6bf64 <AirPlayReceiverServerControl@@Base+0xf47c>
+   6cd20:	e58d7008 	str	r7, [sp, #8]
+   6cd24:	e08f3003 	add	r3, pc, r3
+   6cd28:	e2833b02 	add	r3, r3, #2048	@ 0x800
+   6cd2c:	e58d3004 	str	r3, [sp, #4]
+   6cd30:	e51f3dd0 	ldr	r3, [pc, #-3536]	@ 6bf68 <AirPlayReceiverServerControl@@Base+0xf480>
+   6cd34:	e58d3000 	str	r3, [sp]
+   6cd38:	e51f3dd4 	ldr	r3, [pc, #-3540]	@ 6bf6c <AirPlayReceiverServerControl@@Base+0xf484>
+   6cd3c:	e08f3003 	add	r3, pc, r3
+   6cd40:	ea000039 	b	6ce2c <AirPlayReceiverServerControl@@Base+0x10344>
+   6cd44:	e51f2ddc 	ldr	r2, [pc, #-3548]	@ 6bf70 <AirPlayReceiverServerControl@@Base+0xf488>
+   6cd48:	e1a01000 	mov	r1, r0
+   6cd4c:	e58585d0 	str	r8, [r5, #1488]	@ 0x5d0
+   6cd50:	e1a03005 	mov	r3, r5
+   6cd54:	e08f2002 	add	r2, pc, r2
+   6cd58:	e59d0078 	ldr	r0, [sp, #120]	@ 0x78
+   6cd5c:	ebfeace5 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   6d078:	e59d10f4 	ldr	r1, [sp, #244]	@ 0xf4
+   6d07c:	e58d900c 	str	r9, [sp, #12]
+   6d080:	e58d1008 	str	r1, [sp, #8]
+   6d084:	e59f1c74 	ldr	r1, [pc, #3188]	@ 6dd00 <AirPlayReceiverServerControl@@Base+0x11218>
+   6d088:	e08f3003 	add	r3, pc, r3
+   6d08c:	e08f1001 	add	r1, pc, r1
+   6d090:	e3a0201e 	mov	r2, #30
+   6d094:	e2811b02 	add	r1, r1, #2048	@ 0x800
+   6d098:	e59d0018 	ldr	r0, [sp, #24]
+   6d09c:	eb0108c5 	bl	af3b8 <_HTTPServerControl@@Base+0x7250>
+   6d0a0:	e5d433ce 	ldrb	r3, [r4, #974]	@ 0x3ce
+   6d0a4:	e3530000 	cmp	r3, #0
+   6d0a8:	0a00001a 	beq	6d118 <AirPlayReceiverServerControl@@Base+0x10630>
+   6d0ac:	e5956024 	ldr	r6, [r5, #36]	@ 0x24
+   6d0b0:	e3560000 	cmp	r6, #0
+   6d0b4:	1a000017 	bne	6d118 <AirPlayReceiverServerControl@@Base+0x10630>
+   6d0b8:	e59f2c44 	ldr	r2, [pc, #3140]	@ 6dd04 <AirPlayReceiverServerControl@@Base+0x1121c>
+   6d0bc:	e2857020 	add	r7, r5, #32
+   6d0c0:	e1a01006 	mov	r1, r6
+   6d0c4:	e1a03005 	mov	r3, r5
+   6d0c8:	e08f2002 	add	r2, pc, r2
+   6d0cc:	e1a00007 	mov	r0, r7
+   6d0d0:	ebfeac08 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   74594:	e1a00006 	mov	r0, r6
+   74598:	ebfe9044 	bl	186b0 <pthread_cond_init@plt>
+   7459c:	e2505000 	subs	r5, r0, #0
+   745a0:	0a00000a 	beq	745d0 <AirPlayReceiverServerControl@@Base+0x17ae8>
+   745a4:	e59f31f0 	ldr	r3, [pc, #496]	@ 7479c <AirPlayReceiverServerControl@@Base+0x17cb4>
+   745a8:	e3a02000 	mov	r2, #0
+   745ac:	e08f3003 	add	r3, pc, r3
+   745b0:	e2833f93 	add	r3, r3, #588	@ 0x24c
+   745b4:	e58d3004 	str	r3, [sp, #4]
+   745b8:	e59f31e0 	ldr	r3, [pc, #480]	@ 747a0 <AirPlayReceiverServerControl@@Base+0x17cb8>
+   745bc:	e58d2008 	str	r2, [sp, #8]
+   745c0:	e58d3000 	str	r3, [sp]
+   745c4:	e59f31d8 	ldr	r3, [pc, #472]	@ 747a4 <AirPlayReceiverServerControl@@Base+0x17cbc>
+   745c8:	e08f3003 	add	r3, pc, r3
+   745cc:	eaffff9e 	b	7444c <AirPlayReceiverServerControl@@Base+0x17964>
+   745d0:	e59f21d0 	ldr	r2, [pc, #464]	@ 747a8 <AirPlayReceiverServerControl@@Base+0x17cc0>
+   745d4:	e5846040 	str	r6, [r4, #64]	@ 0x40
+   745d8:	e2846004 	add	r6, r4, #4
+   745dc:	e08f2002 	add	r2, pc, r2
+   745e0:	e1a01005 	mov	r1, r5
+   745e4:	e1a03004 	mov	r3, r4
+   745e8:	e1a00006 	mov	r0, r6
+   745ec:	ebfe8ec1 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   7524c:	e2506000 	subs	r6, r0, #0
+   75250:	0a000009 	beq	7527c <AirPlayReceiverServerControl@@Base+0x18794>
+   75254:	e59f30c8 	ldr	r3, [pc, #200]	@ 75324 <AirPlayReceiverServerControl@@Base+0x1883c>
+   75258:	e58d5008 	str	r5, [sp, #8]
+   7525c:	e08f3003 	add	r3, pc, r3
+   75260:	e2833017 	add	r3, r3, #23
+   75264:	e58d3004 	str	r3, [sp, #4]
+   75268:	e3a0309b 	mov	r3, #155	@ 0x9b
+   7526c:	e58d3000 	str	r3, [sp]
+   75270:	e59f30b0 	ldr	r3, [pc, #176]	@ 75328 <AirPlayReceiverServerControl@@Base+0x18840>
+   75274:	e08f3003 	add	r3, pc, r3
+   75278:	ea000017 	b	752dc <AirPlayReceiverServerControl@@Base+0x187f4>
+   7527c:	e59f30a8 	ldr	r3, [pc, #168]	@ 7532c <AirPlayReceiverServerControl@@Base+0x18844>
+   75280:	e5c47098 	strb	r7, [r4, #152]	@ 0x98
+   75284:	e584a094 	str	sl, [r4, #148]	@ 0x94
+   75288:	e7983003 	ldr	r3, [r8, r3]
+   7528c:	e2847074 	add	r7, r4, #116	@ 0x74
+   75290:	e58d3014 	str	r3, [sp, #20]
+   75294:	e1a01006 	mov	r1, r6
+   75298:	e1a03004 	mov	r3, r4
+   7529c:	e59d2014 	ldr	r2, [sp, #20]
+   752a0:	e1a00007 	mov	r0, r7
+   752a4:	ebfe8b93 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   9ff94:	e58d2008 	str	r2, [sp, #8]
+   9ff98:	e58d3000 	str	r3, [sp]
+   9ff9c:	e59f31b8 	ldr	r3, [pc, #440]	@ a015c <__LibDispatch_SelectHandleTimerEvent@@Base+0x2d0>
+   9ffa0:	e1a00002 	mov	r0, r2
+   9ffa4:	e08f3003 	add	r3, pc, r3
+   9ffa8:	ebfffb31 	bl	9ec74 <_IPCAgent_ReadHandler@@Base+0x112c>
+   9ffac:	e59f41ac 	ldr	r4, [pc, #428]	@ a0160 <__LibDispatch_SelectHandleTimerEvent@@Base+0x2d4>
+   9ffb0:	e08f4004 	add	r4, pc, r4
+   9ffb4:	e5942004 	ldr	r2, [r4, #4]
+   9ffb8:	e5943018 	ldr	r3, [r4, #24]
+   9ffbc:	e1520003 	cmp	r2, r3
+   9ffc0:	aa000057 	bge	a0124 <__LibDispatch_SelectHandleTimerEvent@@Base+0x298>
+   9ffc4:	e594301c 	ldr	r3, [r4, #28]
+   9ffc8:	e353007f 	cmp	r3, #127	@ 0x7f
+   9ffcc:	ca000027 	bgt	a0070 <__LibDispatch_SelectHandleTimerEvent@@Base+0x1e4>
+   9ffd0:	e59f318c 	ldr	r3, [pc, #396]	@ a0164 <__LibDispatch_SelectHandleTimerEvent@@Base+0x2d8>
+   9ffd4:	e5941020 	ldr	r1, [r4, #32]
+   9ffd8:	e7963003 	ldr	r3, [r6, r3]
+   9ffdc:	e28d001c 	add	r0, sp, #28
+   9ffe0:	e58d3014 	str	r3, [sp, #20]
+   9ffe4:	e59d2014 	ldr	r2, [sp, #20]
+   9ffe8:	e3a03000 	mov	r3, #0
+   9ffec:	ebfde041 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   eea00:	0a00000a 	beq	eea30 <_AudioStreamSetProperty@@Base+0x1038>
+   eea04:	e59f3108 	ldr	r3, [pc, #264]	@ eeb14 <_AudioStreamSetProperty@@Base+0x111c>
+   eea08:	e58d6008 	str	r6, [sp, #8]
+   eea0c:	e08f3003 	add	r3, pc, r3
+   eea10:	e2833e19 	add	r3, r3, #400	@ 0x190
+   eea14:	e2833001 	add	r3, r3, #1
+   eea18:	e58d3004 	str	r3, [sp, #4]
+   eea1c:	e59f30f4 	ldr	r3, [pc, #244]	@ eeb18 <_AudioStreamSetProperty@@Base+0x1120>
+   eea20:	e58d3000 	str	r3, [sp]
+   eea24:	e59f30f0 	ldr	r3, [pc, #240]	@ eeb1c <_AudioStreamSetProperty@@Base+0x1124>
+   eea28:	e08f3003 	add	r3, pc, r3
+   eea2c:	ea000016 	b	eea8c <_AudioStreamSetProperty@@Base+0x1094>
+   eea30:	e5943014 	ldr	r3, [r4, #20]
+   eea34:	e3a06000 	mov	r6, #0
+   eea38:	e1530006 	cmp	r3, r6
+   eea3c:	e5c4601d 	strb	r6, [r4, #29]
+   eea40:	0a000013 	beq	eea94 <_AudioStreamSetProperty@@Base+0x109c>
+   eea44:	e59f20d4 	ldr	r2, [pc, #212]	@ eeb20 <_AudioStreamSetProperty@@Base+0x1128>
+   eea48:	e1a03004 	mov	r3, r4
+   eea4c:	e08f2002 	add	r2, pc, r2
+   eea50:	e1a01006 	mov	r1, r6
+   eea54:	e2840010 	add	r0, r4, #16
+   eea58:	ebfca5a6 	bl	180f8 <pthread_create@plt>
+
+=== pthread_create at instruction ===
+   eea50:	e1a01006 	mov	r1, r6
+   eea54:	e2840010 	add	r0, r4, #16
+   eea58:	ebfca5a6 	bl	180f8 <pthread_create@plt>
+   eea5c:	e2505000 	subs	r5, r0, #0
+   eea60:	0a00000b 	beq	eea94 <_AudioStreamSetProperty@@Base+0x109c>
+   eea64:	e59f30b8 	ldr	r3, [pc, #184]	@ eeb24 <_AudioStreamSetProperty@@Base+0x112c>
+   eea68:	e58d6008 	str	r6, [sp, #8]
+   eea6c:	e08f3003 	add	r3, pc, r3
+   eea70:	e2833e19 	add	r3, r3, #400	@ 0x190
+   eea74:	e2833001 	add	r3, r3, #1
+   eea78:	e58d3004 	str	r3, [sp, #4]
+   eea7c:	e59f30a4 	ldr	r3, [pc, #164]	@ eeb28 <_AudioStreamSetProperty@@Base+0x1130>
+   eea80:	e58d3000 	str	r3, [sp]
+   eea84:	e59f30a0 	ldr	r3, [pc, #160]	@ eeb2c <_AudioStreamSetProperty@@Base+0x1134>
+   eea88:	e08f3003 	add	r3, pc, r3
+   eea8c:	e1a02006 	mov	r2, r6
+   eea90:	ea000012 	b	eeae0 <_AudioStreamSetProperty@@Base+0x10e8>
+   eea94:	e59f2094 	ldr	r2, [pc, #148]	@ eeb30 <_AudioStreamSetProperty@@Base+0x1138>
+   eea98:	e1a03004 	mov	r3, r4
+   eea9c:	e08f2002 	add	r2, pc, r2
+   eeaa0:	e3a01000 	mov	r1, #0
+   eeaa4:	e284000c 	add	r0, r4, #12
+   eeaa8:	ebfca592 	bl	180f8 <pthread_create@plt>
+

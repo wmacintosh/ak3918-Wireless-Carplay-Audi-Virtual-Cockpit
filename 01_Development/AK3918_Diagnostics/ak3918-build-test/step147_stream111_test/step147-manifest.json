@@ -1,0 +1,21 @@
+{
+  "branch": "wip/ak3918-step115-callback-tombstones",
+  "commit": "d4399fd987bd2f447352eedabd3f89b6e692dd6e",
+  "features": {
+    "AK_ENABLE_COMBINED_CLUSTER": 1,
+    "AK_ENABLE_PHONE_CMDS": 1
+  },
+  "format": "ak3918-step147-stream111-test-v1",
+  "members": {
+    "libSdAuto.so": "3f44ce2a8f7f81b585fce426747354d59a3f0e71877b638173f542456da2be6b",
+    "libSdCommon.so": "36480881ba077fbafa7d1f79767f7f6df8072cb78f7cd009c59c4af4f20722b4",
+    "libSdH.so": "6e70f606501354267567873ec75d291914a5f946a04be3730dc4f085575d1bd9",
+    "libSdSampleRate.so": "6e1cfdf3a91fdee5bf0a126c122c06ea84fcf1fb4741986b02f47f9ea0de7e14",
+    "libSdUtils.so": "6872f533caad8e59d5fdbc3f48e4ef14e315479710f2378b9dea01383fbf876a",
+    "sdDongle": "0e63050bdd63bebb0d14f8f751b1e920f2679da375b0498a1ace06a2ba376039"
+  },
+  "package": "ak_hook_step128_test.tar",
+  "protocol_version": "20261008165915",
+  "sha256": "1f119e1315b91e9636005a8b5fc70b69797ae58e6e6d3d8fadcec2c789e07763",
+  "system_version": "20260411104900CA"
+}

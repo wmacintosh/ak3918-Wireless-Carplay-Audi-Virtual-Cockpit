@@ -1,0 +1,95 @@
+udhcpd: started, v1.30.1
+bt_mac:40FEFC44418E vendor_elements=DD4500A0400000020022010A424D57436172506C61790203424D57030F4632352D4E425445766F2D3037313604030001A9060640FEFC44418E070640FEFC44418EDD0400A04000
+
+passwd is invalid
+ssid=SmartBox_418E passwd=12345678
+get ch:36
+save hostapd config start
+no sync
+save hostapd config end
+rfkill: Cannot open RFKILL control device
+wlan0: interface state UNINITIALIZED->ENABLED
+wlan0: AP-ENABLED 
+[00:00:02:103]sd-->:sd main
+[00:00:02:201]sd-->:sd main.....
+[00:00:02:659]sd-->:get_port_name: sdsdk param or default get serial /dev/ttySAK1
+[00:00:02:659]sd-->:VIRTUAL_SERIAL:/dev/goc_serial,namebuf:/dev/pts/0
+[00:00:02:660]sd-->:get_port_name: sdsdk param or default get serial /dev/ttySAK1
+[00:00:02:660]sd-->:link name: /dev/pts/1, virtual serial: /dev/rf_serial
+[00:00:02:660]sd-->:fd: 4, slave name: /dev/pts/1
+[00:00:02:662]sd-->:main bt_boot_delay: 0
+[00:00:02:662]sd-->:sd start child_main
+[00:00:02:664]sd-->:sdsdk_main start...
+[00:00:02:672]sd-->:command_start
+[00:00:02:672]sd-->:download_config_ini start
+[00:00:02:673]sd-->:cannot open config file:/usr/data/config.ini
+[00:00:02:673]sd-->:indicates[IND_HFP_STATUS]:MG[hf_state:1]
+[00:00:02:673]sd-->:process_local_addr: set addr start.
+[00:00:02:674]sd-->:fopen /usr/data/sd/sd.db success
+[00:00:02:674]sd-->:fopen /usr/data/sd/sd.db success
+[00:00:02:674]sd-->:process_local_addr: set local addr[40fefc44418e]
+[00:00:02:713]sd-->:fopen /usr/data/sd/sd.db success
+[00:00:02:731]sd-->:set sys.bt.local.addr 40:FE:FC:44:41:8E
+[00:00:02:737]sd-->:/usr/bin/wifiManager 40FEFC44418E "SmartBox_418E" & start
+[00:00:02:738]sd-->:net is exist now! try_times: 0
+[00:00:02:747]sd-->:/usr/bin/wifiManager 40FEFC44418E "SmartBox_418E" & leave
+[00:00:02:754]sd-->:accepted iap uart client: 4
+[00:00:02:756]sd-->:iap uart Try to receive client(4)'s command.
+[00:00:02:850]sd-->:get_port_name: sdsdk param or default get serial /dev/ttySAK1
+[00:00:02:850]sd-->:compiled version: SD868_2026/04/8_17:17:37
+[00:00:02:850]sd-->:uart port name  : /dev/ttySAK1
+[00:00:02:850]sd-->:uart baud rate  : 115200
+[00:00:02:850]sd-->:uart stop bits  : 1
+[00:00:02:850]sd-->:uart parity     : none
+[00:00:02:850]sd-->:uart byte size  : 8
+[00:00:02:850]sd-->:uart flowcontrol: 0
+[00:00:02:883]sd-->:set_uart_iosetting: baud 7
+[00:00:02:885]sd-->:**********app_spp_server_start*************
+[00:00:02:885]sd-->:app spp server start: AAP...
+[00:00:02:885]sd-->:Try to receive client(3)'s command.
+[00:00:02:916]sd-->:rfcomm channel = 6
+[00:00:02:916]sd-->:[sd] spp reg server!!!!!
+[00:00:02:917]sd-->:rfcomm channel = 7
+[00:00:02:917]sd-->:[sd] spp reg server!!!!!
+[00:00:02:942]sd-->:rx_data_thread_proc bt reply reset
+[00:00:03:842]sd-->:bt_reset_reply_proc loop count: 3, reply: 1
+[00:00:03:842]sd-->:bt_reset_reply_proc done count: 0, reply: 1
+[00:00:03:842]sd-->:bt_reset_reply_proc chip reply reset
+[00:00:04:665]sd-->:gap set local name
+[00:00:04:665]sd-->:set local device name: SmartBox_418E
+[00:00:04:667]sd-->:write sd.db sync start
+[00:00:04:677]sd-->:write sd.db sync end
+[00:00:04:677]sd-->:add_eir_name_and_uuid:carplay_uuid
+[00:00:04:879]sd-->:gap set other attr
+[00:00:04:881]sd-->:write sd.db sync start
+[00:00:04:897]sd-->:write sd.db sync end
+[00:00:04:897]sd-->:visiable(1)
+[00:00:04:931]sd-->:++++++++ local info +++++++++
+[00:00:04:931]sd-->:g_local_addr  : 40FEFC44418E
+[00:00:04:931]sd-->:g_local_name  : SmartBox_418E
+[00:00:04:931]sd-->:g_local_pin   : 0000
+[00:00:04:931]sd-->:g_auto_connect: 1
+[00:00:04:931]sd-->:g_auto_answer : 0
+[00:00:04:931]sd-->:-------------------------------
+[00:00:04:931]sd-->:enter send_init_succeed
+[00:00:04:931]sd-->:send_ind::IS
+[00:00:04:932]sd-->:sd bluetooth version: SD2026:04: 8:17:17:36
+[00:00:04:932]sd-->:send_ind::MF10
+[00:00:04:933]sd-->:send_ind::MG1
+[00:00:04:933]sd-->:send_hf_disconnected
+[00:00:04:933]sd-->:send_ind::IA
+[00:00:04:933]sd-->:send_ind::MF10
+[00:00:04:933]sd-->:send_ind::MG1
+[00:00:04:933]sd-->:switch mic succeed - mic status:1
+[00:00:04:933]sd-->:send_ind::IO1
+[00:00:04:935]sd-->:send_ind::MZ1240FEFC44418E
+[00:00:04:935]sd-->:send_ind::MMSmartBox_418E
+[00:00:04:935]sd-->:send_ind::MN0000
+[00:00:04:935]sd-->:delete auto conn timer.
+[00:00:04:937]sd-->:hfp auto conn timer: num = , count = 1
+[00:00:04:938]sd-->:hfp auto conn timer: showui = 1
+[00:00:04:940]sd-->:hfp auto conn timer: link_type = 0
+[00:00:04:940]sd-->:hfp auto conn timer: no auto connect
+[00:00:04:940]sd-->:pre_cmd_handle count = 0
+[00:00:04:940]sd-->:leave send_init_succeed
+[00:00:04:940]

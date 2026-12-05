@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<script type = "text/javascript">
+
+var browserLanguage = navigator.language ||  navigator.userLanguage ;   
+console.log(browserLanguage); 
+function switchLang_en() {
+  var transElems = document.querySelectorAll('[data-trans-en]');
+  for (var i = 0; i < transElems.length; i++) {
+    var transText = transElems[i].getAttribute('data-trans-en');
+    transElems[i].textContent = transText;
+  }
+}
+function changeImage()
+{
+	alert(languageVar["DisplaySettingAlert"]);
+}
+
+</script>
+<html style="overflow-x: hidden;font-family: Arial,sans-serif;">
+<head>
+<meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=0.8">
+ <!--
+ <style>
+	 .weui-btn{background-color: #28713E;color: white;border: none;width: 200px; height: 50px;text-align: center;text-decoration: none;display: inline-block;font-size: 16px;margin: 4px 2px;cursor: pointer;border-radius: 25px;}
+	 .weui-btn:after{content:" ";width:200%;height:200%;position:absolute;top:0;left:0;border:1px solid rgba(0,0,0,.2);-webkit-transform:scale(.5);transform:scale(.5);-webkit-transform-origin:0 0;transform-origin:0 0;box-sizing:border-box;border-radius:10px}
+	 .weui-btn_inline{display:inline-block}.weui-btn_default{color:#000;background-color:#f8f8f8}.weui-btn_default:not(.weui-btn_disabled):visited{color:#000}.weui-btn_default:not(.weui-btn_disabled):active{color:rgba(0,0,0,.6);background-color:#dedede}.weui-btn_primary{background-color:#1b881a}.weui-btn_primary:not(.weui-btn_disabled):visited{color:#fff}.weui-btn_primary:not(.weui-btn_disabled):active{color:hsla(0,0%,100%,.6);background-color:#179b16}
+	 .weui-btn_warn{background-color:#28713E}.weui-btn_warn:not(.weui-btn_disabled):visited{color:#fff}
+	 .weui-btn_warn:not(.weui-btn_disabled):active{color:hsla(0,0%,100%,.6);background-color:#276235}
+  </style>-->
+</head>
+
+	<body style="overflow-x: hidden;font-family: Arial,sans-serif;">
+	<div id="loading" style=" display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      z-index: 9999;
+      text-align: center;
+      padding-top: 50px;
+      font-size: 24px;
+      color: white;
+	  font-family: Arial,sans-serif;
+   background-image: url('giphy.gif');
+   background-repeat: no-repeat;
+   background-size: auto;
+   background-position: 50% 50%;">
+    <p>downloading...</p>
+  </div>
+
+	<h1 id="SysVerInfo" style="margin-left:auto;font-size: 1.5em !important;font-family: Arial;" >系统版本信息</h1>
+	<!--<img src="01.png" style="float: right;margin-right:auto;margin-top: -40px;margin-right: 30px; width:25px;height:25px;"  onclick="changeImage()" />-->
+	<hr>
+	<form>
+	<div>
+	<label id="VerNum" style="margin:auto;font-family: Arial,sans-serif;" >系统版本号</label>
+	<label id="System_Version" type="text"  onfocus="this.blur()" 
+	style="font-family: Arial,sans-serif;color:#999;
+		 border: 0px !important; bottom: auto !important; float: right !important; height: auto !important; left: auto !important; 
+		 line-height: 1.1em !important;margin-right:auto ;outline: 0px !important; overflow: visible !important; 
+		 padding: 0px 0em !important; position: static !important; right: auto !important; 
+		 top: auto !important; vertical-align: baseline !important; width: auto !important; 
+		 box-sizing: content-box !important; font-size: 1em !important; min-height: auto !important; white-space: pre !important; 
+		 background-image: none !important; background-attachment: initial !important; background-size: initial !important; 
+		 background-origin: initial !important; background-clip: initial !important; background-position: initial !important; background-repeat: initial !important;"></label>
+	</div>
+	<hr>
+	<div>
+	<label id="ProVerNum" style="margin:auto;font-family: Arial,sans-serif;" >协议版本号</label>
+	<label id="Protocol_Version" type="text"  onfocus="this.blur()" 
+	style="font-family: Arial,sans-serif;color:#999;
+		 border: 0px !important; bottom: auto !important; float: right !important; height: auto !important; left: auto !important; 
+		 line-height: 1.1em !important;margin-right:auto ;outline: 0px !important; overflow: visible !important; 
+		 padding: 0px 0em !important; position: static !important; right: auto !important; 
+		 top: auto !important; vertical-align: baseline !important; width: auto !important; 
+		 box-sizing: content-box !important; font-size: 1em !important; min-height: auto !important; white-space: pre !important; 
+		 background-image: none !important; background-attachment: initial !important; background-size: initial !important; 
+		 background-origin: initial !important; background-clip: initial !important; background-position: initial !important; background-repeat: initial !important;"></label>
+	</div>
+	</form>
+	<h1 id="Config" style="font-family: Arial,sans-serif;margin-left:auto;font-size: 1.5em !important;">设置</h1>
+	<!--<img src="01.png" style="float: left;margin-left:auto;margin-top: -45px;margin-left: 100px; width:25px;height:25px;"  onclick="changeImage()" />-->
+	<img src="01.png" style="float: right;margin-right:auto;margin-top: -40px;margin-right: 30px; width:25px;height:25px;"  onclick="changeImage()" />
+	<hr>
+	<div>
+	<label id="AudioStr" style="font-family: Arial,sans-serif;margin-left:auto;">音频流模式</label>
+	<select select onchange="audioselect()" id="audioRate_select" style="font-family: Arial,sans-serif;float: right;margin-right:auto;color:black;margin-right: 30px;
+		 border: 0px !important; 
+		 bottom: auto !important; 
+		 height: auto !important; 
+		 left: auto !important; 
+		 line-height: 1.1em !important; 
+		 outline: 0px !important; 
+		 overflow: visible !important; 
+		 padding: 0px 0em !important; 
+		 position: static !important; 
+		 right: auto !important; 
+		 top: auto !important; 
+		 vertical-align: baseline !important; 
+		 width: auto !important; 
+		 box-sizing: content-box !important; 
+		 font-size: 1em !important; 
+		 min-height: auto !important; 
+		 white-space: pre !important; 
+		 background-image: none !important; 
+		 background-attachment: initial !important; 
+		 background-size: initial !important; 
+		 background-origin: initial !important; 
+		 background-clip: initial !important; 
+		 background-position: initial !important; 
+		 background-repeat: initial !important;">
+		<option value="44100">CD(44100)</option>
+		<option value="48000">DVD(48000)</option>
+		</select>
+	</div>
+	<hr>
+	<div>
+	<label id="StartUpDel" style="font-family: Arial,sans-serif;margin-left:auto;">启动延时</label>
+	<select onchange="reset()" id="delayTimer_select" style="font-family: Arial,sans-serif;float: right;margin-right:auto;color:black;margin-right: 30px;
+		 border: 0px !important; 
+		 bottom: auto !important; 
+		 height: auto !important; 
+		 left: auto !important; 
+		 line-height: 1.1em !important; 
+		 outline: 0px !important; 
+		 overflow: visible !important; 
+		 padding: 0px 0em !important; 
+		 position: static !important; 
+		 right: auto !important; 
+		 top: auto !important; 
+		 vertical-align: baseline !important; 
+		 width: auto !important; 
+		 box-sizing: content-box !important; 
+		 font-size: 1em !important; 
+		 min-height: auto !important; 
+		 white-space: pre !important; 
+		 background-image: none !important; 
+		 background-attachment: initial !important; 
+		 background-size: initial !important; 
+		 background-origin: initial !important; 
+		 background-clip: initial !important; 
+		 background-position: initial !important; 
+		 background-repeat: initial !important;">
+		<option value="0">0s</option>
+		<option value="5">5s</option>
+		<option value="10">10s</option>
+		<option value="15">15s</option>
+		<option value="20">20s</option>
+		<option value="30">30s</option>
+		<option value="40">40s</option>
+		<option value="50">50s</option>
+		<option value="60">60s</option>
+		</select>
+	</div>
+	<hr>
+	<div>
+	<label id="WifiChannel" style="font-family: Arial,sans-serif;margin-left:auto;">热点频段</label>
+	<select onchange="reset()" id="wifi_channel_select" style="font-family: Arial,sans-serif;float: right;margin-right:auto;color:black;margin-right: 30px;
+		 border: 0px !important; 
+		 bottom: auto !important; 
+		 height: auto !important; 
+		 left: auto !important; 
+		 line-height: 1.1em !important; 
+		 outline: 0px !important; 
+		 overflow: visible !important; 
+		 padding: 0px 0em !important; 
+		 position: static !important; 
+		 right: auto !important; 
+		 top: auto !important; 
+		 vertical-align: baseline !important; 
+		 width: auto !important; 
+		 box-sizing: content-box !important; 
+		 font-size: 1em !important; 
+		 min-height: auto !important; 
+		 white-space: pre !important; 
+		 background-image: none !important; 
+		 background-attachment: initial !important; 
+		 background-size: initial !important; 
+		 background-origin: initial !important; 
+		 background-clip: initial !important; 
+		 background-position: initial !important; 
+		 background-repeat: initial !important;">
+		<option value="36">UNII-1/36/5.180GHz</option>
+		<option value="40">UNII-1/40/5.200GHz</option>
+		<option value="44">UNII-1/44/5.220GHz</option>
+		<option value="48">UNII-1/48/5.240GHz</option>
+		<option value="149">UNII-3/149/5.745GHz</option>
+		<option value="153">UNII-3/153/5.765GHz</option>
+		<option value="157">UNII-3/157/5.785GHz</option>
+		<option value="161">UNII-3/161/5.805GHz</option>
+		</select>
+	</div>
+	<hr>
+	<div>
+	<label id="DisplaySetting" style="font-family: Arial,sans-serif;margin-left:auto;">后台模式 </label>
+	<select onchange="reset()" id="showui_select" style="font-family: Arial,sans-serif;float: right;margin-right:auto;color:black;margin-right: 30px;
+		 border: 0px !important; 
+		 bottom: auto !important; 
+		 height: auto !important; 
+		 left: auto !important; 
+		 line-height: 1.1em !important; 
+		 outline: 0px !important; 
+		 overflow: visible !important; 
+		 padding: 0px 0em !important; 
+		 position: static !important; 
+		 right: auto !important; 
+		 top: auto !important; 
+		 vertical-align: baseline !important; 
+		 width: auto !important; 
+		 box-sizing: content-box !important; 
+		 font-size: 1em !important; 
+		 min-height: auto !important; 
+		 white-space: pre !important; 
+		 background-image: none !important; 
+		 background-attachment: initial !important; 
+		 background-size: initial !important; 
+		 background-origin: initial !important; 
+		 background-clip: initial !important; 
+		 background-position: initial !important; 
+		 background-repeat: initial !important;">
+		<option value="0">Yes</option>
+		<option value="1">No</option>
+		
+		</select>
+	</div>
+	<hr>
+	<div">
+	<label style="font-family: Arial,sans-serif;margin-left:auto;">GPS </label>
+	<select onchange="reset()" id="gps_select" style="font-family: Arial,sans-serif;float: right;margin-right:auto;color:black;margin-right: 30px;
+		 border: 0px !important; 
+		 bottom: auto !important; 
+		 height: auto !important; 
+		 left: auto !important; 
+		 line-height: 1.1em !important; 
+		 outline: 0px !important; 
+		 overflow: visible !important; 
+		 padding: 0px 0em !important; 
+		 position: static !important; 
+		 right: auto !important; 
+		 top: auto !important; 
+		 vertical-align: baseline !important; 
+		 width: auto !important; 
+		 box-sizing: content-box !important; 
+		 font-size: 1em !important; 
+		 min-height: auto !important; 
+		 white-space: pre !important; 
+		 background-image: none !important; 
+		 background-attachment: initial !important; 
+		 background-size: initial !important; 
+		 background-origin: initial !important; 
+		 background-clip: initial !important; 
+		 background-position: initial !important; 
+		 background-repeat: initial !important;">
+		<option value="0">Yes</option>
+		<option value="1">No</option>
+		</select>
+	</div>
+	<hr>
+	<div">
+	<label id="AudioDelay" style="font-family: Arial,sans-serif;margin-left:auto;">音频延时 </label>
+	<select onchange="audiodelayselect()" id="audioDelay_select" style="font-family: Arial,sans-serif;float: right;margin-right:auto;color:black;margin-right: 30px;
+		 border: 0px !important; 
+		 bottom: auto !important; 
+		 height: auto !important; 
+		 left: auto !important; 
+		 line-height: 1.1em !important; 
+		 outline: 0px !important; 
+		 overflow: visible !important; 
+		 padding: 0px 0em !important; 
+		 position: static !important; 
+		 right: auto !important; 
+		 top: auto !important; 
+		 vertical-align: baseline !important; 
+		 width: auto !important; 
+		 box-sizing: content-box !important; 
+		 font-size: 1em !important; 
+		 min-height: auto !important; 
+		 white-space: pre !important; 
+		 background-image: none !important; 
+		 background-attachment: initial !important; 
+		 background-size: initial !important; 
+		 background-origin: initial !important; 
+		 background-clip: initial !important; 
+		 background-position: initial !important; 
+		 background-repeat: initial !important;">
+		<option value="400">400ms</option>
+		<option value="500">500ms</option>
+		<option value="600">600ms</option>
+		<option value="700">700ms</option>
+		<option value="800">800ms</option>
+		<option value="900">900ms</option>
+		<option value="1000">1000ms</option>
+		</select>
+	</div>
+	<hr>
+	<div">
+	<label id="AutoDisplay" style="font-family: Arial,sans-serif;margin-left:auto;">强制显示 </label>
+	<select onchange="autodisplayselect()" id="autoDisplay_select" style="font-family: Arial,sans-serif;float: right;margin-right:auto;color:black;margin-right: 30px;
+		 border: 0px !important; 
+		 bottom: auto !important; 
+		 height: auto !important; 
+		 left: auto !important; 
+		 line-height: 1.1em !important; 
+		 outline: 0px !important; 
+		 overflow: visible !important; 
+		 padding: 0px 0em !important; 
+		 position: static !important; 
+		 right: auto !important; 
+		 top: auto !important; 
+		 vertical-align: baseline !important; 
+		 width: auto !important; 
+		 box-sizing: content-box !important; 
+		 font-size: 1em !important; 
+		 min-height: auto !important; 
+		 white-space: pre !important; 
+		 background-image: none !important; 
+		 background-attachment: initial !important; 
+		 background-size: initial !important; 
+		 background-origin: initial !important; 
+		 background-clip: initial !important; 
+		 background-position: initial !important; 
+		 background-repeat: initial !important;">
+		<option value="1">Yes</option>
+		<option value="0">No</option>
+		</select>
+	</div>
+	<br>
+
+	<div  style="font-family: Arial,sans-serif;display:flex;justify-content:center;">
+	<button  id="FactoryDataReset" style="font-family: Arial,sans-serif;background-color: #28713E;color: white;border: none;width: 200px; height: 50px;text-align: center;text-decoration: none;display: inline-block;font-size: 16px;margin: 4px 2px;cursor: pointer;border-radius: 25px; " 
+  onclick="FactoryReset()" >恢复出厂设置</button>
+  </div>
+
+
+	<h1 id="ProblemDsp" style="font-family: Arial,sans-serif;font-size: 1.5em !important;margin-left:auto;" >问题描述</h1>
+	<hr>
+	<form>
+	<div>
+	<label id="AutomobileBrand" style="font-family: Arial,sans-serif;margin-left:auto;" >厂商</label>
+	<input name="AutomobileBrand_value" type="text" id="AutomobileBrand_value"  size="100"  placeholder="Please enter the car brand"
+		style="font-family: Arial,sans-serif;border: 0px !important; float: none !important; line-height: 1.1em !important; margin: 0px !important; outline: 0px !important; overflow: visible !important; padding: auto !important; vertical-align: baseline !important;font-size: 1em !important; "/>
+	<hr>
+	<label id="CarName" style="font-family: Arial,sans-serif;margin-left:auto;" >名称</label>
+	<input name="CarName_value" type="text" id="CarName_value" placeholder="Please enter vehicle type" size="100"   
+		style="font-family: Arial,sans-serif;border: 0px !important; float: none !important; line-height: 1.1em !important; margin: 0px !important; outline: 0px !important; overflow: visible !important; padding: auto !important; vertical-align: baseline !important;font-size: 1em !important; "/>
+<hr>
+	<label id="AutomobileEra" style="font-family: Arial,sans-serif;margin-left:auto;" >版本</label>
+	<input name="AutomobileEra_value" type="text" id="AutomobileEra_value" placeholder="Please enter the age of the car" size="100"   
+		style="font-family: Arial,sans-serif;border: 0px !important; float: none !important; line-height: 1.1em !important; margin: 0px !important; outline: 0px !important; overflow: visible !important; padding: auto !important; vertical-align: baseline !important;font-size: 1em !important; "/>
+<hr>
+	<label id="ContactEmail" style="font-family: Arial,sans-serif;margin-left:auto;" >联系邮箱</label>
+	<input name="key6" type="text" id="key6" placeholder="Please enter email" size="100"   
+				style="font-family: Arial,sans-serif;border: 0px !important; float: none !important; line-height: 1.1em !important; margin: 0px !important; outline: 0px !important; overflow: visible !important; padding: auto !important; vertical-align: baseline !important;font-size: 1em !important; "/>
+<br>
+	<br>
+	<label id="DetailedProblemDsp" style="font-family: Arial,sans-serif;margin-left:auto" >详细的问题描述</label>
+	<hr>
+
+	<textarea name="key7" type="text" id="key7" placeholder="Please enter a description of the problem" 
+		onmouseover="this.focus();this.select(); "  
+		onclick="if(value==defaultValue){value='';this.style.color='#000'}"   
+		style="color:#999;margin-left:auto;
+		border: 1px solid #ccc;
+        border-radius: 5px;
+		width:95%;height:200px;
+		outline: none;
+		wrap:soft;
+		font-size:16px;
+		resize:none;
+		overflow-y:hidden;
+		overflow-x:hidden;"></textarea>
+	</div>
+	<br>
+	<div id="Upload_status"></div>
+	<div  style="font-family: Arial,sans-serif;display:flex;justify-content:center;">
+	<button  style="font-family: Arial,sans-serif;background-color: #28713E;
+  color: white;
+  border: none;
+  width: 200px; height: 50px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 25px; "   type="button" id="SubmitTo" onclick="LogCommit()">提交</button>
+	</div>
+	
+	
+	<div id="p2p" style="display: block;font-family: Arial,sans-serif;display:flex;justify-content:center;">
+		<button  style="font-family: Arial,sans-serif;background-color: #28713E;
+		  color: white;
+		  border: none;
+		  width: 200px; height: 50px;
+		  text-align: center;
+		  text-decoration: none;
+		  display: inline-block;
+		  font-size: 16px;
+		  margin: 4px 2px;
+		  cursor: pointer;
+		  border-radius: 25px; "   type="button"  onclick="switchP2P()">Switch P2P</button>
+	</div>
+			
+	</form>
+	<h1 id="OnlineUpdates" style="font-family: Arial,sans-serif;font-size: 1.5em !important;margin-left:auto">在线更新</h1>
+	<hr>
+	
+	<!-- 上传本地文件 
+
+<div style="display:flex;justify-content:center;">
+  <button class="weui-btn weui-btn_warn" onclick="uploadChunks()" id="Renew" >更新</button>
+</div>-->
+
+
+<!--文件上传
+<div  style="display:flex;justify-content:center;">
+<input type="file" id="fileInput" style="display: none;"/>
+<button id="choose_file" style="width:auto ;height:auto;font-size: 16px;margin-top: 10px;">选择文件</button>
+<input id="fileName" readonly  placeholder="Please select file" 
+style = "border: 0px;padding-left:15px; height:auto;font-size: 16px;margin-top: 10px;float: none !important; line-height: 1.1em !important; outline: 0px !important; overflow: visible !important;  vertical-align: baseline !important;font-size: 1em !important; "/>
+</div>-->
+<br>
+	<div id="result" style = "font-family: Arial,sans-serif;width:100%;color:red;text-align:center;"></div>
+	<div>
+		<progress id="download-bar" style = "font-family: Arial,sans-serif;width:100%; display:none;" value="0" max="100"></progress>
+	</div>
+	<div id="versionShow" style = "font-family: Arial,sans-serif;width:100%;text-align:center;">已是最新版本</div>
+	<br>
+	<div id="download_btnDev" style="font-family: Arial,sans-serif;display:none;justify-content:center;">
+		<button  id = "download_btn" style="font-family: Arial,sans-serif;background-color: #28713E;color: white;border: none;width: 200px; height: 50px;text-align: center;text-decoration: none;display: inline-block;font-size: 16px;margin: 4px 2px;cursor: pointer;border-radius: 25px; " >
+		升级</button>
+	</div>
+	<div id="downLoadDev" style="font-family: Arial,sans-serif;display:none;justify-content:center;">
+		<select  id = "download_select" style="font-family: Arial,sans-serif;color:black;
+			 border: 0px !important; 
+			 bottom: auto !important; 
+			 float: none !important; 
+			 height: 65px; 
+			 left: auto !important; 
+			 line-height: 1.1em !important; 
+			 margin: 0px !important; 
+			 outline: 0px !important; 
+			 overflow: visible !important; 
+			 padding: 0px 0em !important; 
+			 position: static !important; 
+			 right: auto !important; 
+			 top: auto !important; 
+			 vertical-align: baseline !important; 
+			 width: 300px; 
+			 box-sizing: content-box !important; 
+			 font-size: 1em !important; 
+			 min-height: auto !important; 
+			 white-space: pre !important; 
+			 background-image: none !important; 
+			 background-attachment: initial !important; 
+			 background-size: initial !important; 
+			 background-origin: initial !important; 
+			 background-clip: initial !important; 
+			 background-position: initial !important; 
+			 background-repeat: initial !important;" >
+		</select>
+    </div>
+	<!--</div-->
+	<!--<div style="display:flex;justify-content:center;"-->
+
+  <label style="font-family: Arial,sans-serif;border: 0px !important; bottom: auto !important; float: left;display:none;" id = "SystemVersion">系统版本</label>
+  <label id="System_Version" type="text" 
+	style="font-family: Arial,sans-serif;color:#999;
+		 border: 0px !important; padding-left: 5px ;bottom: auto !important; float: left !important; display:none;"></label>
+  
+	</body>
+<script src="./jszip.min.js"></script>	
+<script type = "text/javascript">
+	var md5Table  = {};
+	var md5Table1 = {};
+	var languageVar = {};
+	var languageAllVar = {};
+	var filename_version = {};
+	//平台
+	var PlatForm = "";
+	//用户
+	var Custom = "";
+	//文件版本
+	var Version = "";
+	//文件名字
+	var program_filename = "";
+	//旧版本
+	var VersionOld = "";
+	//新版本
+	var VersionNew = "";
+	var curretVersion = "";
+window.onload = function(){
+	// 这里放置需要在页面加载后运行的代码
+	//console.log('页面已经加载完成！');
+		SwtLag();
+		
+	
+	var xmlhttp = new XMLHttpRequest();
+	xmlhttp.onreadystatechange = function() {
+		if (this.readyState == 4 && this.status == 200) {
+			const system_version = this.responseText.substring(this.responseText.indexOf("system_version"));
+			document.getElementById("System_Version").innerHTML = system_version.substring(system_version.indexOf(":") + 1, system_version.indexOf("\n"));
+			
+			const protocol_version = this.responseText.substring(this.responseText.indexOf("protocol_version"));
+			curretVersion = protocol_version.substring(protocol_version.indexOf(":") + 1, protocol_version.indexOf("\n"));
+			document.getElementById("Protocol_Version").innerHTML = curretVersion;
+			
+			const delay_Timer = this.responseText.substring(this.responseText.indexOf("get_delay_timer"));
+			document.getElementById("delayTimer_select").value = delay_Timer.substring(delay_Timer.indexOf(":") + 1, delay_Timer.indexOf("\n"));
+			const wifi_Channel = this.responseText.substring(this.responseText.indexOf("get_wifi_channel"));
+			document.getElementById("wifi_channel_select").value = wifi_Channel.substring(wifi_Channel.indexOf(":") + 1, wifi_Channel.indexOf("\n"));
+			
+			const show_Ui = this.responseText.substring(this.responseText.indexOf("get_showui"));
+			document.getElementById("showui_select").value = show_Ui.substring(show_Ui.indexOf(":") + 1, show_Ui.indexOf("\n"));
+			
+			const car_Gps = this.responseText.substring(this.responseText.indexOf("get_cargps"));
+			document.getElementById("gps_select").value = car_Gps.substring(car_Gps.indexOf(":") + 1, car_Gps.indexOf("\n"));
+			
+			const audio_Rate = this.responseText.substring(this.responseText.indexOf("get_audiorate"));
+			document.getElementById("audioRate_select").value = audio_Rate.substring(audio_Rate.indexOf(":") + 1, audio_Rate.indexOf("\n"));
+			
+			const audio_Delay = this.responseText.substring(this.responseText.indexOf("audioLatency"));
+			document.getElementById("audioDelay_select").value = audio_Delay.substring(audio_Delay.indexOf(":") + 1, audio_Delay.indexOf("\n"));
+			
+			const auto_Display = this.responseText.substring(this.responseText.indexOf("autoDisplay"));
+			document.getElementById("autoDisplay_select").value = auto_Display.substring(auto_Display.indexOf(":") + 1, auto_Display.indexOf("\n"));
+
+			const manufacture = this.responseText.substring(this.responseText.indexOf("get_manufacturer"));
+			document.getElementById("AutomobileBrand_value").value = manufacture.substring(manufacture.indexOf(":") + 1, manufacture.indexOf("\n"));
+			const model = this.responseText.substring(this.responseText.indexOf("get_model"));
+			document.getElementById("CarName_value").value = model.substring(model.indexOf(":") + 1, model.indexOf("\n"));
+			const srcVersion = this.responseText.substring(this.responseText.indexOf("get_srcVersion"));
+			document.getElementById("AutomobileEra_value").value = srcVersion.substring(srcVersion.indexOf(":") + 1, srcVersion.indexOf("\n"));
+
+			//平台
+			const platform_response = this.responseText.substring(this.responseText.indexOf("platform"));
+			PlatForm =  platform_response.substring(platform_response.indexOf(":") + 1, platform_response.indexOf("\n"));
+			//客户
+			const custom_response = this.responseText.substring(this.responseText.indexOf("custom"));
+			Custom =  custom_response.substring(custom_response.indexOf(":") + 1, custom_response.indexOf("\n"));
+			
+			queryDeviceVersion();
+
+		}
+	};
+	xmlhttp.open("GET", "/cgi-bin/getversion.cgi", true);
+	xmlhttp.send();
+};
+	
+    function SwtLag() {
+	   fetch('language.json')
+	  .then(response => response.json())
+	  .then(data => {
+		// 获取用户选择的语言
+		var userLanguage = navigator.language ||  navigator.userLanguage;
+		//alert("用户选择的语言(请保存语言对应的值):"+userLanguage);
+		if(userLanguage == "en"){ //英语
+			userLanguage = "en-US";
+		}else if(userLanguage == "ru"){//
+			userLanguage = "ru-RU";
+		}else if(userLanguage == "ar"){
+			userLanguage = "ar-EG";
+		}else if(userLanguage == "ja"){
+			userLanguage = "ja-JP";
+		}else if(userLanguage == "ko"){
+			userLanguage = "ko-KR";
+		}
+
+		var languageData = data["en-US"];
+		if(data[userLanguage]===null || data[userLanguage]==="" || typeof data[userLanguage]==="undefined"){
+		 //alert("No language resource");
+		}else{
+			var languageData = data[userLanguage];
+		}
+
+		// 获取用户语言对应的文本资源
+		
+		
+		// 在页面中使用文本资源
+		for(var key in languageData){
+			
+			//console.log(key);
+			if(key==="selectedVersion" || key==="upgrading"  || key==="selectedOption" || key==="factoryreset" || key==="DisplaySettingAlert" || key==="paramsEmpty" || key==="upgrade"){
+				languageVar[key] = languageData[key];
+				continue;
+			}
+			languageAllVar[key] = languageData[key];
+			
+			if (document.getElementById(key)) {
+				document.getElementById(key).textContent = languageData[key];
+			}
+			
+		}
+		
+		var storageP2P = sessionStorage.getItem("p2p");
+		if (navigator.userAgent.indexOf("ndroid") == -1 || storageP2P=="true") {
+			document.getElementById("p2p").style.display = "none";
+		}else if (navigator.userAgent.indexOf("ndroid") > -1 && storageP2P===null) {
+			alert(languageAllVar["P2Ptip"]);
+		}
+	  });
+    }
+   
+    function switchP2P() {
+		fetch("/cgi-bin/switch_p2p.cgi").then(r => {
+			if (r.status == 200) {
+				//document.write(r.json().msg);
+				document.getElementById("p2p").style.display = "none";
+				sessionStorage.setItem("p2p", "true");
+				alert('switch P2P OK');
+			}else {
+				alert('switch P2P fail');
+			}
+		}).catch(e => {
+			document.getElementById("p2p").style.display = "none";
+			sessionStorage.setItem("p2p", "true");
+			alert('switch P2P OK');
+		});
+	}
+   
+
+var request = false;
+
+function downloadAliFile(versionName){
+    url = "http://120.79.59.57:8080/device-web/upgrade/downLoad";
+    //console.log("start downing: " + versionName);
+	//var loadingDiv = document.getElementById('loading');
+    //loadingDiv.style.display = 'block';
+	var progressBar = document.getElementById('download-bar');
+	progressBar.style.display = 'block';
+    var xhr = false;
+    try {
+		//var param = {version: versionName};
+		var param = {};
+		param["version"] = Version; 
+		param["platform"] = PlatForm; 
+		param["custom"] = Custom;
+	   
+
+	   xhr = new XMLHttpRequest();
+	   xhr.responseType = "blob";
+	   xhr.open('POST', url, true);
+	   xhr.setRequestHeader('Content-Type', 'application/json');
+	   
+	   xhr.addEventListener("progress", function(event) {
+	   	if (event.lengthComputable) {
+	   		var percentage = Math.round((event.loaded * 50) / event.total);
+	   		progressBar.value = percentage;
+			document.getElementById('result').textContent = (percentage+'%');
+	   	}
+	   }, false);
+       
+	   
+       xhr.onreadystatechange = function(){
+	    if(xhr.status===500){
+			//loadingDiv.style.display = 'none';
+			alert("Server internal error.");
+			window.stop();
+			}
+        if (xhr.readyState === 4) {
+	   		if (xhr.status === 200) {
+	   			console.log(xhr.response);                
+                var filename = versionName;
+                var blob = xhr.response; 
+                console.log("filename: "+filename);
+                if (blob){
+					uploadChunks(blob,versionName); 
+					//loadingDiv.style.display = 'none';
+                };
+	   		} else {
+	   			alert('download file fail');
+	   		}
+	   		progressBar.value = 0;
+	   	}   
+	   /**if (xhr.readyState == 4 && xhr.status===200){
+                console.log("success");
+				console.log(xhr.response);                
+                var filename = versionName;
+                var blob = xhr.response; 
+                console.log("filename: "+filename);
+                if (blob){
+					uploadChunks(blob,versionName); 
+					loadingDiv.style.display = 'none';
+                    //console.log("save filename: "+filename);
+					//var dk = document.createElement('a');
+                    //dk.href = window.URL.createObjectURL(blob)
+                    //dk.download = filename;
+                    //document.body.appendChild(dk);
+                    //dk.click();
+                    //window.URL.revokeObjectURL(url);
+					//
+                    //alert("Save file success.");
+					 
+                };
+           }*/
+	   
+       };
+
+       xhr.send(JSON.stringify(param));
+    } catch (failed) {
+       xhr = false;
+       //alert("Server internal error.");
+     }
+}
+
+
+function getAliUpdateData() {
+     if (request.readyState == 4) {
+       if (request.status == 200) {
+         var response = request.responseText;
+         var myJSON =  JSON.parse(response);
+			
+         //console.log(response);
+		 if (myJSON.success==true)
+		 {
+			var cnt = myJSON.data.length;
+			var length = cnt;
+			var sel = document.getElementById("download_select");
+			sel.size = 1;
+			if(languageVar["selectedOption"]===null || languageVar["selectedOption"]==="" || typeof languageVar["selectedOption"]==="undefined"){
+					sel.options[0] = new Option("请选择下载版本","");
+			}else{
+					sel.options[0] = new Option(languageVar["selectedVersion"],"");
+			}
+			
+			while(cnt--)
+			{			
+				md5Table[myJSON.data[cnt].version] = myJSON.data[cnt].md5Encryption;
+				md5Table1[myJSON.data[cnt].fileName] = myJSON.data[cnt].md5Encryption;
+				filename_version[myJSON.data[cnt].fileName] = myJSON.data[cnt].version
+				//sel.options[length - cnt] = new Option(myJSON.data[cnt].fileName, myJSON.data[cnt].version);	
+				sel.options[length - cnt] = new Option(myJSON.data[cnt].fileName, myJSON.data[cnt].fileName);	
+				const versionNum = compareVersion(curretVersion, myJSON.data[cnt].version)
+				if(versionNum<0){//有新版本
+					VersionNew = myJSON.data[cnt].version;
+				} else if (versionNum > 0){//已是最新版本
+					VersionOld = myJSON.data[cnt].version;
+				}
+			}
+
+			if(VersionOld.length > 0){
+				document.getElementById("versionShow").innerHTML = languageAllVar["versionOldTip"];
+				document.getElementById("download_btnDev").style.display  = 'flex';
+				document.getElementById("downLoadDev").style.display  = 'flex';				
+			}
+			if(VersionNew.length > 0){
+				document.getElementById("versionShow").innerHTML = languageAllVar["versionNewTip"];
+				document.getElementById("download_btnDev").style.display  = 'flex';
+				document.getElementById("downLoadDev").style.display  = 'flex';	
+			}
+		}
+       } 
+	   /*else
+       alert("status is " + request.status);*/
+    }
+}
+
+function compareVersion(version1, version2) {
+	  const v1 = version1.substring(0,8);
+	  const v2 = version2.split("_");
+	  const num1 = parseInt(v1 || 0);
+	  const num2 = parseInt((v2[1].substring(0,8)) || 0);
+	  if (num1 > num2) {
+		  return 1;
+	  } else if (num1 < num2) {
+		  return -1;
+	  }
+	  
+	  return 0;
+	}							
+
+var sleep = (delaytime = 1000) => {
+       return new Promise(resolve => setTimeout(resolve, delaytime))
+}
+
+function queryDeviceVersion() {
+	try {
+	request = new XMLHttpRequest();
+	} catch (failed) {
+	request = false;
+	}
+
+	if (!request)
+	alert("Error initializing XMLHttpRequest!");
+
+	var url = "http://120.79.59.57:8080/device-web/upgrade/queryDeviceVersion";
+	request.open("POST", url, true);
+	request.setRequestHeader('Content-Type', 'application/json');
+	request.onreadystatechange = getAliUpdateData
+	let btn = document.getElementById("download_btn");
+	btn.addEventListener("click", function()
+	{
+		let filename = document.getElementById("download_select").value
+		if(filename == ''){
+			if(languageVar["selectedVersion"]===null || languageVar["selectedVersion"]==="" || typeof languageVar["selectedVersion"]==="undefined"){
+					alert("请选择需要下载的一个版本");
+			}else{
+					alert(languageVar["selectedVersion"]);
+			}
+			
+		}
+		else
+		{
+			console.log("Button clicked:  "+ filename);
+			Version = filename_version[filename];
+			document.getElementById("versionShow").style.display  = 'none';
+			downloadAliFile(filename);
+			
+			
+		}
+	});
+	var param = {};
+	param["version"] = Version; 
+	param["platform"] = PlatForm; 
+	param["custom"] = Custom;
+	request.send(JSON.stringify(param));
+
+	//add 传输数据给cgi
+
+    //let chooseFileBtn = document.getElementById("choose_file");
+	//var fileInput = document.getElementById('fileInput');
+	//var fileName = document.getElementById('fileName');
+
+	/**chooseFileBtn.addEventListener('click', function() {
+		fileInput.click();
+		var file = fileInput.files[0];
+	
+	});
+	fileInput.addEventListener('change', function() {
+		const selectedFile = fileInput.files[0];
+		console.log(selectedFile.name);
+		if (selectedFile) 
+		{
+			fileName.placeholder = selectedFile.name;
+		} 
+		else 
+		{
+			fileNameSpan.placeholder = 'Please select file';
+		}
+  });*/
+}
+
+async function uploadChunks(blob,filename) 
+	{
+	  var progressBar = document.getElementById('download-bar');
+      //const fileInput = document.getElementById('fileInput');
+      //const file = fileInput.files[0];
+	  const file = new File([blob], filename);
+	  let md5value = md5Table[file.name];
+	  if(md5value == undefined)
+	  {
+		md5value = md5Table1[file.name];
+	  }
+	  // 定义每个分块的大小（字节）
+	  const CHUNK_SIZE =  10 * 1024; // 10K
+      // 计算文件总共需要切分成多少个分块
+      const totalChunks = Math.ceil(file.size / CHUNK_SIZE);
+
+      // 分块上传
+      let chunkIndex = 0;
+      let offset = 0;
+	  program_filename = file.name;
+      while (chunkIndex < totalChunks) 
+	  {
+        const chunk = file.slice(offset, offset + CHUNK_SIZE);
+        const formData = new FormData();
+		//formData.append('chunk', chunk, `${file.name}`);
+		//formData.append('chunk', chunk, `${file.name}.${totalChunks}.${chunkIndex}`);
+		/*
+			//开始结束标志位
+			#define FLAG_START       0
+			#define FLAG_PROCESS     1
+			#define FLAG_END         2
+			#define FLAG_OTHER       3
+		*/
+		if(chunkIndex == 0)
+		{
+			formData.append('chunk', chunk, `${file.name}.0`);
+		}
+		else if(chunkIndex == (totalChunks - 1))
+		{
+			formData.append('chunk', chunk, `${file.name}:${md5value}.2`);
+		}
+		else
+		{
+			formData.append('chunk', chunk, `${file.name}.1`);
+		}
+        
+        // 发送分块数据到服务器端
+		try
+		{
+			const response = await fetch('/cgi-bin/downfile.cgi', {
+				method: 'POST',
+				body: formData
+				});
+
+			if (!response.ok) 
+			{
+				document.getElementById('result').textContent = 'Fail to upload';
+				console.log("lost package....");
+				return;
+			}
+	
+			try
+			{
+				const data = await response.text();
+				console.log(data);
+			
+				if (data.indexOf('success')>-1)
+				{		
+					// 更新偏移量和分块索引
+					offset += CHUNK_SIZE;
+					chunkIndex++;
+					// 显示上传进度
+					var percentage = Math.round(((chunkIndex * 50) / totalChunks)+50);
+					progressBar.value = percentage;
+					document.getElementById('result').textContent = (percentage+'%');
+					
+					if(data.indexOf('file check success') > -1)
+					{
+						progressBar.style.display = 'none';
+						if(languageVar["upgrading"]===null || languageVar["upgrading"]==="" || typeof languageVar["upgrading"]==="undefined"){
+							document.getElementById('result').textContent = '系统正在升级中...';
+						}else{
+							document.getElementById('result').textContent = languageVar["upgrading"];
+						}
+
+						//await sleep(2000);
+						program();
+						
+						/*setTimeout(() => {
+							location.reload(true);
+						}, 10000);*/
+					}
+					else if(data.indexOf('file check fail') > -1)
+					{
+						document.getElementById('result').textContent = 'file check fail';
+						progressBar.style.display = 'none';
+					}
+					
+				}
+				else
+				{
+					await sleep(500);
+				}
+
+			}
+			catch (e)
+			{
+				await sleep(50);
+			}
+		}
+		catch(e)
+		{
+			await sleep(500);
+		}
+      }
+
+    }
+
+	function FactoryReset(){
+		var xmlhttp = new XMLHttpRequest();
+		var result;
+		xmlhttp.onreadystatechange = function() {
+			if (this.readyState == 4 && this.status == 200) {
+				console.log(this.responseText);	
+			}
+		};
+		//var result = confirm(languageVar["factoryreset"]);
+		if(languageVar["factoryreset"]===null || languageVar["factoryreset"]==="" || typeof languageVar["factoryreset"]==="undefined"){
+			result= confirm("factory reset");
+		}else{
+			result= confirm(languageVar["factoryreset"]);
+		}
+  
+		  if (result) {
+			// 用户选择了"是"
+			//alert("你选择了是。");
+			xmlhttp.open("GET", "/cgi-bin/factoryreset.cgi?wifi_channel=36&delayTimer=0&", true);
+			xmlhttp.send();
+		  } else {
+			// 用户选择了"否"
+			//alert("你选择了否。");
+		  }
+		//xmlhttp.open("GET", "/cgi-bin/factoryreset.cgi?wifi_channel=" + document.getElementById("wifi_channel_select").value + "&delayTimer=" + document.getElementById("delayTimer_select").value + "&", true);
+		
+	}
+
+	function reset(){
+		var xmlhttp = new XMLHttpRequest();
+		xmlhttp.onreadystatechange = function() {
+			if (this.readyState == 4 && this.status == 200) {
+				console.log(this.responseText);	
+			}
+		};
+		xmlhttp.open("GET", "/cgi-bin/setprop.cgi?wifi_channel=" + document.getElementById("wifi_channel_select").value + "&delayTimer=" + document.getElementById("delayTimer_select").value + "&showui="  + document.getElementById("showui_select").value + "&car_gps="  + document.getElementById("gps_select").value + "&", true);
+		//xmlhttp.open("GET", "/cgi-bin/factoryreset.cgi?wifi_channel=36&delayTimer=0", true);
+		xmlhttp.send();
+	}
+	
+	function audioselect(){
+		var xmlhttp = new XMLHttpRequest();
+		xmlhttp.onreadystatechange = function() {
+			if (this.readyState == 4 && this.status == 200) {
+				console.log(this.responseText);	
+			}
+		};
+		xmlhttp.open("GET", "/cgi-bin/audioselect.cgi?audio_rate="  + document.getElementById("audioRate_select").value + "&", true);
+		//xmlhttp.open("GET", "/cgi-bin/factoryreset.cgi?wifi_channel=36&delayTimer=0", true);
+		xmlhttp.send();
+	}
+	
+	function showui(){
+		var xmlhttp = new XMLHttpRequest();
+		xmlhttp.onreadystatechange = function() {
+			if (this.readyState == 4 && this.status == 200) {
+				console.log(this.responseText);	
+			}
+		};
+		xmlhttp.open("GET", "/cgi-bin/showui.cgi?showui=" + document.getElementById("showui_select").value + "&", true);
+		//xmlhttp.open("GET", "/cgi-bin/factoryreset.cgi?wifi_channel=36&delayTimer=0", true);
+		xmlhttp.send();
+	}
+	
+	function audiodelayselect(){
+		var xmlhttp = new XMLHttpRequest();
+		xmlhttp.onreadystatechange = function() {
+			if (this.readyState == 4 && this.status == 200) {
+				console.log(this.responseText);	
+			}
+		};
+		xmlhttp.open("GET", "/cgi-bin/setprop.cgi?audio_delay="  + document.getElementById("audioDelay_select").value + "&", true);
+		//xmlhttp.open("GET", "/cgi-bin/factoryreset.cgi?wifi_channel=36&delayTimer=0", true);
+		xmlhttp.send();
+	}
+	
+	function autodisplayselect(){
+		var xmlhttp = new XMLHttpRequest();
+		xmlhttp.onreadystatechange = function() {
+			if (this.readyState == 4 && this.status == 200) {
+				console.log(this.responseText);	
+			}
+		};
+		xmlhttp.open("GET", "/cgi-bin/setprop.cgi?auto_display="  + document.getElementById("autoDisplay_select").value + "&", true);
+		//xmlhttp.open("GET", "/cgi-bin/factoryreset.cgi?wifi_channel=36&delayTimer=0", true);
+		xmlhttp.send();
+	}
+
+	function program()
+	{
+		var xmlhttp = new XMLHttpRequest();
+		/*xmlhttp.onreadystatechange = function() {
+			if (this.readyState == 4 && this.status == 200) {
+				console.log(this.responseText);	
+			}
+		};*/
+		xmlhttp.open("GET", "/cgi-bin/submition.cgi?filename=" + program_filename + "&", true);
+		xmlhttp.send();
+		
+		//xmlhttp.responseType = 'arraybuffer';
+		xmlhttp.onload = function() {
+			if (xmlhttp.readyState == 4 && xmlhttp.status === 200) {
+				
+				var arrayBuffer = xmlhttp.responseText;
+				if(arrayBuffer.indexOf('success download') > -1)
+				{
+					//progressBar.style.display = 'none';
+					if(languageVar["upgrade"]===null || languageVar["upgrade"]==="" || typeof languageVar["upgrade"]==="undefined"){
+						document.getElementById('result').textContent = '升级完成，系统即将重启';	
+					}else{
+						document.getElementById('result').textContent = languageVar["upgrade"];
+						setTimeout(() => {
+							xmlhttp.open("GET", "/cgi-bin/reboot.cgi", true);
+							xmlhttp.send();
+						}, 2000);
+					}
+				}
+			}								
+			else {
+				console.error('Update error：' + CgiZipXhr.status);
+			}			
+		};
+		
+		
+	}
+	
+	var iddata ="";
+	//设置按钮监听
+	//document.getElementById('SubmitTo').addEventListener('click', LogCommit);
+	function LogCommit()
+	{
+		//document.getElementById('Upload_status').textContent = 'be submitting.......';
+		document.getElementById('SubmitTo').disabled = true;
+		var feedBack_value = document.getElementById("key7").value;
+		var usbManufacturer_value = document.getElementById("key6").value;
+		if (feedBack_value ===null || feedBack_value==="" || usbManufacturer_value===null || usbManufacturer_value===""){
+			if(languageVar["paramsEmpty"]===null || languageVar["paramsEmpty"]==="" || typeof languageVar["paramsEmpty"]==="undefined"){
+					alert("邮箱或问题描述不能为空");
+			}else{
+					alert(languageVar["paramsEmpty"]);
+			}
+		   document.getElementById('SubmitTo').disabled = false;
+		   return;
+		}
+		
+		LogAndFeedback(function(success, logId) {
+	        if (!success) {
+	            alert("获取日志ID失败，请重试！");
+	            document.getElementById('SubmitTo').disabled = false;
+	            return;
+	        }
+	        // 第二步：生成压缩包并上传
+	        GetZipFile(logId);
+	        // 恢复按钮（可根据实际上传进度调整）
+	        setTimeout(() => {
+	            document.getElementById('SubmitTo').disabled = false;
+	        }, 30000);
+	    });
+		//console.log("LogCommit");
+	}
+
+	
+	//日志与反馈接口
+	function LogAndFeedback(callback)
+	{
+		var uuid_value = GetSystemTime(3);
+		var feedBack_value = document.getElementById("key7").value;
+		var uploadDate_value = GetSystemTime(1) + " " + GetSystemTime(2);
+		var version_value = document.getElementById("VerNum").value;
+		var platform_value = PlatForm;
+		var manufacturer_value = document.getElementById("AutomobileBrand_value").value;
+		var model_value = document.getElementById("CarName_value").value;
+		var srcVersion_value = document.getElementById("AutomobileEra_value").value;
+		var usbManufacturer_value = document.getElementById("key6").value;
+		var filename_value = program_filename;
+		//json
+		var param_data = {};
+		param_data["fileName"] = filename_value;
+		param_data["feedBack"] = feedBack_value;
+		param_data["uploadDate"] = uploadDate_value;
+		param_data["oemIconLabel"] = null;
+		//param_data["logId"] = "20230404203749441520748";
+		param_data["model"] = model_value;
+		param_data["version"] = version_value;
+		param_data["srcVersion"] = srcVersion_value;
+		param_data["platform"] = platform_value;
+		param_data["usbManufacturer"] = usbManufacturer_value;
+		param_data["manufacturer"] = manufacturer_value;
+		param_data["customer"] = Custom;
+		var param = {};
+		param["data"] = JSON.stringify(param_data);
+		param["sign"] = signParams(JSON.stringify(param_data).toString());
+		console.log(JSON.stringify(param));
+		var logxhr = new XMLHttpRequest();
+		var url = "http://120.79.59.57:8080/device-web/open/addLogFile";
+		logxhr.open('POST', url, true);
+		logxhr.setRequestHeader('Content-Type','application/json');
+		logxhr.onreadystatechange = function(){
+		if (logxhr.readyState === 4){
+		  if(logxhr.status === 200){
+
+			var response = JSON.parse(logxhr.responseText);
+			// 处理返回的数据
+			console.log(response);
+			iddata = response.data;
+			callback(true, iddata); // 成功回调
+			}
+			else{
+				 console.error('请求失败：' + logxhr.status);
+				 callback(false, null); // 失败回调
+			}
+		  }};
+		  
+		  logxhr.onerror = function() { // 网络错误捕获
+	        callback(false, null);
+	    };
+		logxhr.send(JSON.stringify(param));	
+	}
+	var extractedBytes = "";
+	//日志文件上传
+	function GetZipFile(logId)
+	{
+		if (!logId) {
+	        alert("日志ID为空，无法生成压缩包！");
+	        return;
+	    }
+		var extractedBytes = "";
+		var CgiZipXhr = new XMLHttpRequest();
+		CgiZipXhr.open('GET', '/cgi-bin/minizip.cgi?logID='+ logId +'&', true);
+		CgiZipXhr.responseType = 'arraybuffer';
+		CgiZipXhr.onload = function() {
+			if (CgiZipXhr.readyState == 4 && CgiZipXhr.status === 200) {
+				
+				var arrayBuffer = CgiZipXhr.response;
+				var zip = new JSZip();			
+				zip.file(logId + '.zip', arrayBuffer);	
+				zip.generateAsync({type:"blob"}).then(function(content) {
+					var renamezipfile = new FormData();
+					renamezipfile.append('file', content);
+					UploadZipFile(renamezipfile, logId); 
+				});
+			}								
+			else {
+				console.error('下载压缩文件失败：' + CgiZipXhr.status);
+			}			
+		};
+		CgiZipXhr.send();		
+	}
+
+	
+	
+	function UploadZipFile(zipData, logId){ 
+		// 创建新的 XMLHttpRequest 对象用于上传
+		var uploadXhr = new XMLHttpRequest();
+		uploadXhr.open('POST', 'http://120.79.59.57:8080/device-web/open/upload', true);
+		//uploadXhr.setRequestHeader('Content-Type', 'application/json');
+	    // 创建 FormData 对象，用于构建 multipart/form-data 请求
+	    // var blob = new Blob([zipData], {type: 'application/octet-stream'  });
+		// //uploadXhr.setRequestHeader("Content-type", "application/octet-stream");
+		// uploadXhr.responseType = "blob";
+		// var formData = new FormData();
+  		// //formData.append('file', blob, filename);	  
+		// formData.append('file', blob);
+		//var response = uploadXhr.responseText;
+		var zipparam = { "logId": logId };
+		//zipparam["logId"] = iddata;
+		//var zipparams = {};
+		var zipparams = {
+	        "sign": signParams(JSON.stringify(zipparam).toString()),
+	        "data": JSON.stringify(zipparam)
+	    };
+		zipData.append("dataJson",JSON.stringify(zipparams));
+	    uploadXhr.onload = function() {
+		if (uploadXhr.readyState == 4 && uploadXhr.status === 200) {
+			
+		    console.log('文件上传成功');
+			//document.getElementById('Upload_status').textContent = 'submission completed';
+			window.alert("submission completed\n" + "Case ID: " + logId);
+		} else {
+		    console.error('文件上传失败：' + uploadXhr.status);
+			window.alert("submission failed");
+		}
+	};
+		uploadXhr.send(zipData);	
+	}
+	
+	//获取sign
+	let SIGNKEY = "25612aae304b42f0adeef328e88d0aad";
+	function signParams(req)
+	{
+		var dataStr = req+SIGNKEY;
+		return md5(dataStr,32);
+	}
+	//获取系统时间
+	function GetSystemTime(flag)
+	{
+		var currentDate = new Date();
+		var year = currentDate.getFullYear();
+		var month = currentDate.getMonth() + 1;
+		var day = currentDate.getDate();
+		var hours = currentDate.getHours();
+		var minutes = currentDate.getMinutes();
+		var seconds = currentDate.getSeconds();
+
+		// 格式化成字符串 1 获取年月日 2 获取时分秒 3 获取拼接字符串
+		var dateString = year + '-' + addLeadingZero(month) + '-' + addLeadingZero(day);
+		var timeString = addLeadingZero(hours) + ':' + addLeadingZero(minutes) + ':' + addLeadingZero(seconds);
+		var dateString_plain =year + addLeadingZero(month) + addLeadingZero(day) + addLeadingZero(hours) + addLeadingZero(minutes) + addLeadingZero(seconds);
+		if(flag === 1){return dateString;}
+		if(flag === 2){return timeString;}
+		if(flag === 3){return dateString_plain;}
+	}
+	function addLeadingZero(number) {
+  return number < 10 ? '0' + number : number;
+}
+//获取MD5
+function md5(string,bit) {
+    function md5_RotateLeft(lValue, iShiftBits) {
+        return (lValue << iShiftBits) | (lValue >>> (32 - iShiftBits));
+    }
+    function md5_AddUnsigned(lX, lY) {
+        var lX4, lY4, lX8, lY8, lResult;
+        lX8 = (lX & 0x80000000);
+        lY8 = (lY & 0x80000000);
+        lX4 = (lX & 0x40000000);
+        lY4 = (lY & 0x40000000);
+        lResult = (lX & 0x3FFFFFFF) + (lY & 0x3FFFFFFF);
+        if (lX4 & lY4) {
+            return (lResult ^ 0x80000000 ^ lX8 ^ lY8);
+        }
+        if (lX4 | lY4) {
+            if (lResult & 0x40000000) {
+                return (lResult ^ 0xC0000000 ^ lX8 ^ lY8);
+            } else {
+                return (lResult ^ 0x40000000 ^ lX8 ^ lY8);
+            }
+        } else {
+            return (lResult ^ lX8 ^ lY8);
+        }
+    }
+    function md5_F(x, y, z) {
+        return (x & y) | ((~x) & z);
+    }
+    function md5_G(x, y, z) {
+        return (x & z) | (y & (~z));
+    }
+    function md5_H(x, y, z) {
+        return (x ^ y ^ z);
+    }
+    function md5_I(x, y, z) {
+        return (y ^ (x | (~z)));
+    }
+    function md5_FF(a, b, c, d, x, s, ac) {
+        a = md5_AddUnsigned(a, md5_AddUnsigned(md5_AddUnsigned(md5_F(b, c, d), x), ac));
+        return md5_AddUnsigned(md5_RotateLeft(a, s), b);
+    };
+    function md5_GG(a, b, c, d, x, s, ac) {
+        a = md5_AddUnsigned(a, md5_AddUnsigned(md5_AddUnsigned(md5_G(b, c, d), x), ac));
+        return md5_AddUnsigned(md5_RotateLeft(a, s), b);
+    };
+    function md5_HH(a, b, c, d, x, s, ac) {
+        a = md5_AddUnsigned(a, md5_AddUnsigned(md5_AddUnsigned(md5_H(b, c, d), x), ac));
+        return md5_AddUnsigned(md5_RotateLeft(a, s), b);
+    };
+    function md5_II(a, b, c, d, x, s, ac) {
+        a = md5_AddUnsigned(a, md5_AddUnsigned(md5_AddUnsigned(md5_I(b, c, d), x), ac));
+        return md5_AddUnsigned(md5_RotateLeft(a, s), b);
+    };
+    function md5_ConvertToWordArray(string) {
+        var lWordCount;
+        var lMessageLength = string.length;
+        var lNumberOfWords_temp1 = lMessageLength + 8;
+        var lNumberOfWords_temp2 = (lNumberOfWords_temp1 - (lNumberOfWords_temp1 % 64)) / 64;
+        var lNumberOfWords = (lNumberOfWords_temp2 + 1) * 16;
+        var lWordArray = Array(lNumberOfWords - 1);
+        var lBytePosition = 0;
+        var lByteCount = 0;
+        while (lByteCount < lMessageLength) {
+            lWordCount = (lByteCount - (lByteCount % 4)) / 4;
+            lBytePosition = (lByteCount % 4) * 8;
+            lWordArray[lWordCount] = (lWordArray[lWordCount] | (string.charCodeAt(lByteCount) << lBytePosition));
+            lByteCount++;
+        }
+        lWordCount = (lByteCount - (lByteCount % 4)) / 4;
+        lBytePosition = (lByteCount % 4) * 8;
+        lWordArray[lWordCount] = lWordArray[lWordCount] | (0x80 << lBytePosition);
+        lWordArray[lNumberOfWords - 2] = lMessageLength << 3;
+        lWordArray[lNumberOfWords - 1] = lMessageLength >>> 29;
+        return lWordArray;
+    };
+    function md5_WordToHex(lValue) {
+        var WordToHexValue = "", WordToHexValue_temp = "", lByte, lCount;
+        for (lCount = 0; lCount <= 3; lCount++) {
+            lByte = (lValue >>> (lCount * 8)) & 255;
+            WordToHexValue_temp = "0" + lByte.toString(16);
+            WordToHexValue = WordToHexValue + WordToHexValue_temp.substr(WordToHexValue_temp.length - 2, 2);
+        }
+        return WordToHexValue;
+    };
+    function md5_Utf8Encode(string) {
+        string = string.replace(/\r\n/g, "\n");
+        var utftext = "";
+        for (var n = 0; n < string.length; n++) {
+            var c = string.charCodeAt(n);
+            if (c < 128) {
+                utftext += String.fromCharCode(c);
+            } else if ((c > 127) && (c < 2048)) {
+                utftext += String.fromCharCode((c >> 6) | 192);
+                utftext += String.fromCharCode((c & 63) | 128);
+            } else {
+                utftext += String.fromCharCode((c >> 12) | 224);
+                utftext += String.fromCharCode(((c >> 6) & 63) | 128);
+                utftext += String.fromCharCode((c & 63) | 128);
+            }
+        }
+        return utftext;
+    };
+    var x = Array();
+    var k, AA, BB, CC, DD, a, b, c, d;
+    var S11 = 7, S12 = 12, S13 = 17, S14 = 22;
+    var S21 = 5, S22 = 9, S23 = 14, S24 = 20;
+    var S31 = 4, S32 = 11, S33 = 16, S34 = 23;
+    var S41 = 6, S42 = 10, S43 = 15, S44 = 21;
+    string = md5_Utf8Encode(string);
+    x = md5_ConvertToWordArray(string);
+    a = 0x67452301; b = 0xEFCDAB89; c = 0x98BADCFE; d = 0x10325476;
+    for (k = 0; k < x.length; k += 16) {
+        AA = a; BB = b; CC = c; DD = d;
+        a = md5_FF(a, b, c, d, x[k + 0], S11, 0xD76AA478);
+        d = md5_FF(d, a, b, c, x[k + 1], S12, 0xE8C7B756);
+        c = md5_FF(c, d, a, b, x[k + 2], S13, 0x242070DB);
+        b = md5_FF(b, c, d, a, x[k + 3], S14, 0xC1BDCEEE);
+        a = md5_FF(a, b, c, d, x[k + 4], S11, 0xF57C0FAF);
+        d = md5_FF(d, a, b, c, x[k + 5], S12, 0x4787C62A);
+        c = md5_FF(c, d, a, b, x[k + 6], S13, 0xA8304613);
+        b = md5_FF(b, c, d, a, x[k + 7], S14, 0xFD469501);
+        a = md5_FF(a, b, c, d, x[k + 8], S11, 0x698098D8);
+        d = md5_FF(d, a, b, c, x[k + 9], S12, 0x8B44F7AF);
+        c = md5_FF(c, d, a, b, x[k + 10], S13, 0xFFFF5BB1);
+        b = md5_FF(b, c, d, a, x[k + 11], S14, 0x895CD7BE);
+        a = md5_FF(a, b, c, d, x[k + 12], S11, 0x6B901122);
+        d = md5_FF(d, a, b, c, x[k + 13], S12, 0xFD987193);
+        c = md5_FF(c, d, a, b, x[k + 14], S13, 0xA679438E);
+        b = md5_FF(b, c, d, a, x[k + 15], S14, 0x49B40821);
+        a = md5_GG(a, b, c, d, x[k + 1], S21, 0xF61E2562);
+        d = md5_GG(d, a, b, c, x[k + 6], S22, 0xC040B340);
+        c = md5_GG(c, d, a, b, x[k + 11], S23, 0x265E5A51);
+        b = md5_GG(b, c, d, a, x[k + 0], S24, 0xE9B6C7AA);
+        a = md5_GG(a, b, c, d, x[k + 5], S21, 0xD62F105D);
+        d = md5_GG(d, a, b, c, x[k + 10], S22, 0x2441453);
+        c = md5_GG(c, d, a, b, x[k + 15], S23, 0xD8A1E681);
+        b = md5_GG(b, c, d, a, x[k + 4], S24, 0xE7D3FBC8);
+        a = md5_GG(a, b, c, d, x[k + 9], S21, 0x21E1CDE6);
+        d = md5_GG(d, a, b, c, x[k + 14], S22, 0xC33707D6);
+        c = md5_GG(c, d, a, b, x[k + 3], S23, 0xF4D50D87);
+        b = md5_GG(b, c, d, a, x[k + 8], S24, 0x455A14ED);
+        a = md5_GG(a, b, c, d, x[k + 13], S21, 0xA9E3E905);
+        d = md5_GG(d, a, b, c, x[k + 2], S22, 0xFCEFA3F8);
+        c = md5_GG(c, d, a, b, x[k + 7], S23, 0x676F02D9);
+        b = md5_GG(b, c, d, a, x[k + 12], S24, 0x8D2A4C8A);
+        a = md5_HH(a, b, c, d, x[k + 5], S31, 0xFFFA3942);
+        d = md5_HH(d, a, b, c, x[k + 8], S32, 0x8771F681);
+        c = md5_HH(c, d, a, b, x[k + 11], S33, 0x6D9D6122);
+        b = md5_HH(b, c, d, a, x[k + 14], S34, 0xFDE5380C);
+        a = md5_HH(a, b, c, d, x[k + 1], S31, 0xA4BEEA44);
+        d = md5_HH(d, a, b, c, x[k + 4], S32, 0x4BDECFA9);
+        c = md5_HH(c, d, a, b, x[k + 7], S33, 0xF6BB4B60);
+        b = md5_HH(b, c, d, a, x[k + 10], S34, 0xBEBFBC70);
+        a = md5_HH(a, b, c, d, x[k + 13], S31, 0x289B7EC6);
+        d = md5_HH(d, a, b, c, x[k + 0], S32, 0xEAA127FA);
+        c = md5_HH(c, d, a, b, x[k + 3], S33, 0xD4EF3085);
+        b = md5_HH(b, c, d, a, x[k + 6], S34, 0x4881D05);
+        a = md5_HH(a, b, c, d, x[k + 9], S31, 0xD9D4D039);
+        d = md5_HH(d, a, b, c, x[k + 12], S32, 0xE6DB99E5);
+        c = md5_HH(c, d, a, b, x[k + 15], S33, 0x1FA27CF8);
+        b = md5_HH(b, c, d, a, x[k + 2], S34, 0xC4AC5665);
+        a = md5_II(a, b, c, d, x[k + 0], S41, 0xF4292244);
+        d = md5_II(d, a, b, c, x[k + 7], S42, 0x432AFF97);
+        c = md5_II(c, d, a, b, x[k + 14], S43, 0xAB9423A7);
+        b = md5_II(b, c, d, a, x[k + 5], S44, 0xFC93A039);
+        a = md5_II(a, b, c, d, x[k + 12], S41, 0x655B59C3);
+        d = md5_II(d, a, b, c, x[k + 3], S42, 0x8F0CCC92);
+        c = md5_II(c, d, a, b, x[k + 10], S43, 0xFFEFF47D);
+        b = md5_II(b, c, d, a, x[k + 1], S44, 0x85845DD1);
+        a = md5_II(a, b, c, d, x[k + 8], S41, 0x6FA87E4F);
+        d = md5_II(d, a, b, c, x[k + 15], S42, 0xFE2CE6E0);
+        c = md5_II(c, d, a, b, x[k + 6], S43, 0xA3014314);
+        b = md5_II(b, c, d, a, x[k + 13], S44, 0x4E0811A1);
+        a = md5_II(a, b, c, d, x[k + 4], S41, 0xF7537E82);
+        d = md5_II(d, a, b, c, x[k + 11], S42, 0xBD3AF235);
+        c = md5_II(c, d, a, b, x[k + 2], S43, 0x2AD7D2BB);
+        b = md5_II(b, c, d, a, x[k + 9], S44, 0xEB86D391);
+        a = md5_AddUnsigned(a, AA);
+        b = md5_AddUnsigned(b, BB);
+        c = md5_AddUnsigned(c, CC);
+        d = md5_AddUnsigned(d, DD);
+    }
+    if(bit==32){
+        return (md5_WordToHex(a) + md5_WordToHex(b) + md5_WordToHex(c) + md5_WordToHex(d)).toLowerCase();
+    }
+    return (md5_WordToHex(b) + md5_WordToHex(c)).toLowerCase();
+}
+	</script>
+</html>
+

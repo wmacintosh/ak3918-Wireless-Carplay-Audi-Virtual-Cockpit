@@ -1,0 +1,13 @@
+[7m>>> uclibc 1.0.56 Building[27m
+/usr/bin/make  -C /workspace/buildroot-work/buildroot/output/build/uclibc-1.0.56 ARCH="arm" CROSS_COMPILE="/workspace/buildroot-work/buildroot/output/host/bin/arm-buildroot-linux-uclibcgnueabi-" UCLIBC_EXTRA_CFLAGS=" -g0 -fno-lto" HOSTCC="/usr/bin/gcc" headers
+make[1]: Entering directory '/workspace/buildroot-work/buildroot/output/build/uclibc-1.0.56'
+make[1]: 'headers' is up to date.
+make[1]: Leaving directory '/workspace/buildroot-work/buildroot/output/build/uclibc-1.0.56'
+/usr/bin/make  -C /workspace/buildroot-work/buildroot/output/build/uclibc-1.0.56 ARCH="arm" CROSS_COMPILE="/workspace/buildroot-work/buildroot/output/host/bin/arm-buildroot-linux-uclibcgnueabi-" UCLIBC_EXTRA_CFLAGS=" -g0 -fno-lto" HOSTCC="/usr/bin/gcc"
+make[1]: Entering directory '/workspace/buildroot-work/buildroot/output/build/uclibc-1.0.56'
+  AS ldso/ldso/arm/resolve.oS
+Assembler messages:
+Fatal error: can't create ldso/ldso/arm/resolve.oS: No such file or directory
+make[1]: *** [Makerules:377: ldso/ldso/arm/resolve.oS] Error 1
+make[1]: Leaving directory '/workspace/buildroot-work/buildroot/output/build/uclibc-1.0.56'
+make: *** [package/pkg-generic.mk:273: /workspace/buildroot-work/buildroot/output/build/uclibc-1.0.56/.stamp_built] Error 2

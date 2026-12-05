@@ -1,0 +1,617 @@
+[Suding-00:00:02:521] Try to open port: /dev/rf_serial.
+
+rmmod: can't unload module 'cdc_ncm': No such file or directory
+rmmod: can't unload module 'usbnet': No such file or directory
+Start fake cp!
+#modify bt name: dongle-1234 type:0
+link type:0
+init:73
+PLATFORM_AK3918 usb switch host!
+/bin/sh: can't create /sys/kernel/config/usb_gadget/anyka/UDC: nonexistent directory
+rmmod: can't unload module 'ak_udc': No such file or directory
+get input 7d13420115311234567890123456 
+ash: write error: No such device
+init:287 btmac_str:d2:8c:71:89:5e:58
+persist.sys.cp.iap_carplay_session is 1
+[Suding-00:00:02:753] iap2 init finished
+[Suding-00:00:02:753] iap2_wifi_init:609 
+
+[Suding-00:00:02:753] iap2_wifi_init:623 
+
+[Suding-00:00:02:759] HAVE_MEDIABUTTON enable
+addBtNotifyListener:932  mNotifyCb:0x1908718
+addBtNotifyListener:412  mNotifyCb:0x1908718
+[Suding-00:00:02:760] carplay_reverse_server_init:937
+
+[Suding-00:00:02:867] carplay_reverse_server_init:950
+
+[Suding-00:00:02:868] carplay_reverse_server_init:956
+
+[Suding-00:00:02:868] carplay_reverse_server_init:964
+
+[Suding-00:00:02:869] carplay_reverse_server_init:969
+
+SessionNotifyStatus:937 status:11
+usb switch dev!
+PLATFORM_AK3918 usb switch dev!
+[Suding-00:00:02:911] carplay_reverse_server_init:990
+
+init:347
+[Suding-00:00:02:912] send_command AT#QI
+
+[Suding-00:00:02:912] [s_client_id=6]
+
+[Suding-00:00:02:912] send_command AT#QN
+
+[Suding-00:00:02:912] [s_client_id=6]
+
+[Suding-00:00:04:761] send_command AT#QI
+
+[Suding-00:00:04:762] [s_client_id=6]
+
+[Suding-00:00:06:770] send_command AT#QI
+
+[Suding-00:00:06:770] [s_client_id=6]
+
+[Suding-00:00:08:771] send_command AT#QI
+
+[Suding-00:00:08:771] [s_client_id=6]
+
+[Suding-00:00:10:564] switch host mode...
+
+SessionNotifyStatus:937 status:10
+usb switch host!
+PLATFORM_AK3918 usb switch host!
+[Suding-00:00:10:599] ##usb_dev_monitor:1159 start_timer watch_switch_timer 7s 
+
+[Suding-00:00:10:709] usb event vid:1d6b, pid:0002 bDeviceClass:09 bDeviceSubClass:00
+
+[Suding-00:00:10:709] found a usb hub dev
+
+[Suding-00:00:10:791] send_command AT#QI
+
+[Suding-00:00:10:791] [s_client_id=6]
+
+[Suding-00:00:10:874] usb event vid:0424, pid:2514 bDeviceClass:09 bDeviceSubClass:00
+
+[Suding-00:00:10:874] found a usb hub dev
+
+[Suding-00:00:11:163] usb event vid:1a96, pid:2018 bDeviceClass:00 bDeviceSubClass:00
+
+[Suding-00:00:11:163] usb attach
+
+[Suding-00:00:11:265] start usb iap stream
+
+SessionNotifyStatus:937 status:99
+[Suding-00:00:11:265] usb_init start
+
+[Suding-00:00:11:266] usb_in epnum:129
+
+[Suding-00:00:11:266] usb_out epnum:2
+
+[Suding-00:00:11:266] usb iap found
+[Suding-00:00:11:266] usb driver detached successfully.
+
+[Suding-00:00:11:266] Open usb interface successfully.
+
+[Suding-00:00:11:266] usb_init ret= 0
+
+[Suding-00:00:12:632] stop detect pack timer
+[Suding-00:00:12:635] iAP2LinkDeviceActionSendSYNACK:631 SRC SYN negotiated parameters:
+[Suding-00:00:12:635] iAP2LinkDeviceActionSendSYNACK:633     version (1, 1)
+[Suding-00:00:12:635] iAP2LinkDeviceActionSendSYNACK:635     maxOutstandingPackets (127, 5)
+[Suding-00:00:12:635] iAP2LinkDeviceActionSendSYNACK:637     maxRetransmissions (30, 30)
+[Suding-00:00:12:635] iAP2LinkDeviceActionSendSYNACK:639     maxCumAck (1, 3)
+[Suding-00:00:12:635] iAP2LinkDeviceActionSendSYNACK:641     maxPacketSize (65535, 65535)
+[Suding-00:00:12:635] iAP2LinkDeviceActionSendSYNACK:643     retransmitTimeout (2000, 2000)
+[Suding-00:00:12:635] iAP2LinkDeviceActionSendSYNACK:645     cumAckTimeout (1000, 22)
+[Suding-00:00:12:636] iAP2LinkDeviceActionSendSYNACK:647     peerMaxOutstandingPackets (127, 182)
+[Suding-00:00:12:636] iAP2LinkDeviceActionSendSYNACK:649     peerMaxPacketSize (65535, 40155)
+[Suding-00:00:12:636] iAP2LinkDeviceActionSendSYNACK:651     numSessionInfo (3h, 3h)
+[Suding-00:00:12:636] iAP2LinkDeviceActionSendSYNACK:744 SYN negotiated parameters:
+[Suding-00:00:12:636] iAP2LinkDeviceActionSendSYNACK:746     version (1, 1)
+[Suding-00:00:12:636] iAP2LinkDeviceActionSendSYNACK:748     maxOutstandingPackets (127, 5)
+[Suding-00:00:12:636] iAP2LinkDeviceActionSendSYNACK:750     maxRetransmissions (30, 30)
+[Suding-00:00:12:636] iAP2LinkDeviceActionSendSYNACK:752     maxCumAck (3, 3)
+[Suding-00:00:12:637] iAP2LinkDeviceActionSendSYNACK:754     maxPacketSize (65535, 65535)
+[Suding-00:00:12:637] iAP2LinkDeviceActionSendSYNACK:756     retransmitTimeout (2000, 2000)
+[Suding-00:00:12:637] iAP2LinkDeviceActionSendSYNACK:758     cumAckTimeout (22, 22)
+[Suding-00:00:12:637] iAP2LinkDeviceActionSendSYNACK:760     peerMaxOutstandingPackets (5, 182)
+[Suding-00:00:12:637] iAP2LinkDeviceActionSendSYNACK:762     peerMaxPacketSize (65535, 40155)
+[Suding-00:00:12:637] iAP2LinkDeviceActionSendSYNACK:764     numSessionInfo (3h, 3h)
+[Suding-00:00:12:637] iAP2LinkDeviceActionSendSYNACK:777     session 0 [id=1 type=0 ver=2], [id=1 type=0 ver=2]
+[Suding-00:00:12:637] iAP2LinkDeviceActionSendSYNACK:777     session 1 [id=2 type=1 ver=1], [id=2 type=1 ver=1]
+[Suding-00:00:12:638] iAP2LinkDeviceActionSendSYNACK:777     session 2 [id=3 type=2 ver=1], [id=3 type=2 ver=1]
+[Suding-00:00:12:651] bConnected=1 session=1 iap ver:2
+
+[Suding-00:00:12:651] create watch ver timer
+
+[Suding-00:00:12:651] start_timer insmod_ncm_timer
+
+[Suding-00:00:12:651] send_start_identification
+
+[Suding-00:00:12:652] start watch ver timer
+
+[Suding-00:00:12:652] usb monitor recv quit msg
+[Suding-00:00:12:652] close netlink sock!
+[Suding-00:00:12:655] iap model:MIB2
+[Suding-00:00:12:656] iap manufacturer:HARMAN
+[Suding-00:00:12:656] Accessory supported msg: 
+[Suding-00:00:12:656] Device supported msg: 
+[Suding-00:00:12:656] updateBonjourCarPlay:252 ref
+
+[Suding-00:00:12:657] updateBonjourCarPlay:93 ref
+
+[Suding-00:00:12:711] insmod_ncm_timer_expired start
+[Suding-00:00:12:711] insmod /usr/lib/usbnet.ko
+[Suding-00:00:12:729] insmod /usr/lib/cdc_ncm.ko
+[Suding-00:00:12:795] ###/proc/sys/net/ipv6/conf/usb0/accept_dad is exist
+[Suding-00:00:12:803] ifconfig usb0 up
+[Suding-00:00:12:804] send_command AT#QI
+
+[Suding-00:00:12:805] [s_client_id=6]
+
+[Suding-00:00:12:815] insmod_ncm_timer_expired end
+[Suding-00:00:12:859] ###/proc/sys/net/ipv6/conf/usb0/accept_dad is exist
+[Suding-00:00:12:876] ifconfig usb0 up start
+[Suding-00:00:13:010] mfi cert usleep(10*1000) start
+[Suding-00:00:13:022] send_device_info_update:SmartBox_418E
+[Suding-00:00:13:022] 0xAA03 finished, version:2
+[Suding-00:00:13:023] mfi cert usleep(10*1000) end
+[Suding-00:00:13:025] send power update
+[Suding-00:00:13:046] save iap id:5000
+[Suding-00:00:13:046] parse_acc_msg_start_now_playing_updates:802 len=144
+[Suding-00:00:13:046] acc support Media title
+[Suding-00:00:13:047] acc support Song total time
+[Suding-00:00:13:047] acc support Album title
+[Suding-00:00:13:047] acc support Artist
+[Suding-00:00:13:047] send now playing update data_len:214
+[Suding-00:00:13:048] save iap id:4157
+[Suding-00:00:13:048] send start communication update
+[Suding-00:00:13:050] save iap id:4154
+[Suding-00:00:13:051] save iap id:4170
+[Suding-00:00:13:052] send power update
+[Suding-00:00:13:052] MaxCurrentDrawnFromAc
+[Suding-00:00:13:052] send power update
+[Suding-00:00:13:052] DevBatteryWillChargeIfPowerIsPreset
+[Suding-00:00:13:052] send power update
+[Suding-00:00:13:052] BatteryChargingState
+[Suding-00:00:13:052] send power update
+[Suding-00:00:13:052] BatteryChargeLevel
+[Suding-00:00:13:155] mfi cert fine
+[Suding-00:00:13:596] save iap id:5200
+[Suding-00:00:13:882] ifconfig usb0 up usleep(1000000) end
+[Suding-00:00:13:882] scan ipv6 is ready
+[Suding-00:00:13:883] usb0 IP Address fe80::38e6:22ff:fe44:6689
+
+[Suding-00:00:13:883] usb0 ipv6 is ready
+[Suding-00:00:13:883] net usb0 is up
+
+SessionNotifyStatus:937 status:5
+reverse setup start...
+##Exec at setup /etc/sta_disconnect.sh to disconnect wifi sta start
+Exec at setup /etc/sta_disconnect.sh to disconnect wifi sta end
+exec sta disconnect use 18 ms
+connect_sta: 96:08:5f:c3:de:eb
+OK
+[Suding-00:00:13:954] features:0x44440B80,0x1
+
+[Suding-00:00:13:955] Client connect:0 need pair:0
+
+[Suding-00:00:13:957] service:_airplay._tcp. hostName:(null) port:0 if-idx:0
+
+[Suding-00:00:13:960] ##CarPlayControl get addr mmx.local.%4 on port 5000
+
+[Suding-00:00:13:960] CarPlayControlClientSimEventCallback:mmx.local.%4
+[Suding-00:00:13:960] ifname = usb0 2
+
+[Suding-00:00:13:961] srcvers :210.81 
+[Suding-00:00:13:962] model :AUDI 4930 
+[Suding-00:00:13:962] iap_manufacturer:HARMAN
+[Suding-00:00:13:963] force_pair:
+[Suding-00:00:13:963] wait_connect:
+[Suding-00:00:13:964] usb_oem_name:AUDI AG
+[Suding-00:00:13:964] usb_oem_product:iAP2 NCM Accessory
+[Suding-00:00:13:964] connect_timeout:5
+[Suding-00:00:13:964] flag_pair_connect:0
+[Suding-00:00:13:965] start connect 1
+[Suding-00:00:13:965] hostname:mmx.local.%4 style:1 connect:0 port:5000
+
+[Suding-00:00:13:965] Old plugin
+[Suding-00:00:13:965] setup http timeout:7
+[Suding-00:00:13:965] auth setup ref:1
+
+[Suding-00:00:13:965] REVERSE_WAIT_REQUEST_CONNECT:5
+[Suding-00:00:13:970] send auth setup msg
+[Suding-00:00:14:402] authStup msg completion
+[Suding-00:00:14:402] remote ipv6 addr = fe80::22ff:fe44:6688
+[Suding-00:00:14:402] local ipv6 addr = fe80::38e6:22ff:fe44:6689
+SessionNotifyStatus:937 status:0
+[Suding-00:00:14:407] IAP2_MANUFACTURER:HARMAN
+[Suding-00:00:14:407] add AltScreen
+[Suding-00:00:14:407] timing client stopping
+
+[Suding-00:00:14:408] timing client stopped!
+
+[Suding-00:00:14:408] server sock init.timingPort:49151
+
+[Suding-00:00:14:408] send setup msg
+[Suding-00:00:14:426] Setup completion
+SessionNotifyStatus:937 status:1
+send AT#CC now.
+[Suding-00:00:14:427] send_command AT#CC
+
+[Suding-00:00:14:427] [s_client_id=6]
+
+[Suding-00:00:14:427] Recv event port:5001 timing port:6020 from HeadUnit
+
+[Suding-00:00:14:427] gEnableFeatures:0x19174e8 count:2
+[Suding-00:00:14:428] found obj
+[Suding-00:00:14:428] found obj
+[Suding-00:00:14:443] send info cmd 22
+[Suding-00:00:14:489] http info msg len: 22143
+[Suding-00:00:14:494] srcver num:210
+[Suding-00:00:14:495] mainAudio_NULLinputFormat: 0x00000040
+[Suding-00:00:14:495] mainAudio_NULLoutputFormat: 0x100000008040
+[Suding-00:00:14:495] AltAudio_NULLinputFormat: 0x00000040
+[Suding-00:00:14:495] AltAudio_NULLoutputFormat: 0x00004000
+[Suding-00:00:14:496] AltAudio_mediainputFormat: 0x00000000
+[Suding-00:00:14:496] AltAudio_mediaoutputFormat: 0x00400000
+[Suding-00:00:14:497] music bits:0 channels:-1259497924 rate:44100
+[Suding-00:00:14:497] no audio type, and found main format
+[Suding-00:00:14:497] call bits:16 channels:1 rate:24000
+[Suding-00:00:14:497] no audio type, and found main format
+[Suding-00:00:14:497] siri bits:16 channels:1 rate:24000
+[Suding-00:00:14:497] no audio type, and found alt format
+[Suding-00:00:14:497] alt bits:16 channels:1 rate:48000
+[Suding-00:00:14:497] no audio type, and found main format
+[Suding-00:00:14:498] alert bits:16 channels:2 rate:48000
+[Suding-00:00:14:502] Media: channel:2 rate:44100 bits:16
+[Suding-00:00:14:502] Phone: channel:1 rate:24000 bits:16
+[Suding-00:00:14:503] Siri : channel:1 rate:24000 bits:16
+[Suding-00:00:14:503] Alt  : channel:1 rate:48000 bits:16
+[Suding-00:00:14:503] Alert: channel:2 rate:48000 bits:16
+[Suding-00:00:14:503] Hope Alert tele:OPUS/48000/1
+[Suding-00:00:14:504] Hope iphone tele:OPUS/24000/1
+[Suding-00:00:14:504] Hope iphone siri:OPUS/24000/1
+[Suding-00:00:14:504] Hope iphone alt:OPUS/48000/1
+[Suding-00:00:14:504] Hope iphone media:AAC-LC/44100/2
+[Suding-00:00:14:504] btmac[0]:74:6F:F7:62:F4:C8
+[Suding-00:00:14:504] video stream count:2
+[Suding-00:00:14:505] video type:0 err:-6727
+[Suding-00:00:14:505] hidType : 1
+[Suding-00:00:14:505] hidType : 7
+[Suding-00:00:14:505] hidType : 8
+[Suding-00:00:14:505] hidType : 5
+[Suding-00:00:14:505] src audio initMode:
+[Suding-00:00:14:505] src audio type:1,priority:100,take:100,bro:100
+[Suding-00:00:14:512] Carplay HU Info:
+[Suding-00:00:14:512] screen initMode:
+[Suding-00:00:14:512] type:1,priority:100,take:100,bro:100
+[Suding-00:00:14:512] audio initMode:
+[Suding-00:00:14:512] type:1,priority:100,take:100,bro:100
+[Suding-00:00:14:512] app state initMode:
+[Suding-00:00:14:512] phoneCall:n/a speech:none turnbyturn:n/a
+[Suding-00:00:14:512] deviceID:               74:6F:F7:62:F4:C8
+[Suding-00:00:14:512] name:                   CarPlay
+[Suding-00:00:14:512] oemIconLabel:           Audi MMI
+[Suding-00:00:14:512] pi:                     
+[Suding-00:00:14:513] srcVersion:             210.81
+[Suding-00:00:14:513] macAddr:                02:00:22:44:66:88
+[Suding-00:00:14:513] manufacturer:           HARMAN
+[Suding-00:00:14:513] model:                  AUDI 4930
+[Suding-00:00:14:513] features:               0x144440b80
+[Suding-00:00:14:513] statusFlags:            0x4
+[Suding-00:00:14:513] videoWidth:             1024
+[Suding-00:00:14:513] videoHeight:            480
+[Suding-00:00:14:513] fps:                    30
+[Suding-00:00:14:513] nightMode:              1
+[Suding-00:00:14:513] iconVisible:            1
+[Suding-00:00:14:513] rightHand:              0
+CarplayReverseSessionNotifyCarplayInfo:869
+Get HU screen w:1024 h:480
+start lvgl app
+[Suding-00:00:14:529] send record msg
+[Suding-00:00:14:529] event client stopped
+
+[Suding-00:00:14:529] Event http client init
+[Suding-00:00:14:529] http timing client, port:49151
+
+[Suding-00:00:14:532] timing msg rcv run
+[Suding-00:00:14:532] event http recv run...
+[Suding-00:00:14:544] record http msg completion bodyLen:0
+[Suding-00:00:14:544] Screen initMode:
+[Suding-00:00:14:544] type:1,priority:100,take:100,bro:100
+SessionNotifyStatus:937 status:2
+[Suding-00:00:14:545] Modeschanged: screen accessory, permScreen accessory,  mainAudio accessory, permMainAudio accessory, speech n/a (none), phone n/a, turns n/a under fake
+[Suding-00:00:14:550] Modeschanged: screen accessory, permScreen accessory,  mainAudio accessory, permMainAudio accessory, speech n/a (none), phone n/a, turns n/a under fake
+[Suding-00:00:14:572] send disableBT msg 
+CarplayReverseSessionModeChanges:1213
+startWlCarplay:779
+startWlCarplay:783
+showNativeUI:1394
+ui_video_start:1292
+[Suding-00:00:14:573] Modeschanged: screen controller, permScreen controller,  mainAudio accessory, permMainAudio accessory, speech n/a (none), phone n/a, turns n/a under fake
+[Suding-00:00:14:590] video stream starting...
+[Suding-00:00:14:591] mainScreen uuid:e5f7a68d-7b0f-4305-984b-974f677a150b
+[Suding-00:00:14:591] mainScreen streamID:7da1b46f7abd421e
+[Suding-00:00:14:591] AirplayClientSendCmdSetupScreen:802
+
+[Suding-00:00:14:591] send screen setup msg!
+[Suding-00:00:14:608] HU video data port:6030 type:110 err:0
+
+[Suding-00:00:14:609] send screen setup msg finished!
+[Suding-00:00:14:610] screen stream sock init
+[Suding-00:00:14:611] video stream started
+start_waiting_ui:1310
+start_waiting_ui:1312
+ScreenRecord::ScreenRecord at line:919 w:1024 h:480 fps:30
+ui_video_start:1296
+showNativeUI:1397
+wlCarplayVideoStartProc:1408
+[Suding-00:00:14:612] send_command AT#QI
+
+[Suding-00:00:14:612] [s_client_id=6]
+
+save  count:1 mFps=30 special_count:0
+get sys.suding.lvgl.show_end val:0 timeout_count=1
+
+[Suding-00:00:14:809] send_command AT#QI
+
+[Suding-00:00:14:809] [s_client_id=6]
+
+##ScreenRecordPrivate::run_encode_parttime at line:431
+##ScreenRecordPrivate::run_encode_parttime at line:445
+CaptureH264Screen:152 1024 480 1024 480
+              total        used        free      shared  buff/cache   available
+Mem:          59524       18416       34032        1584        7076       34164
+Swap:             0           0           0
+run_encode_parttime:615 
+[Suding-00:00:15:837] save iap id:5200
+killall: lvgl_app: no process killed
+[Suding-00:00:15:992] send spspps len = 35
+
+[Suding-00:00:15:992] screen header:0.000000 0.000000 0.000000 0.000000 1024.000000 480.000000
+run_encode_parttime:744 discard spspps special_count=0
+run_encode_parttime:744 discard spspps special_count=0
+run_encode_parttime:744 discard spspps special_count=0
+Pause video stream
+[Suding-00:00:16:819] send_command AT#QI
+
+[Suding-00:00:16:819] [s_client_id=6]
+
+suding main start reverse carplay---> pid=477 ppid=1
+Compact Format: 20261008
+sd carplay version : 20261008165915
+SOC_TYPE_V85x start
+BtServicePrivate:398
+BtSdAdapterInit:196
+BtSdAdapterInit:204
+bt_adapter_proc_thread:188
+bt_adapter_proc:98
+bt_adapter_proc:105
+bt_adapter_proc:115
+bt_adapter_proc:124
+BtServicePrivate:404
+BtService:868
+SOC_TYPE_V85x start 0
+SOC_TYPE_V85x
+proc_open_bt_port:129
+proc_open_bt_port:141
+proc_open_bt_port:144
+proc_open_bt_port:145
+proc_open_bt_port:150
+get_reboot: 9
+get sys.cpu.serialnum start
+serial get serial info :7d1342011531 len=12
+get serial num:7d1342011531 len=12
+get serial num1:7d13420115311234567890123456 len=28
+0x7d,0x13,0x42,0x01,0x15,0x31,
+addr:0xd2,0x8c,0x71,0x89,0x5e,0x58,
+get bt real addr:d2:8c:71:89:5e:58
+get sys.cpu.serialnum end
+run /etc/start_apple_dev.sh  start
+run /etc/start_apple_dev.sh  /etc/start_apple_dev.sh 7d13420115311234567890123456  end
+mFlagShowUI:1
+896 random=10893
+insmod /usr/modules/ak_udc.ko
+run:814
+read bt fd:6 thread start
+##sd bt event:IA
+#bt disconnect now.
+check successful!!!!!
+board auth count:0
+##sd bt event:IS
+##sd bt event:NASmartBox_418E
+get bt name :SmartBox_418E
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+usb_detect_proc:797 usb_dev_count:1
+5000 5002 ae00 ae02 ae03 4154 4156 4157 4159 fffb 4c00 4c02 4c03 4c05 415b 415c 415d 415f 4160 4170 5200 5203 a101 ea03 
+4e09 4e0a 4e0c 5001 ae01 4155 4158 fffa fffc 4c01 4c04 4171 5201 5202 5204 a100 a102 ea00 ea01 
+0000: 40 40 00 06 1D 02                                 @@....          
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+##mfi open i2c_bus:00, addr:20
+cer-start
+cer=608
+cer-stop total=608
+invalid msg id:a100 at func:create_iap2_raw_data_by_id
+cer-start
+cer=608
+set group
+parse_start_communication_updates:1352 len=20
+invalid msg id:4170 at func:parse_iap2_msg
+cer-stop total=608
+invalid msg id:5200 at func:parse_iap2_msg
+features:144440b80 srcvers:210.81 model:AUDI 4930
+CarPlayControlClient ff event received
+CarPlayControlClientEvent ff Add/Update event received
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+md5 file or h264 file is not exist
+md5 check failed so reset h264 files
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+bits_per_pixel: 16
+xres: 1024
+yres: 480
+red_length: 5
+green_length: 6
+blue_length: 5
+transp_length: 0
+red_offset: 0
+green_offset: 5
+blue_offset: 11
+transp_offset: 0
+smem_len: 4823449
+line_length: 2048
+dlopen libsdvenc.so
+h264_soft_new_video_encoder_handle:77
+param.i_csp=1
+type=7 i_payload=24
+type=8 i_payload=8
+type=6 i_payload=585
+h264_soft_new_video_encoder_handle:225
+h264_soft_new_video_encoder_handle:230
+h264_soft_encode_video_frame:392
+h264_soft_encode_video_frame:414
+RGB565_to_YUV420
+rgb to yuv encode use 36 ms
+h264 encode use 254 ms
+get_sps_pps_size start
+nal_size:20
+sps size:24
+sz:9196 nal_start:4 nal_end:24
+nal_size:4
+pps size:8
+find sps+pps size=32
+screen record spspps_size:32 sei_size:585
+00 00 00 01 27 64 00 1f ac 13 14 50 10 03 da 6e 02 02 0c 0d a0 88 46 58 00 00 00 01 28 ee 3c b0 
+spspps procScreenRecordData send=32
+00 00 00 01 27 
+frame len:9220
+create md5 for /tmp/h264//uires1024x480//ui_000.md5
+CaptureH264Screen::~CaptureH264Screen exit
+invalid msg id:5200 at func:parse_iap2_msg
+get_sps_pps_size start
+nal_size:20
+sps size:24
+sz:8612 nal_start:4 nal_end:24
+nal_size:4
+pps size:8
+find sps+pps size=32
+spspps_size:32
+0000: 01 64 00 1F FF E1 00 14 27 64 00 1F AC 13 14 50   .d......'d.....P
+0010: 10 03 DA 6E 02 02 0C 0D A0 88 46 58 01 00 04 28   ...n......FX...(
+0020: EE 3C B0                                          .<.             
+write h264 data len:8604 send_count:4
+write h264 data len:8604 send_count:3
+write h264 data len:8604 send_count:2
+write h264 data len:8604 send_count:1
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+invalid msg id:5200 at func:parse_iap2_msg[Suding-00:00:17:603] save iap id:5200
+[Suding-00:00:18:823] send_command AT#QI
+
+[Suding-00:00:18:823] [s_client_id=6]
+
+[Suding-00:00:19:605] save iap id:5200
+support wl cp, bt addr:98:E8:59:EB:B6:DF
+startWlCarplay:779
+startWlCarplay:783
+              total        used        free      shared  buff/cache   available
+Mem:          59524       11108       41008        1604        7408       41484
+Swap:             0           0           0
+[Suding-00:00:19:722] carplay_start:381 link type:7
+
+startWlCarplay:845
+[Suding-00:00:19:722] airplay event at 254
+[Suding-00:00:19:723] net wlan0 is up
+
+[Suding-00:00:19:990] iap start type=7 
+
+[Suding-00:00:19:991] send_command AT#SGFF550200EE10
+
+[Suding-00:00:19:991] [s_client_id=6]
+
+[Suding-00:00:19:996] features:0x4040280,0x61
+
+[Suding-00:00:19:996] Client connect:1 need pair:1
+
+[Suding-00:00:20:114] send_command AT#SGFF5A001780370000D90120100007D007D01E06010002FA
+
+[Suding-00:00:20:114] [s_client_id=6]
+
+[Suding-00:00:20:149] send_command AT#SGFF5A000940373D00EA
+
+[Suding-00:00:20:149] [s_client_id=6]
+
+[Suding-00:00:20:201] iap no wifi
+[Suding-00:00:20:201] send_message_identification_data:382 device_name:SmartBox_418E
+[Suding-00:00:20:201] gflag_send_serial_num=1
+
+[Suding-00:00:20:202] bt addr 40:FE:FC:44:41:8E
+
+[Suding-00:00:20:202] bt addr 40:fe:fc:44:41:8e
+
+[Suding-00:00:20:204] send_command AT#SGFF5A013440383E01BB4040012A1D0100120000536D617274426F785F3431384500000A00014C696E757800000B0002737564696E67000014000332323330306130616333393837636600000C00047377312E312E3000000C00056877312E312E300000100006AA0641544157415641594301000A000741584155430000050008000006000900000007000C656E000007000D656E00001E001100060000000000060001310000040002000A000340FEFC44418E00270012000600000001001800014D65646961506C61796261636B52656D6F74650000050002010033001400060000000200120001437573746F6D436172506C617900000500020000120006536D617274426F785F34313845000026001800060000000300140001576972656C657373436172706C617900000400020004000423
+
+[Suding-00:00:20:204] [s_client_id=6]
+
+[Suding-00:00:20:449] iap 1d02 transfer type:1
+
+[Suding-00:00:20:449] iap 0xaa00 gflag_send_serial_num=1
+
+[Suding-00:00:20:505] Read mfi serial number ok
+[Suding-00:00:20:506] send_command AT#SGFF5A003340394001BA40400029AA060023000032354137344142414339323238303737463734363335323330394233323335CB
+
+[Suding-00:00:20:506] [s_client_id=6]
+
+[Suding-00:00:20:536] iap 0xaa00 gflag_send_serial_num=0
+
+[Suding-00:00:20:539] send_command AT#SGFF5A0274403A4101754040026AAA01026400003082025C06092A864886F70D010702A082024D308202490201013100300B06092A864886F70D010701A082022F3082022B308201D1A003020102021025A74ABAC9228077F746352309B32359300A06082A8648CE3D040302308189310B300906035504061302555331133011060355040A130A4170706C6520496E632E31263024060355040B131D4170706C652043657274696669636174696F6E20417574686F72697479313D303B060355040313344170706C65204163636573736F726965732043657274696669636174696F6E20417574686F72697479202D203030303030303032301E170D3138313132343037333135395A170D3439313233313233353935395A306D310B300906035504061302555331133011060355040A130A4170706C6520496E632E311A3018060355040B13114170706C65204163636573736F72696573312D302B060355040314244950415F32354137344142414339323238303737463734363335323330394233323335393059301306072A8648CE3D020106082A8648CE3D03010703420004EF07A0C75EDEA7FF81EEB791BC24E119F7C1C32E997068895412993144DA5A1F6F4D3B07CA444C21FC5808FBF0AD1272E0932FA61414B1232D237F002B33C2A2A3363034303206092A864886F7636406240101FF0422042000000000000000
+
+[Suding-00:00:20:539] [s_client_id=6]
+
+[Suding-00:00:20:539] send_command AT#SG00000000000000000000000000000000000000000000000108300A06082A8648CE3D0403020348003045022100AE9C90084CCFEBC1CAB2B56C7892C30969F5B3A2951452B528EE03282D577B2802203ED461B93D53F5E46A67E08F57D7777E9C3B00E931F9F16FA1D0D2756637B2F7A1003100A2
+
+[Suding-00:00:20:540] [s_client_id=6]
+
+[Suding-00:00:20:995] send_command AT#SGFF5A0054403B4201954040004AAA030044000005704273C23565220502189922ADBC16230360F4A470E829284AB9CF848F1469D4E8A87D6C56E5AD434EB3EA7A244CFE0F56D033214DBC212DC890831DE1FE34E5
+
+[Suding-00:00:20:995] [s_client_id=6]
+
+[Suding-00:00:21:098] iap 0xaa05
+
+[Suding-00:00:21:098] bt iap send 0x4154 thread_bt_iap_through_proc --> 318
+
+[Suding-00:00:21:099] send_command AT#SGFF5A0030403C4301B7404000264154000400000004000100040002000400030004000400040008000400090004000A80
+
+[Suding-00:00:21:099] [s_client_id=6]
+
+[Suding-00:00:21:106] bt iap send 0x4157 thread_bt_iap_through_proc --> 324
+
+[Suding-00:00:21:106] send_command AT#SGFF5A0024403D4301C24040001A41570004000000040001000400020004000400040005AE
+
+[Suding-00:00:21:107] [s_client_id=6]
+
+[Suding-00:00:21:205] bt iap bt_recv_data --> 358 id:0x4155
+
+[Suding-00:00:21:335] bt iap bt_recv_data --> 358 id:0x4158
+
+[Suding-00:00:21:611] save iap id:5200

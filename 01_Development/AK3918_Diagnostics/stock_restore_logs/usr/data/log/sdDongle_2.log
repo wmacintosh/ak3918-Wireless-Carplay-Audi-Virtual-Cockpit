@@ -1,0 +1,1691 @@
+[Suding-00:00:02:193] Try to open port: /dev/rf_serial.
+
+rmmod: can't unload module 'cdc_ncm': No such file or directory
+rmmod: can't unload module 'usbnet': No such file or directory
+Start fake cp!
+#modify bt name: dongle-1234 type:0
+link type:0
+init:73
+PLATFORM_AK3918 usb switch host!
+/bin/sh: can't create /sys/kernel/config/usb_gadget/anyka/UDC: nonexistent directory
+rmmod: can't unload module 'ak_udc': No such file or directory
+get input 7d13420115311234567890123456 
+ash: write error: No such device
+init:287 btmac_str:d2:8c:71:89:5e:58
+persist.sys.cp.iap_carplay_session is 1
+[Suding-00:00:02:423] iap2 init finished
+[Suding-00:00:02:424] iap2_wifi_init:609 
+
+[Suding-00:00:02:424] iap2_wifi_init:623 
+
+[Suding-00:00:02:432] HAVE_MEDIABUTTON enable
+addBtNotifyListener:932  mNotifyCb:0x11f7718
+addBtNotifyListener:412  mNotifyCb:0x11f7718
+[Suding-00:00:02:433] carplay_reverse_server_init:937
+
+[Suding-00:00:02:540] carplay_reverse_server_init:950
+
+[Suding-00:00:02:541] carplay_reverse_server_init:956
+
+[Suding-00:00:02:541] carplay_reverse_server_init:964
+
+[Suding-00:00:02:541] carplay_reverse_server_init:969
+
+SessionNotifyStatus:937 status:11
+usb switch dev!
+PLATFORM_AK3918 usb switch dev!
+[Suding-00:00:02:607] carplay_reverse_server_init:990
+
+init:347
+[Suding-00:00:02:607] send_command AT#QI
+
+[Suding-00:00:02:608] [s_client_id=6]
+
+[Suding-00:00:02:608] send_command AT#QN
+
+[Suding-00:00:02:608] [s_client_id=6]
+
+[Suding-00:00:04:441] send_command AT#QI
+
+[Suding-00:00:04:441] [s_client_id=6]
+
+[Suding-00:00:04:441] send_command AT#QN
+
+[Suding-00:00:04:441] [s_client_id=6]
+
+[Suding-00:00:06:444] send_command AT#QI
+
+[Suding-00:00:06:444] [s_client_id=6]
+
+[Suding-00:00:08:451] send_command AT#QI
+
+[Suding-00:00:08:451] [s_client_id=6]
+
+[Suding-00:00:10:453] send_command AT#QI
+
+[Suding-00:00:10:453] [s_client_id=6]
+
+[Suding-00:00:12:457] send_command AT#QI
+
+[Suding-00:00:12:457] [s_client_id=6]
+
+[Suding-00:00:14:462] send_command AT#QI
+
+[Suding-00:00:14:462] [s_client_id=6]
+
+[Suding-00:00:16:462] send_command AT#QI
+
+[Suding-00:00:16:462] [s_client_id=6]
+
+[Suding-00:00:18:466] send_command AT#QI
+
+[Suding-00:00:18:466] [s_client_id=6]
+
+[Suding-00:00:20:470] send_command AT#QI
+
+[Suding-00:00:20:471] [s_client_id=6]
+
+[Suding-00:00:22:473] send_command AT#QI
+
+[Suding-00:00:22:473] [s_client_id=6]
+
+[Suding-00:00:24:478] send_command AT#QI
+
+[Suding-00:00:24:478] [s_client_id=6]
+
+[Suding-00:00:26:484] send_command AT#QI
+
+[Suding-00:00:26:484] [s_client_id=6]
+
+[Suding-00:00:28:486] send_command AT#QI
+
+[Suding-00:00:28:486] [s_client_id=6]
+
+[Suding-00:00:30:492] send_command AT#QI
+
+[Suding-00:00:30:492] [s_client_id=6]
+
+[Suding-00:00:32:494] send_command AT#QI
+
+[Suding-00:00:32:495] [s_client_id=6]
+
+[Suding-00:00:34:503] send_command AT#QI
+
+[Suding-00:00:34:504] [s_client_id=6]
+
+[Suding-00:00:36:505] send_command AT#QI
+
+[Suding-00:00:36:505] [s_client_id=6]
+
+[Suding-00:00:38:507] send_command AT#QI
+
+[Suding-00:00:38:507] [s_client_id=6]
+
+[Suding-00:00:40:511] send_command AT#QI
+
+[Suding-00:00:40:511] [s_client_id=6]
+
+[Suding-00:00:42:514] send_command AT#QI
+
+[Suding-00:00:42:514] [s_client_id=6]
+
+[Suding-00:00:44:521] send_command AT#QI
+
+[Suding-00:00:44:522] [s_client_id=6]
+
+[Suding-00:00:46:525] send_command AT#QI
+
+[Suding-00:00:46:526] [s_client_id=6]
+
+[Suding-00:00:48:529] send_command AT#QI
+
+[Suding-00:00:48:529] [s_client_id=6]
+
+[Suding-00:00:50:532] send_command AT#QI
+
+[Suding-00:00:50:532] [s_client_id=6]
+
+[Suding-00:00:52:534] send_command AT#QI
+
+[Suding-00:00:52:535] [s_client_id=6]
+
+[Suding-00:00:54:540] send_command AT#QI
+
+[Suding-00:00:54:540] [s_client_id=6]
+
+[Suding-00:00:56:542] send_command AT#QI
+
+[Suding-00:00:56:542] [s_client_id=6]
+
+[Suding-00:00:58:544] send_command AT#QI
+
+[Suding-00:00:58:545] [s_client_id=6]
+
+[Suding-00:01:00:551] send_command AT#QI
+
+[Suding-00:01:00:551] [s_client_id=6]
+
+[Suding-00:01:02:555] send_command AT#QI
+
+[Suding-00:01:02:555] [s_client_id=6]
+
+[Suding-00:01:04:559] send_command AT#QI
+
+[Suding-00:01:04:559] [s_client_id=6]
+
+[Suding-00:01:06:568] send_command AT#QI
+
+[Suding-00:01:06:568] [s_client_id=6]
+
+[Suding-00:01:08:573] send_command AT#QI
+
+[Suding-00:01:08:573] [s_client_id=6]
+
+[Suding-00:01:10:581] send_command AT#QI
+
+[Suding-00:01:10:582] [s_client_id=6]
+
+[Suding-00:01:12:586] send_command AT#QI
+
+[Suding-00:01:12:586] [s_client_id=6]
+
+[Suding-00:01:14:590] send_command AT#QI
+
+[Suding-00:01:14:590] [s_client_id=6]
+
+[Suding-00:01:16:593] send_command AT#QI
+
+[Suding-00:01:16:593] [s_client_id=6]
+
+[Suding-00:01:18:595] send_command AT#QI
+
+[Suding-00:01:18:595] [s_client_id=6]
+
+[Suding-00:01:20:605] send_command AT#QI
+
+[Suding-00:01:20:605] [s_client_id=6]
+
+[Suding-00:01:22:610] send_command AT#QI
+
+[Suding-00:01:22:610] [s_client_id=6]
+
+[Suding-00:01:24:618] send_command AT#QI
+
+[Suding-00:01:24:618] [s_client_id=6]
+
+[Suding-00:01:26:619] send_command AT#QI
+
+[Suding-00:01:26:619] [s_client_id=6]
+
+[Suding-00:01:28:621] send_command AT#QI
+
+[Suding-00:01:28:621] [s_client_id=6]
+
+suding main start reverse carplay---> pid=480 ppid=442
+Compact Format: 20261008
+sd carplay version : 20261008165915
+SOC_TYPE_V85x start
+BtServicePrivate:398
+BtSdAdapterInit:196
+BtSdAdapterInit:204
+bt_adapter_proc_thread:188
+bt_adapter_proc:98
+bt_adapter_proc:105
+bt_adapter_proc:115
+bt_adapter_proc:124
+BtServicePrivate:404
+BtService:868
+SOC_TYPE_V85x start 0
+SOC_TYPE_V85x
+proc_open_bt_port:129
+proc_open_bt_port:141
+proc_open_bt_port:144
+proc_open_bt_port:145
+proc_open_bt_port:150
+get_reboot: 9
+get sys.cpu.serialnum start
+serial get serial info :7d1342011531 len=12
+get serial num:7d1342011531 len=12
+get serial num1:7d13420115311234567890123456 len=28
+0x7d,0x13,0x42,0x01,0x15,0x31,
+addr:0xd2,0x8c,0x71,0x89,0x5e,0x58,
+get bt real addr:d2:8c:71:89:5e:58
+get sys.cpu.serialnum end
+run /etc/start_apple_dev.sh  start
+run /etc/start_apple_dev.sh  /etc/start_apple_dev.sh 7d13420115311234567890123456  end
+mFlagShowUI:1
+896 random=9954
+insmod /usr/modules/ak_udc.ko
+run:814
+read bt fd:6 thread start
+##sd bt event:IA
+#bt disconnect now.
+check successful!!!!!
+board auth count:0
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+##sd bt event:IS
+##sd bt event:NASmartBox_418E
+get bt name :SmartBox_418E
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:[Suding-00:01:30:623] send_command AT#QI
+
+[Suding-00:01:30:624] [s_client_id=6]
+
+[Suding-00:01:32:628] send_command AT#QI
+
+[Suding-00:01:32:628] [s_client_id=6]
+
+[Suding-00:01:34:635] send_command AT#QI
+
+[Suding-00:01:34:636] [s_client_id=6]
+
+[Suding-00:01:36:636] send_command AT#QI
+
+[Suding-00:01:36:637] [s_client_id=6]
+
+[Suding-00:01:38:641] send_command AT#QI
+
+[Suding-00:01:38:641] [s_client_id=6]
+
+[Suding-00:01:40:647] send_command AT#QI
+
+[Suding-00:01:40:647] [s_client_id=6]
+
+[Suding-00:01:42:649] send_command AT#QI
+
+[Suding-00:01:42:649] [s_client_id=6]
+
+[Suding-00:01:44:658] send_command AT#QI
+
+[Suding-00:01:44:658] [s_client_id=6]
+
+[Suding-00:01:46:660] send_command AT#QI
+
+[Suding-00:01:46:660] [s_client_id=6]
+
+[Suding-00:01:48:662] send_command AT#QI
+
+[Suding-00:01:48:662] [s_client_id=6]
+
+[Suding-00:01:50:664] send_command AT#QI
+
+[Suding-00:01:50:665] [s_client_id=6]
+
+[Suding-00:01:52:665] send_command AT#QI
+
+[Suding-00:01:52:666] [s_client_id=6]
+
+[Suding-00:01:54:668] send_command AT#QI
+
+[Suding-00:01:54:668] [s_client_id=6]
+
+[Suding-00:01:56:668] send_command AT#QI
+
+[Suding-00:01:56:668] [s_client_id=6]
+
+[Suding-00:01:58:678] send_command AT#QI
+
+[Suding-00:01:58:678] [s_client_id=6]
+
+[Suding-00:02:00:680] send_command AT#QI
+
+[Suding-00:02:00:681] [s_client_id=6]
+
+[Suding-00:02:02:681] send_command AT#QI
+
+[Suding-00:02:02:681] [s_client_id=6]
+
+[Suding-00:02:04:684] send_command AT#QI
+
+[Suding-00:02:04:684] [s_client_id=6]
+
+[Suding-00:02:06:685] send_command AT#QI
+
+[Suding-00:02:06:685] [s_client_id=6]
+
+[Suding-00:02:08:690] send_command AT#QI
+
+[Suding-00:02:08:690] [s_client_id=6]
+
+[Suding-00:02:10:692] send_command AT#QI
+
+[Suding-00:02:10:693] [s_client_id=6]
+
+[Suding-00:02:12:698] send_command AT#QI
+
+[Suding-00:02:12:698] [s_client_id=6]
+
+[Suding-00:02:14:702] send_command AT#QI
+
+[Suding-00:02:14:702] [s_client_id=6]
+
+[Suding-00:02:16:705] send_command AT#QI
+
+[Suding-00:02:16:705] [s_client_id=6]
+
+[Suding-00:02:18:709] send_command AT#QI
+
+[Suding-00:02:18:709] [s_client_id=6]
+
+[Suding-00:02:20:716] send_command AT#QI
+
+[Suding-00:02:20:716] [s_client_id=6]
+
+[Suding-00:02:22:718] send_command AT#QI
+
+[Suding-00:02:22:718] [s_client_id=6]
+
+[Suding-00:02:24:722] send_command AT#QI
+
+[Suding-00:02:24:722] [s_client_id=6]
+
+[Suding-00:02:26:723] send_command AT#QI
+
+[Suding-00:02:26:723] [s_client_id=6]
+
+[Suding-00:02:28:730] send_command AT#QI
+
+[Suding-00:02:28:730] [s_client_id=6]
+
+[Suding-00:02:30:738] send_command AT#QI
+
+[Suding-00:02:30:738] [s_client_id=6]
+
+[Suding-00:02:32:745] send_command AT#QI
+
+[Suding-00:02:32:745] [s_client_id=6]
+
+[Suding-00:02:34:749] send_command AT#QI
+
+[Suding-00:02:34:749] [s_client_id=6]
+
+[Suding-00:02:36:753] send_command AT#QI
+
+[Suding-00:02:36:753] [s_client_id=6]
+
+[Suding-00:02:38:754] send_command AT#QI
+
+[Suding-00:02:38:754] [s_client_id=6]
+
+[Suding-00:02:40:759] send_command AT#QI
+
+[Suding-00:02:40:759] [s_client_id=6]
+
+[Suding-00:02:42:762] send_command AT#QI
+
+[Suding-00:02:42:762] [s_client_id=6]
+
+[Suding-00:02:44:765] send_command AT#QI
+
+[Suding-00:02:44:766] [s_client_id=6]
+
+[Suding-00:02:46:775] send_command AT#QI
+
+[Suding-00:02:46:775] [s_client_id=6]
+
+[Suding-00:02:48:777] send_command AT#QI
+
+[Suding-00:02:48:777] [s_client_id=6]
+
+[Suding-00:02:50:781] send_command AT#QI
+
+[Suding-00:02:50:781] [s_client_id=6]
+
+[Suding-00:02:52:785] send_command AT#QI
+
+[Suding-00:02:52:785] [s_client_id=6]
+
+[Suding-00:02:54:788] send_command AT#QI
+
+[Suding-00:02:54:788] [s_client_id=6]
+
+[Suding-00:02:56:793] send_command AT#QI
+
+[Suding-00:02:56:793] [s_client_id=6]
+
+[Suding-00:02:58:795] send_command AT#QI
+
+[Suding-00:02:58:795] [s_client_id=6]
+
+[Suding-00:03:00:800] send_command AT#QI
+
+[Suding-00:03:00:800] [s_client_id=6]
+
+[Suding-00:03:02:803] send_command AT#QI
+
+[Suding-00:03:02:804] [s_client_id=6]
+
+[Suding-00:03:04:806] send_command AT#QI
+
+[Suding-00:03:04:806] [s_client_id=6]
+
+[Suding-00:03:06:811] send_command AT#QI
+
+[Suding-00:03:06:812] [s_client_id=6]
+
+[Suding-00:03:08:817] send_command AT#QI
+
+[Suding-00:03:08:817] [s_client_id=6]
+
+[Suding-00:03:10:824] send_command AT#QI
+
+[Suding-00:03:10:825] [s_client_id=6]
+
+[Suding-00:03:12:828] send_command AT#QI
+
+[Suding-00:03:12:828] [s_client_id=6]
+
+[Suding-00:03:14:835] send_command AT#QI
+
+[Suding-00:03:14:835] [s_client_id=6]
+
+[Suding-00:03:16:843] send_command AT#QI
+
+[Suding-00:03:16:843] [s_client_id=6]
+
+[Suding-00:03:18:847] send_command AT#QI
+
+[Suding-00:03:18:847] [s_client_id=6]
+
+[Suding-00:03:20:853] send_command AT#QI
+
+[Suding-00:03:20:853] [s_client_id=6]
+
+[Suding-00:03:22:857] send_command AT#QI
+
+[Suding-00:03:22:857] [s_client_id=6]
+
+[Suding-00:03:24:858] send_command AT#QI
+
+[Suding-00:03:24:858] [s_client_id=6]
+
+[Suding-00:03:26:866] send_command AT#QI
+
+[Suding-00:03:26:866] [s_client_id=6]
+
+[Suding-00:03:28:871] send_command AT#QI
+
+[Suding-00:03:28:871] [s_client_id=6]
+
+[Suding-00:03:30:877] send_command AT#QI
+
+[Suding-00:03:30:877] [s_client_id=6]
+
+-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:[Suding-00:03:32:882] send_command AT#QI
+
+[Suding-00:03:32:882] [s_client_id=6]
+
+[Suding-00:03:34:886] send_command AT#QI
+
+[Suding-00:03:34:886] [s_client_id=6]
+
+[Suding-00:03:36:893] send_command AT#QI
+
+[Suding-00:03:36:893] [s_client_id=6]
+
+[Suding-00:03:38:894] send_command AT#QI
+
+[Suding-00:03:38:894] [s_client_id=6]
+
+[Suding-00:03:40:901] send_command AT#QI
+
+[Suding-00:03:40:902] [s_client_id=6]
+
+[Suding-00:03:42:908] send_command AT#QI
+
+[Suding-00:03:42:908] [s_client_id=6]
+
+[Suding-00:03:44:909] send_command AT#QI
+
+[Suding-00:03:44:909] [s_client_id=6]
+
+[Suding-00:03:46:919] send_command AT#QI
+
+[Suding-00:03:46:919] [s_client_id=6]
+
+[Suding-00:03:48:922] send_command AT#QI
+
+[Suding-00:03:48:922] [s_client_id=6]
+
+[Suding-00:03:50:924] send_command AT#QI
+
+[Suding-00:03:50:924] [s_client_id=6]
+
+[Suding-00:03:52:929] send_command AT#QI
+
+[Suding-00:03:52:929] [s_client_id=6]
+
+[Suding-00:03:54:930] send_command AT#QI
+
+[Suding-00:03:54:931] [s_client_id=6]
+
+[Suding-00:03:56:938] send_command AT#QI
+
+[Suding-00:03:56:938] [s_client_id=6]
+
+[Suding-00:03:58:940] send_command AT#QI
+
+[Suding-00:03:58:941] [s_client_id=6]
+
+[Suding-00:04:00:941] send_command AT#QI
+
+[Suding-00:04:00:942] [s_client_id=6]
+
+[Suding-00:04:02:946] send_command AT#QI
+
+[Suding-00:04:02:946] [s_client_id=6]
+
+[Suding-00:04:04:956] send_command AT#QI
+
+[Suding-00:04:04:956] [s_client_id=6]
+
+[Suding-00:04:06:958] send_command AT#QI
+
+[Suding-00:04:06:958] [s_client_id=6]
+
+[Suding-00:04:08:968] send_command AT#QI
+
+[Suding-00:04:08:968] [s_client_id=6]
+
+[Suding-00:04:10:977] send_command AT#QI
+
+[Suding-00:04:10:978] [s_client_id=6]
+
+[Suding-00:04:12:980] send_command AT#QI
+
+[Suding-00:04:12:980] [s_client_id=6]
+
+[Suding-00:04:14:981] send_command AT#QI
+
+[Suding-00:04:14:981] [s_client_id=6]
+
+[Suding-00:04:16:984] send_command AT#QI
+
+[Suding-00:04:16:984] [s_client_id=6]
+
+[Suding-00:04:18:985] send_command AT#QI
+
+[Suding-00:04:18:986] [s_client_id=6]
+
+[Suding-00:04:20:987] send_command AT#QI
+
+[Suding-00:04:20:987] [s_client_id=6]
+
+[Suding-00:04:22:996] send_command AT#QI
+
+[Suding-00:04:22:996] [s_client_id=6]
+
+[Suding-00:04:25:003] send_command AT#QI
+
+[Suding-00:04:25:003] [s_client_id=6]
+
+[Suding-00:04:27:006] send_command AT#QI
+
+[Suding-00:04:27:006] [s_client_id=6]
+
+[Suding-00:04:29:008] send_command AT#QI
+
+[Suding-00:04:29:008] [s_client_id=6]
+
+[Suding-00:04:31:009] send_command AT#QI
+
+[Suding-00:04:31:009] [s_client_id=6]
+
+[Suding-00:04:33:013] send_command AT#QI
+
+[Suding-00:04:33:013] [s_client_id=6]
+
+[Suding-00:04:35:014] send_command AT#QI
+
+[Suding-00:04:35:014] [s_client_id=6]
+
+[Suding-00:04:37:015] send_command AT#QI
+
+[Suding-00:04:37:015] [s_client_id=6]
+
+[Suding-00:04:39:018] send_command AT#QI
+
+[Suding-00:04:39:019] [s_client_id=6]
+
+[Suding-00:04:41:020] send_command AT#QI
+
+[Suding-00:04:41:020] [s_client_id=6]
+
+[Suding-00:04:43:027] send_command AT#QI
+
+[Suding-00:04:43:027] [s_client_id=6]
+
+[Suding-00:04:45:029] send_command AT#QI
+
+[Suding-00:04:45:029] [s_client_id=6]
+
+[Suding-00:04:47:034] send_command AT#QI
+
+[Suding-00:04:47:034] [s_client_id=6]
+
+[Suding-00:04:49:037] send_command AT#QI
+
+[Suding-00:04:49:037] [s_client_id=6]
+
+[Suding-00:04:51:039] send_command AT#QI
+
+[Suding-00:04:51:039] [s_client_id=6]
+
+[Suding-00:04:53:043] send_command AT#QI
+
+[Suding-00:04:53:043] [s_client_id=6]
+
+[Suding-00:04:55:045] send_command AT#QI
+
+[Suding-00:04:55:046] [s_client_id=6]
+
+[Suding-00:04:57:048] send_command AT#QI
+
+[Suding-00:04:57:048] [s_client_id=6]
+
+[Suding-00:04:59:052] send_command AT#QI
+
+[Suding-00:04:59:052] [s_client_id=6]
+
+[Suding-00:05:01:054] send_command AT#QI
+
+[Suding-00:05:01:054] [s_client_id=6]
+
+[Suding-00:05:03:060] send_command AT#QI
+
+[Suding-00:05:03:060] [s_client_id=6]
+
+[Suding-00:05:05:063] send_command AT#QI
+
+[Suding-00:05:05:063] [s_client_id=6]
+
+[Suding-00:05:07:066] send_command AT#QI
+
+[Suding-00:05:07:066] [s_client_id=6]
+
+[Suding-00:05:09:069] send_command AT#QI
+
+[Suding-00:05:09:069] [s_client_id=6]
+
+[Suding-00:05:11:073] send_command AT#QI
+
+[Suding-00:05:11:073] [s_client_id=6]
+
+[Suding-00:05:13:076] send_command AT#QI
+
+[Suding-00:05:13:076] [s_client_id=6]
+
+[Suding-00:05:15:080] send_command AT#QI
+
+[Suding-00:05:15:080] [s_client_id=6]
+
+[Suding-00:05:17:083] send_command AT#QI
+
+[Suding-00:05:17:083] [s_client_id=6]
+
+[Suding-00:05:19:085] send_command AT#QI
+
+[Suding-00:05:19:085] [s_client_id=6]
+
+[Suding-00:05:21:087] send_command AT#QI
+
+[Suding-00:05:21:087] [s_client_id=6]
+
+[Suding-00:05:23:096] send_command AT#QI
+
+[Suding-00:05:23:097] [s_client_id=6]
+
+[Suding-00:05:25:099] send_command AT#QI
+
+[Suding-00:05:25:100] [s_client_id=6]
+
+[Suding-00:05:27:102] send_command AT#QI
+
+[Suding-00:05:27:102] [s_client_id=6]
+
+[Suding-00:05:29:106] send_command AT#QI
+
+[Suding-00:05:29:106] [s_client_id=6]
+
+[Suding-00:05:31:109] send_command AT#QI
+
+[Suding-00:05:31:109] [s_client_id=6]
+
+IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.[Suding-00:05:33:113] send_command AT#QI
+
+[Suding-00:05:33:113] [s_client_id=6]
+
+[Suding-00:05:35:115] send_command AT#QI
+
+[Suding-00:05:35:115] [s_client_id=6]
+
+[Suding-00:05:37:118] send_command AT#QI
+
+[Suding-00:05:37:118] [s_client_id=6]
+
+[Suding-00:05:39:124] send_command AT#QI
+
+[Suding-00:05:39:124] [s_client_id=6]
+
+[Suding-00:05:41:126] send_command AT#QI
+
+[Suding-00:05:41:126] [s_client_id=6]
+
+[Suding-00:05:43:128] send_command AT#QI
+
+[Suding-00:05:43:128] [s_client_id=6]
+
+[Suding-00:05:45:134] send_command AT#QI
+
+[Suding-00:05:45:134] [s_client_id=6]
+
+[Suding-00:05:47:136] send_command AT#QI
+
+[Suding-00:05:47:136] [s_client_id=6]
+
+[Suding-00:05:49:143] send_command AT#QI
+
+[Suding-00:05:49:143] [s_client_id=6]
+
+[Suding-00:05:51:146] send_command AT#QI
+
+[Suding-00:05:51:146] [s_client_id=6]
+
+[Suding-00:05:53:149] send_command AT#QI
+
+[Suding-00:05:53:149] [s_client_id=6]
+
+[Suding-00:05:55:155] send_command AT#QI
+
+[Suding-00:05:55:155] [s_client_id=6]
+
+[Suding-00:05:57:158] send_command AT#QI
+
+[Suding-00:05:57:158] [s_client_id=6]
+
+[Suding-00:05:59:163] send_command AT#QI
+
+[Suding-00:05:59:163] [s_client_id=6]
+
+[Suding-00:06:01:166] send_command AT#QI
+
+[Suding-00:06:01:166] [s_client_id=6]
+
+[Suding-00:06:03:167] send_command AT#QI
+
+[Suding-00:06:03:167] [s_client_id=6]
+
+[Suding-00:06:05:172] send_command AT#QI
+
+[Suding-00:06:05:172] [s_client_id=6]
+
+[Suding-00:06:07:175] send_command AT#QI
+
+[Suding-00:06:07:175] [s_client_id=6]
+
+[Suding-00:06:09:182] send_command AT#QI
+
+[Suding-00:06:09:182] [s_client_id=6]
+
+[Suding-00:06:11:186] send_command AT#QI
+
+[Suding-00:06:11:186] [s_client_id=6]
+
+[Suding-00:06:13:188] send_command AT#QI
+
+[Suding-00:06:13:189] [s_client_id=6]
+
+[Suding-00:06:15:196] send_command AT#QI
+
+[Suding-00:06:15:196] [s_client_id=6]
+
+[Suding-00:06:17:201] send_command AT#QI
+
+[Suding-00:06:17:201] [s_client_id=6]
+
+[Suding-00:06:19:208] send_command AT#QI
+
+[Suding-00:06:19:209] [s_client_id=6]
+
+[Suding-00:06:21:215] send_command AT#QI
+
+[Suding-00:06:21:215] [s_client_id=6]
+
+[Suding-00:06:23:218] send_command AT#QI
+
+[Suding-00:06:23:218] [s_client_id=6]
+
+[Suding-00:06:25:220] send_command AT#QI
+
+[Suding-00:06:25:220] [s_client_id=6]
+
+[Suding-00:06:27:224] send_command AT#QI
+
+[Suding-00:06:27:225] [s_client_id=6]
+
+[Suding-00:06:29:228] send_command AT#QI
+
+[Suding-00:06:29:228] [s_client_id=6]
+
+[Suding-00:06:31:235] send_command AT#QI
+
+[Suding-00:06:31:235] [s_client_id=6]
+
+[Suding-00:06:33:239] send_command AT#QI
+
+[Suding-00:06:33:239] [s_client_id=6]
+
+[Suding-00:06:35:240] send_command AT#QI
+
+[Suding-00:06:35:241] [s_client_id=6]
+
+[Suding-00:06:37:246] send_command AT#QI
+
+[Suding-00:06:37:246] [s_client_id=6]
+
+[Suding-00:06:39:249] send_command AT#QI
+
+[Suding-00:06:39:249] [s_client_id=6]
+
+[Suding-00:06:41:254] send_command AT#QI
+
+[Suding-00:06:41:254] [s_client_id=6]
+
+[Suding-00:06:43:263] send_command AT#QI
+
+[Suding-00:06:43:263] [s_client_id=6]
+
+[Suding-00:06:45:268] send_command AT#QI
+
+[Suding-00:06:45:269] [s_client_id=6]
+
+[Suding-00:06:47:278] send_command AT#QI
+
+[Suding-00:06:47:278] [s_client_id=6]
+
+[Suding-00:06:49:282] send_command AT#QI
+
+[Suding-00:06:49:282] [s_client_id=6]
+
+[Suding-00:06:51:284] send_command AT#QI
+
+[Suding-00:06:51:284] [s_client_id=6]
+
+[Suding-00:06:53:289] send_command AT#QI
+
+[Suding-00:06:53:289] [s_client_id=6]
+
+[Suding-00:06:55:296] send_command AT#QI
+
+[Suding-00:06:55:296] [s_client_id=6]
+
+[Suding-00:06:57:297] send_command AT#QI
+
+[Suding-00:06:57:297] [s_client_id=6]
+
+[Suding-00:06:59:299] send_command AT#QI
+
+[Suding-00:06:59:299] [s_client_id=6]
+
+[Suding-00:07:01:302] send_command AT#QI
+
+[Suding-00:07:01:302] [s_client_id=6]
+
+[Suding-00:07:03:305] send_command AT#QI
+
+[Suding-00:07:03:305] [s_client_id=6]
+
+[Suding-00:07:05:307] send_command AT#QI
+
+[Suding-00:07:05:307] [s_client_id=6]
+
+[Suding-00:07:07:315] send_command AT#QI
+
+[Suding-00:07:07:315] [s_client_id=6]
+
+[Suding-00:07:09:317] send_command AT#QI
+
+[Suding-00:07:09:318] [s_client_id=6]
+
+[Suding-00:07:11:320] send_command AT#QI
+
+[Suding-00:07:11:320] [s_client_id=6]
+
+[Suding-00:07:13:321] send_command AT#QI
+
+[Suding-00:07:13:321] [s_client_id=6]
+
+[Suding-00:07:15:328] send_command AT#QI
+
+[Suding-00:07:15:328] [s_client_id=6]
+
+[Suding-00:07:17:331] send_command AT#QI
+
+[Suding-00:07:17:331] [s_client_id=6]
+
+[Suding-00:07:19:333] send_command AT#QI
+
+[Suding-00:07:19:333] [s_client_id=6]
+
+[Suding-00:07:21:339] send_command AT#QI
+
+[Suding-00:07:21:340] [s_client_id=6]
+
+[Suding-00:07:23:344] send_command AT#QI
+
+[Suding-00:07:23:345] [s_client_id=6]
+
+[Suding-00:07:25:349] send_command AT#QI
+
+[Suding-00:07:25:349] [s_client_id=6]
+
+[Suding-00:07:27:351] send_command AT#QI
+
+[Suding-00:07:27:351] [s_client_id=6]
+
+[Suding-00:07:29:360] send_command AT#QI
+
+[Suding-00:07:29:360] [s_client_id=6]
+
+[Suding-00:07:31:362] send_command AT#QI
+
+[Suding-00:07:31:362] [s_client_id=6]
+
+
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0 mPhoneType:-1
+##sd bt event:IA
+#bt disconnect now.
+mConnectedFlag:0[Suding-00:07:33:363] send_command AT#QI
+
+[Suding-00:07:33:363] [s_client_id=6]
+
+[Suding-00:07:35:365] send_command AT#QI
+
+[Suding-00:07:35:365] [s_client_id=6]
+
+[Suding-00:07:37:371] send_command AT#QI
+
+[Suding-00:07:37:371] [s_client_id=6]
+
+[Suding-00:07:39:373] send_command AT#QI
+
+[Suding-00:07:39:373] [s_client_id=6]
+
+[Suding-00:07:41:381] send_command AT#QI
+
+[Suding-00:07:41:381] [s_client_id=6]
+
+[Suding-00:07:43:387] send_command AT#QI
+
+[Suding-00:07:43:387] [s_client_id=6]
+
+[Suding-00:07:45:392] send_command AT#QI
+
+[Suding-00:07:45:392] [s_client_id=6]
+

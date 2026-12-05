@@ -1,0 +1,1 @@
+{"supported_functions": ["program", "read", "nop", "patch", "configure", "setbootablestoragedrive", "erase", "power", "firmwarewrite", "getstorageinfo", "benchmark", "emmc", "ufs", "fixgpt", "getsha256digest"], "programmer": "/Users/wademacintosh/AK3918_Diagnostics/edl_tool/sm6225_loader/sm6225.bin", "serial": 2993964489}
