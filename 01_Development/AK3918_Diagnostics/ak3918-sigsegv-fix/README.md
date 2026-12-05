@@ -4,6 +4,12 @@ I ordered a dongle to try [OMKE’s wireless CarPlay mod](https://github.com/OMK
 
 The first builds kept dropping CarPlay. With the build in this repo, the MMI stayed connected and navigation showed up on the Virtual Cockpit. I’ve tested it on my own setup.
 
+## Project Status & Hardware Limitations
+
+- **What works**: Wireless CarPlay on both the Audi Virtual Cockpit (`altScreen` / stream 111) and center MMI (stream 110) runs stably on real hardware (2018 Audi A5, Harman MHI2Q) with zero crashes or disconnects, using cached IDR replay, `TCP_NODELAY`, scatter-gather `sendmsg`, and configurable cluster FPS (`AK_CLUSTER_MAX_FPS`, tested at 30–50 fps).
+- **AK3918AN hardware limitations**: The Suding AK3918AN is a single-core 400 MHz ARM926EJ-S with no hardware crypto acceleration. Dual-screen software ChaCha20 + AES-CTR + audio saturates the CPU, resulting in choppy Virtual Cockpit video and audio stutter even when capped at 30–50 fps with 500 ms audio latency.
+- **Moving on to Carlinkit TBox**: Wrapping up AK3918AN development here and moving on to try the same Virtual Cockpit wireless CarPlay mod on a **Carlinkit TBox (`CPC200-TboxPlus`)** (8-core Snapdragon `arm64-v8a` running Suding's Android CarPlay stack `SpeedPlay` / `sdcarplaysvc`), which has the CPU headroom for smooth dual-screen + audio.
+
 ## My setup
 
 I tested this on my 2018 Audi A5 with a Harman MHI2Q head unit. The MMI software train is `MHI2Q_US_AUG22_P5087` (`MU1316`). I already had the LukaDev Virtual Cockpit mod working over wired CarPlay before testing the Suding AK3918AN dongle.
